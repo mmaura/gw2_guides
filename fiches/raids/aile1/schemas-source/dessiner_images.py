@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 mmaura
+# SPDX-License-Identifier: MIT
 """Prépare les images de la page de l'aile 1 et dessine son plan. Dépendance : Pillow.
 
     python3 fiches/raids/aile1/schemas-source/dessiner_images.py                     # écrit dans images/

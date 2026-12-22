@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 mmaura
+# SPDX-License-Identifier: MIT
 """Extrait du wiki anglais de Guild Wars 2 et de guildjen.com l'essentiel d'un boss de raid.
 
     python3 outils/extracteur-wiki/extraire_boss.py "Gardien de la Vallée"

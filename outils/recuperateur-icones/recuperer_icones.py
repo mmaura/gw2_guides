@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 mmaura
+# SPDX-License-Identifier: MIT
 """Télécharge des icônes officielles de Guild Wars 2 et donne la ligne Markdown à coller.
 
     python3 outils/recuperateur-icones/recuperer_icones.py "Célérité" Firebrand "skill:Feedback"

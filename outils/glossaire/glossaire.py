@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 mmaura
+# SPDX-License-Identifier: MIT
 """Glossaire français-anglais de Guild Wars 2, interrogé terme par terme.
 
     python3 outils/glossaire/glossaire.py "Magic Storm" Célérité toughness

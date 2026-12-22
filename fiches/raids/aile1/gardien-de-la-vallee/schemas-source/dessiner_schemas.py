@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 mmaura
+# SPDX-License-Identifier: MIT
 """Dessine les schémas de la fiche et prépare ses captures. Dépendances : numpy et Pillow.
 
     python3 fiches/raids/aile1/gardien-de-la-vallee/schemas-source/dessiner_schemas.py                 # écrit dans le dossier images/ de la fiche

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 mmaura
+# SPDX-License-Identifier: MIT
 """Crée le dossier d'un boss de raid : fiche préremplie, page de statut et premières images.
 
     python3 outils/generateur-fiche/generer_fiche.py "Gorseval"

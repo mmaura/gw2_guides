@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 mmaura
+# SPDX-License-Identifier: MIT
 """Vérifie une fiche de boss de raid et sa page de statut, sans rien modifier (sauf --maj).
 
     python3 outils/verificateur-fiche/verifier_fiche.py                      # toutes les fiches de fiches/raids

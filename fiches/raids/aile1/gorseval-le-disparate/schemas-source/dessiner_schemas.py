@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 mmaura
+# SPDX-License-Identifier: MIT
 """Dessine les schémas de la fiche et prépare ses captures. Dépendance : Pillow.
 
     python3 fiches/raids/aile1/gorseval-le-disparate/schemas-source/dessiner_schemas.py                    # écrit dans images/

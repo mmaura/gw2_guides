@@ -17,6 +17,8 @@ Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec
 | Chemin | Contenu |
 |---|---|
 | `AGENT.md` | ce fichier : but, règles, commandes |
+| `COPYRIGHT.md` | droits et licences sur le contenu du projet et crédits des tiers |
+| `LICENSES/` | textes des licences : MIT (scripts), CC BY-NC-SA 4.0 (textes et dessins) |
 | `memoire/` | décisions, modèles et constats, un document par sujet |
 | `memoire/avancement.md` | ce qui est fait, ce qui reste, questions ouvertes |
 | `memoire/fiches-boss-de-raid.md` | modèle et règles des fiches de boss |
@@ -42,6 +44,8 @@ Les noms de dossiers et de fichiers sont en minuscules, sans accent ni espace, a
 - N'utiliser que des images et icônes officielles (API, wiki), avec la ligne de crédit : Guild Wars 2, © ArenaNet, LLC.
 - GuildJen est « tous droits réservés » : reformuler et citer. Ne jamais mettre dans le dépôt ses textes bruts ni ses captures.
 - Les schémas sont des dessins ajoutés sur une image du jeu : toujours y écrire « schéma ».
+- Les droits du projet et ceux des tiers sont décrits dans [COPYRIGHT.md](COPYRIGHT.md) : le compléter si une nouvelle source est utilisée.
+- Commencer chaque nouveau script par les deux lignes `SPDX` des scripts existants, juste après `#!`.
 
 **Dépôt**
 
