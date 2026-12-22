@@ -1,0 +1,1289 @@
+{
+ "divers/ap.png": {
+  "type": "fichier",
+  "en": "AP",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:AP.png",
+  "demandes": [
+   "fichier:ap.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/blue-guardian-portrait.png": {
+  "type": "fichier",
+  "en": "Blue Guardian portrait",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Blue_Guardian_portrait.png",
+  "demandes": [
+   "fichier:blue guardian portrait.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/blue-pylon-power.png": {
+  "type": "fichier",
+  "en": "Blue Pylon Power",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Blue_Pylon_Power.png",
+  "demandes": [
+   "fichier:blue pylon power.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/green-guardian-portrait.png": {
+  "type": "fichier",
+  "en": "Green Guardian portrait",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Green_Guardian_portrait.png",
+  "demandes": [
+   "fichier:green guardian portrait.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/magic-aura.png": {
+  "type": "fichier",
+  "en": "Magic Aura",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Magic_Aura.png",
+  "demandes": [
+   "fichier:magic aura.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/mastery-point-heart-of-thorns.png": {
+  "type": "fichier",
+  "en": "Mastery point (Heart of Thorns)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mastery_point_(Heart_of_Thorns).png",
+  "demandes": [
+   "fichier:mastery point (heart of thorns).png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/red-guardian-portrait.png": {
+  "type": "fichier",
+  "en": "Red Guardian portrait",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Red_Guardian_portrait.png",
+  "demandes": [
+   "fichier:red guardian portrait.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/seeker-portrait.png": {
+  "type": "fichier",
+  "en": "Seeker portrait",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Seeker_portrait.png",
+  "demandes": [
+   "fichier:seeker portrait.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/vale-guardian.png": {
+  "type": "divers",
+  "en": "Vale Guardian",
+  "fr": "Gardien de la Vallée",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Vale_Guardian_portrait.png",
+  "demandes": [
+   "*:vale guardian"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/aegis.png": {
+  "type": "effet",
+  "en": "Aegis",
+  "fr": "Égide",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/DFB4D1B50AE4D6A275B349E15B179261EE3EB0AF/102854.png",
+  "demandes": [
+   "*:aegis",
+   "effet:aegis"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/alacrity.png": {
+  "type": "effet",
+  "en": "Alacrity",
+  "fr": "Alacrité",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/4FDAC2113B500104121753EF7E026E45C141E94D/1938787.png",
+  "demandes": [
+   "*:alacrity",
+   "effet:alacrity"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/bleeding.png": {
+  "type": "effet",
+  "en": "Bleeding",
+  "fr": "Saignement",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/79FF0046A5F9ADA3B4C4EC19ADB4CB124D5F0021/102848.png",
+  "demandes": [
+   "effet:bleeding"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/blinded.png": {
+  "type": "effet",
+  "en": "Blinded",
+  "fr": "Aveugle",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/09770136BB76FD0DBE1CC4267DEED54774CB20F6/102837.png",
+  "demandes": [
+   "effet:blinded"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/burning.png": {
+  "type": "effet",
+  "en": "Burning",
+  "fr": "En feu",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/B47BF5803FED2718D7474EAF9617629AD068EE10/102849.png",
+  "demandes": [
+   "effet:burning"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/chilled.png": {
+  "type": "effet",
+  "en": "Chilled",
+  "fr": "Givré",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/28C4EC547A3516AF0242E826772DA43A5EAC3DF3/102839.png",
+  "demandes": [
+   "*:chilled",
+   "effet:chilled"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/confusion.png": {
+  "type": "effet",
+  "en": "Confusion",
+  "fr": "Confusion",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/289AA0A4644F0E044DED3D3F39CED958E1DDFF53/102880.png",
+  "demandes": [
+   "effet:confusion"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/crippled.png": {
+  "type": "effet",
+  "en": "Crippled",
+  "fr": "Infirmité",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/070325E519C178D502A8160523766070D30C0C19/102838.png",
+  "demandes": [
+   "*:crippled",
+   "effet:crippled"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/exposed.png": {
+  "type": "effet",
+  "en": "Exposed",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Exposed.png",
+  "demandes": [
+   "*:exposed"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/fear.png": {
+  "type": "effet",
+  "en": "Fear",
+  "fr": "Peur",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/30307A6E766D74B6EB09EDA12A4A2DE50E4D76F4/102869.png",
+  "demandes": [
+   "effet:fear"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/fixated.png": {
+  "type": "effet",
+  "en": "Fixated",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Fixated.png",
+  "demandes": [
+   "*:fixated"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/fury.png": {
+  "type": "effet",
+  "en": "Fury",
+  "fr": "Fureur",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/96D90DF84CAFE008233DD1C2606A12C1A0E68048/102842.png",
+  "demandes": [
+   "*:fury",
+   "effet:fury"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/immobile.png": {
+  "type": "effet",
+  "en": "Immobile",
+  "fr": "Immobile",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/397A613651BFCA2832B6469CE34735580A2C120E/102844.png",
+  "demandes": [
+   "*:immobile",
+   "effet:immobile"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/might.png": {
+  "type": "effet",
+  "en": "Might",
+  "fr": "Pouvoir",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/2FA9DF9D6BC17839BBEA14723F1C53D645DDB5E1/102852.png",
+  "demandes": [
+   "*:might",
+   "effet:might"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/poisoned.png": {
+  "type": "effet",
+  "en": "Poisoned",
+  "fr": "Empoisonné",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/559B0AF9FB5E1243D2649FAAE660CCB338AACC19/102840.png",
+  "demandes": [
+   "effet:poisoned"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/protection.png": {
+  "type": "effet",
+  "en": "Protection",
+  "fr": "Protection",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/CD77D1FAB7B270223538A8F8ECDA1CFB044D65F4/102834.png",
+  "demandes": [
+   "*:protection",
+   "effet:protection"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/quickness.png": {
+  "type": "effet",
+  "en": "Quickness",
+  "fr": "Célérité",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/D4AB6401A6D6917C3D4F230764452BCCE1035B0D/1012835.png",
+  "demandes": [
+   "*:quickness",
+   "effet:quickness"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/regeneration.png": {
+  "type": "effet",
+  "en": "Regeneration",
+  "fr": "Régénération",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/F69996772B9E18FD18AD0AABAB25D7E3FC42F261/102835.png",
+  "demandes": [
+   "*:regeneration",
+   "effet:regeneration"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/resistance.png": {
+  "type": "effet",
+  "en": "Resistance",
+  "fr": "Résistance",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/50BAC1B8E10CFAB9E749A5D910D4A9DCF29EBB7C/961398.png",
+  "demandes": [
+   "*:resistance",
+   "effet:resistance"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/resolution.png": {
+  "type": "effet",
+  "en": "Resolution",
+  "fr": "Résolution",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/D104A6B9344A2E2096424A3C300E46BC2926E4D7/2440718.png",
+  "demandes": [
+   "effet:resolution"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/slow.png": {
+  "type": "effet",
+  "en": "Slow",
+  "fr": "Lent",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/F60D1EF5271D7B9319610855676D320CD25F01C6/961397.png",
+  "demandes": [
+   "effet:slow"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/stability.png": {
+  "type": "effet",
+  "en": "Stability",
+  "fr": "Stabilité",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/3D3A1C2D6D791C05179AB871902D28782C65C244/415959.png",
+  "demandes": [
+   "effet:stability"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/swiftness.png": {
+  "type": "effet",
+  "en": "Swiftness",
+  "fr": "Rapidité",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/20CFC14967E67F7A3FD4A4B8722B4CF5B8565E11/102836.png",
+  "demandes": [
+   "effet:swiftness"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/taunt.png": {
+  "type": "effet",
+  "en": "Taunt",
+  "fr": "Incitation",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/02EED459AD65FAF7DF32A260E479C625070841B9/1228472.png",
+  "demandes": [
+   "effet:taunt"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/torment.png": {
+  "type": "effet",
+  "en": "Torment",
+  "fr": "Tourment",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/10BABF2708CA3575730AC662A2E72EC292565B08/598887.png",
+  "demandes": [
+   "effet:torment"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/vigor.png": {
+  "type": "effet",
+  "en": "Vigor",
+  "fr": "Vigueur",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/58E92EBAF0DB4DA7C4AC04D9B22BCA5ECF0100DE/102843.png",
+  "demandes": [
+   "effet:vigor"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/vulnerability.png": {
+  "type": "effet",
+  "en": "Vulnerability",
+  "fr": "Vulnérabilité",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/3A394C1A0A3257EB27A44842DDEEF0DF000E1241/102850.png",
+  "demandes": [
+   "effet:vulnerability"
+  ],
+  "date": "2026-12-22"
+ },
+ "effets/weakness.png": {
+  "type": "effet",
+  "en": "Weakness",
+  "fr": "Faiblesse",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/6CB0E64AF9AA292E332A38C1770CE577E2CDE0E8/102853.png",
+  "demandes": [
+   "effet:weakness"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/elementalist.png": {
+  "type": "profession",
+  "en": "Elementalist",
+  "fr": "Élémentaliste",
+  "id": "Elementalist",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Elementalist_icon_(highres).png",
+  "demandes": [
+   "*:elementalist",
+   "profession:elementalist"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/engineer.png": {
+  "type": "profession",
+  "en": "Engineer",
+  "fr": "Ingénieur",
+  "id": "Engineer",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Engineer_icon_(highres).png",
+  "demandes": [
+   "profession:engineer"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/guardian.png": {
+  "type": "profession",
+  "en": "Guardian",
+  "fr": "Gardien",
+  "id": "Guardian",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Guardian_icon_(highres).png",
+  "demandes": [
+   "*:gardien",
+   "*:guardian",
+   "profession:guardian"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/mesmer.png": {
+  "type": "profession",
+  "en": "Mesmer",
+  "fr": "Envoûteur",
+  "id": "Mesmer",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mesmer_icon_(highres).png",
+  "demandes": [
+   "*:mesmer",
+   "profession:mesmer"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/necromancer.png": {
+  "type": "profession",
+  "en": "Necromancer",
+  "fr": "Nécromant",
+  "id": "Necromancer",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Necromancer_icon_(highres).png",
+  "demandes": [
+   "*:necromancer",
+   "profession:necromancer"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/ranger.png": {
+  "type": "profession",
+  "en": "Ranger",
+  "fr": "Rôdeur",
+  "id": "Ranger",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ranger_icon_(highres).png",
+  "demandes": [
+   "*:ranger",
+   "profession:ranger"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/revenant.png": {
+  "type": "profession",
+  "en": "Revenant",
+  "fr": "Revenant",
+  "id": "Revenant",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Revenant_icon_(highres).png",
+  "demandes": [
+   "*:revenant",
+   "profession:revenant"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/thief.png": {
+  "type": "profession",
+  "en": "Thief",
+  "fr": "Voleur",
+  "id": "Thief",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Thief_icon_(highres).png",
+  "demandes": [
+   "profession:thief"
+  ],
+  "date": "2026-12-22"
+ },
+ "professions/warrior.png": {
+  "type": "profession",
+  "en": "Warrior",
+  "fr": "Guerrier",
+  "id": "Warrior",
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Warrior_icon_(highres).png",
+  "demandes": [
+   "profession:warrior"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/banish-enchantment-27505.png": {
+  "type": "skill",
+  "en": "Banish Enchantment",
+  "fr": "Bannissement d'enchantement",
+  "id": 27505,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/D327055AA824ABDDAD70E2606E1C9AF018FF9902/961449.png",
+  "demandes": [
+   "skill:27505"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/devouring-darkness-51647.png": {
+  "type": "skill",
+  "en": "Devouring Darkness",
+  "fr": "Festin de ténèbres",
+  "id": 51647,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/C6C5B119FBF201FFB46767DDEBE3B11D16FEA96A/2029306.png",
+  "demandes": [
+   "skill:51647"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/entangle.png": {
+  "type": "skill",
+  "en": "Entangle",
+  "fr": "Enchevêtrement",
+  "id": 12580,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/F532ED0DCE2AC7F4D51137B346D2F17AD006EC11/103101.png",
+  "demandes": [
+   "*:enchevetrement"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/feast-of-corruption.png": {
+  "type": "skill",
+  "en": "Feast of Corruption",
+  "fr": "Festin de corruption",
+  "id": 10709,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/1A5ABCCAB674DDF7E4080EB30B372A6425BE0232/103801.png",
+  "demandes": [
+   "*:festin de corruption"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/feedback.png": {
+  "type": "skill",
+  "en": "Feedback",
+  "fr": "Rétroaction",
+  "id": 10302,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/A5720B5C9ED8CB02A3272944C50DF8426E22C5A0/103773.png",
+  "demandes": [
+   "*:feedback"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/glyph-of-the-tides-29558.png": {
+  "type": "skill",
+  "en": "Glyph of the Tides",
+  "fr": "Glyphe des marées",
+  "id": 29558,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/1EEE78C76143A5092C7D07341FBEDBEE4DCFCAC7/1128633.png",
+  "demandes": [
+   "skill:29558"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/magnetic-inversion.png": {
+  "type": "skill",
+  "en": "Magnetic Inversion",
+  "fr": "Inversion magnétique",
+  "id": 6126,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/BBD1A5F3730F423A037F42B10FFFACD2EF65C271/103483.png",
+  "demandes": [
+   "*:inversion magnetique"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/mind-spike.png": {
+  "type": "skill",
+  "en": "Mind Spike",
+  "fr": "Pointe mentale",
+  "id": 10172,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/4C1A68BFFDD61A4147BD41039BB82D0D4F4E766B/103190.png",
+  "demandes": [
+   "*:pointe mentale"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/monster-skill.png": {
+  "type": "skill",
+  "en": "Monster Skill",
+  "fr": "",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/1D55D34FB4EE20B1962E315245E40CA5E1042D0E/62248.png",
+  "generique": true,
+  "demandes": [],
+  "date": "2026-12-22"
+ },
+ "skills/shield-of-absorption-9091.png": {
+  "type": "skill",
+  "en": "Shield of Absorption",
+  "fr": "Bouclier d'absorption",
+  "id": 9091,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/BC380F0749013D4B5272B8599A510D0099F945BB/103026.png",
+  "demandes": [
+   "skill:9091"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/shield-of-absorption.png": {
+  "type": "skill",
+  "en": "Shield of Absorption",
+  "fr": "Bouclier d'absorption",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Shield_of_Absorption.png",
+  "demandes": [
+   "*:shield of absorption"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/temporal-curtain.png": {
+  "type": "skill",
+  "en": "Temporal Curtain",
+  "fr": "Rideau temporel",
+  "id": 10186,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/C6352A11D34B060628DE02A6509F6719403E7707/103198.png",
+  "demandes": [
+   "*:rideau temporel"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/unstable-pylon-31539.png": {
+  "type": "skill",
+  "en": "Unstable Pylon",
+  "fr": "Pylône instable",
+  "id": 31539,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/E44968569772D66EC291A9F4EB071036776B05F2/1128560.png",
+  "demandes": [
+   "skill:31539"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/unstable-pylon-31828.png": {
+  "type": "skill",
+  "en": "Unstable Pylon",
+  "fr": "Pylône instable",
+  "id": 31828,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/B019F7A76F2C9DED021F335B2EED517AD2F73A3C/1128564.png",
+  "demandes": [
+   "skill:31828"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/unstable-pylon-31884.png": {
+  "type": "skill",
+  "en": "Unstable Pylon",
+  "fr": "Pylône instable",
+  "id": 31884,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/DA0963B30AFBDE488011983A0E150348A90CE725/1128557.png",
+  "demandes": [
+   "skill:31884"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/amalgam.png": {
+  "type": "specialisation",
+  "en": "Amalgam",
+  "fr": "Amalgame",
+  "id": 75,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Amalgam_icon_(highres).png",
+  "demandes": [
+   "specialisation:amalgam"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/antiquary.png": {
+  "type": "specialisation",
+  "en": "Antiquary",
+  "fr": "Antiquaire",
+  "id": 77,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Antiquary_icon_(highres).png",
+  "demandes": [
+   "specialisation:antiquary"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/berserker.png": {
+  "type": "specialisation",
+  "en": "Berserker",
+  "fr": "Berserker",
+  "id": 18,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Berserker_icon_(highres).png",
+  "demandes": [
+   "specialisation:berserker"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/bladesworn.png": {
+  "type": "specialisation",
+  "en": "Bladesworn",
+  "fr": "Jurelame",
+  "id": 68,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Bladesworn_icon_(highres).png",
+  "demandes": [
+   "specialisation:bladesworn"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/catalyst.png": {
+  "type": "specialisation",
+  "en": "Catalyst",
+  "fr": "Catalyseur",
+  "id": 67,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Catalyst_icon_(highres).png",
+  "demandes": [
+   "specialisation:catalyst"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/chronomancer.png": {
+  "type": "specialisation",
+  "en": "Chronomancer",
+  "fr": "Chronomancien",
+  "id": 40,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Chronomancer_icon_(highres).png",
+  "demandes": [
+   "specialisation:chronomancer"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/conduit.png": {
+  "type": "specialisation",
+  "en": "Conduit",
+  "fr": "Conduit",
+  "id": 79,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Conduit_icon_(highres).png",
+  "demandes": [
+   "specialisation:conduit"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/daredevil.png": {
+  "type": "specialisation",
+  "en": "Daredevil",
+  "fr": "Fracasseur",
+  "id": 7,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Daredevil_icon_(highres).png",
+  "demandes": [
+   "specialisation:daredevil"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/deadeye.png": {
+  "type": "specialisation",
+  "en": "Deadeye",
+  "fr": "Sniper",
+  "id": 58,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Deadeye_icon_(highres).png",
+  "demandes": [
+   "specialisation:deadeye"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/dragonhunter.png": {
+  "type": "specialisation",
+  "en": "Dragonhunter",
+  "fr": "Draconnier",
+  "id": 27,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Dragonhunter_icon_(highres).png",
+  "demandes": [
+   "*:dragonhunter",
+   "specialisation:dragonhunter"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/druid.png": {
+  "type": "specialisation",
+  "en": "Druid",
+  "fr": "Druide",
+  "id": 5,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Druid_icon_(highres).png",
+  "demandes": [
+   "specialisation:druid"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/evoker.png": {
+  "type": "specialisation",
+  "en": "Evoker",
+  "fr": "Évocateur",
+  "id": 80,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Evoker_icon_(highres).png",
+  "demandes": [
+   "specialisation:evoker"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/firebrand.png": {
+  "type": "specialisation",
+  "en": "Firebrand",
+  "fr": "Incendiaire",
+  "id": 62,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Firebrand_icon_(highres).png",
+  "demandes": [
+   "*:firebrand",
+   "*:incendiaire",
+   "specialisation:firebrand"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/galeshot.png": {
+  "type": "specialisation",
+  "en": "Galeshot",
+  "fr": "Ventireur",
+  "id": 78,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Galeshot_icon_(highres).png",
+  "demandes": [
+   "specialisation:galeshot"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/harbinger.png": {
+  "type": "specialisation",
+  "en": "Harbinger",
+  "fr": "Augure",
+  "id": 64,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Harbinger_icon_(highres).png",
+  "demandes": [
+   "*:harbinger",
+   "specialisation:harbinger"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/herald.png": {
+  "type": "specialisation",
+  "en": "Herald",
+  "fr": "Héraut",
+  "id": 52,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Herald_icon_(highres).png",
+  "demandes": [
+   "*:herald",
+   "specialisation:herald"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/holosmith.png": {
+  "type": "specialisation",
+  "en": "Holosmith",
+  "fr": "Holographiste",
+  "id": 57,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Holosmith_icon_(highres).png",
+  "demandes": [
+   "specialisation:holosmith"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/luminary.png": {
+  "type": "specialisation",
+  "en": "Luminary",
+  "fr": "Luminescence",
+  "id": 81,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Luminary_icon_(highres).png",
+  "demandes": [
+   "specialisation:luminary"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/mechanist.png": {
+  "type": "specialisation",
+  "en": "Mechanist",
+  "fr": "Méchamancien",
+  "id": 70,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mechanist_icon_(highres).png",
+  "demandes": [
+   "specialisation:mechanist"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/mirage.png": {
+  "type": "specialisation",
+  "en": "Mirage",
+  "fr": "Mirage",
+  "id": 59,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mirage_icon_(highres).png",
+  "demandes": [
+   "specialisation:mirage"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/paragon.png": {
+  "type": "specialisation",
+  "en": "Paragon",
+  "fr": "Parangon",
+  "id": 74,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Paragon_icon_(highres).png",
+  "demandes": [
+   "specialisation:paragon"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/reaper.png": {
+  "type": "specialisation",
+  "en": "Reaper",
+  "fr": "Faucheur",
+  "id": 34,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Reaper_icon_(highres).png",
+  "demandes": [
+   "specialisation:reaper"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/renegade.png": {
+  "type": "specialisation",
+  "en": "Renegade",
+  "fr": "Renégat",
+  "id": 63,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Renegade_icon_(highres).png",
+  "demandes": [
+   "specialisation:renegade"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/ritualist.png": {
+  "type": "specialisation",
+  "en": "Ritualist",
+  "fr": "Ritualiste",
+  "id": 76,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ritualist_icon_(highres).png",
+  "demandes": [
+   "*:ritualist",
+   "specialisation:ritualist"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/scourge.png": {
+  "type": "specialisation",
+  "en": "Scourge",
+  "fr": "Fléau",
+  "id": 60,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Scourge_icon_(highres).png",
+  "demandes": [
+   "*:scourge",
+   "specialisation:scourge"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/scrapper.png": {
+  "type": "specialisation",
+  "en": "Scrapper",
+  "fr": "Mécatronicien",
+  "id": 43,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Scrapper_icon_(highres).png",
+  "demandes": [
+   "specialisation:scrapper"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/soulbeast.png": {
+  "type": "specialisation",
+  "en": "Soulbeast",
+  "fr": "Animorphe",
+  "id": 55,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Soulbeast_icon_(highres).png",
+  "demandes": [
+   "specialisation:soulbeast"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/specter.png": {
+  "type": "specialisation",
+  "en": "Specter",
+  "fr": "Spectre",
+  "id": 71,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Specter_icon_(highres).png",
+  "demandes": [
+   "specialisation:specter"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/spellbreaker.png": {
+  "type": "specialisation",
+  "en": "Spellbreaker",
+  "fr": "Brisesort",
+  "id": 61,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Spellbreaker_icon_(highres).png",
+  "demandes": [
+   "specialisation:spellbreaker"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/tempest.png": {
+  "type": "specialisation",
+  "en": "Tempest",
+  "fr": "Cataclyste",
+  "id": 48,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Tempest_icon_(highres).png",
+  "demandes": [
+   "specialisation:tempest"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/troubadour.png": {
+  "type": "specialisation",
+  "en": "Troubadour",
+  "fr": "Troubadour",
+  "id": 73,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Troubadour_icon_(highres).png",
+  "demandes": [
+   "specialisation:troubadour"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/untamed.png": {
+  "type": "specialisation",
+  "en": "Untamed",
+  "fr": "Indomptable",
+  "id": 72,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Untamed_icon_(highres).png",
+  "demandes": [
+   "specialisation:untamed"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/vindicator.png": {
+  "type": "specialisation",
+  "en": "Vindicator",
+  "fr": "Justicier",
+  "id": 69,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Vindicator_icon_(highres).png",
+  "demandes": [
+   "specialisation:vindicator"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/virtuoso.png": {
+  "type": "specialisation",
+  "en": "Virtuoso",
+  "fr": "Virtuose",
+  "id": 66,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Virtuoso_icon_(highres).png",
+  "demandes": [
+   "specialisation:virtuoso"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/weaver.png": {
+  "type": "specialisation",
+  "en": "Weaver",
+  "fr": "Tissesort",
+  "id": 56,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Weaver_icon_(highres).png",
+  "demandes": [
+   "*:weaver",
+   "specialisation:weaver"
+  ],
+  "date": "2026-12-22"
+ },
+ "specialisations/willbender.png": {
+  "type": "specialisation",
+  "en": "Willbender",
+  "fr": "Subjugueur",
+  "id": 65,
+  "nom": "api",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Willbender_icon_(highres).png",
+  "demandes": [
+   "*:willbender",
+   "specialisation:willbender"
+  ],
+  "date": "2026-12-22"
+ }
+}

@@ -1,0 +1,96 @@
+# Documentation Guild Wars 2 : consignes de travail
+
+Ce fichier s'adresse à toute personne ou tout agent qui reprend le projet. Avec ce seul dépôt, on doit pouvoir continuer le travail.
+
+## But
+
+Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec les images et icônes officielles. Le premier type de fiche couvre les boss de raid (ailes 1 à 8). Le site sera ensuite publié en version statique avec GitHub Pages.
+
+## Par où commencer
+
+1. Lire ce fichier, puis [l'avancement](memoire/avancement.md) pour savoir quoi faire ensuite.
+2. Avant toute fiche de boss, lire le [modèle des fiches de boss de raid](memoire/fiches-boss-de-raid.md).
+3. Regarder la fiche de référence : [Gardien de la Vallée](fiches/raids/aile1-gardien-de-la-vallee/gardien-de-la-vallee.md) et sa [page de statut](fiches/raids/aile1-gardien-de-la-vallee/statut.md).
+
+## Organisation du dépôt
+
+| Chemin | Contenu |
+|---|---|
+| `AGENT.md` | ce fichier : but, règles, commandes |
+| `memoire/` | décisions, modèles et constats, un document par sujet |
+| `memoire/avancement.md` | ce qui est fait, ce qui reste, questions ouvertes |
+| `memoire/fiches-boss-de-raid.md` | modèle et règles des fiches de boss |
+| `memoire/outils.md` | constats sur les outils et leurs sources |
+| `outils/` | scripts ; chaque outil a son `LISEZMOI.md` |
+| `icones/` | icônes partagées par toutes les fiches ; `sources.json` garde l'origine de chacune |
+| `fiches/raids/aileN-<boss>/` | une fiche : `<boss>.md`, `statut.md`, `images/`, `schemas-source/` |
+
+Les noms de dossiers et de fichiers sont en minuscules, sans accent ni espace, avec des tirets.
+
+## Règles
+
+**Contenu**
+
+- Écrire en français, avec les noms officiels du jeu. Vérifier chaque terme avec le glossaire et signaler les traductions non officielles.
+- Ne rien inventer. Citer les sources ; si elles se contredisent, donner les deux valeurs et le noter dans la page de statut.
+- Vérifier en ligne ce qui change avec les mises à jour du jeu (builds, équilibrage) et dater l'information.
+
+**Images et droits**
+
+- N'utiliser que des images et icônes officielles (API, wiki), avec la ligne de crédit : Guild Wars 2, © ArenaNet, LLC.
+- GuildJen est « tous droits réservés » : reformuler et citer. Ne jamais mettre dans le dépôt ses textes bruts ni ses captures.
+- Les schémas sont des dessins ajoutés sur une image du jeu : toujours y écrire « schéma ».
+
+**Dépôt**
+
+- Il peut devenir public : aucune donnée personnelle, aucun mot de passe, aucun chemin propre à un ordinateur.
+- Utiliser des liens relatifs, valables depuis n'importe quelle copie. Depuis une fiche : `../../../icones/…`.
+- Ne pas faire de commit ni de push sans demande du responsable du projet.
+
+**Mémoire**
+
+- Noter une décision ou un constat durable dans le document de `memoire/` qui traite ce sujet, dès qu'il est connu. Un document par sujet.
+- Une correction qui vaut pour toutes les fiches d'un type s'ajoute au modèle de ce type.
+- Mettre à jour `memoire/avancement.md` à la fin de chaque tâche.
+
+## Commandes des outils
+
+Il faut Python 3.9 ou plus, sans rien installer, sauf pour les schémas (`python3 -m pip install numpy pillow`, et une police grasse comme DejaVu Sans). Toutes les commandes, ici comme dans les `LISEZMOI.md`, se lancent depuis la racine du dépôt. Les scripts trouvent leurs propres fichiers seuls, mais les chemins donnés en argument (`--fiche`, `--extrait`) partent du dossier courant.
+
+```bash
+# 1. Extraire l'essentiel d'un boss (wiki anglais et GuildJen)
+python3 outils/extracteur-wiki/extraire_boss.py --liste
+python3 outils/extracteur-wiki/extraire_boss.py "Gorseval"
+python3 outils/extracteur-wiki/extraire_boss.py "Gorseval" --sections prelim,guildjen
+
+# 2. Récupérer des icônes et la ligne à coller dans la fiche
+python3 outils/recuperateur-icones/recuperer_icones.py "Célérité" Firebrand --taille 24 \
+  --fiche fiches/raids/aile1-gardien-de-la-vallee/gardien-de-la-vallee.md
+
+# 3. Trouver le nom officiel d'un terme
+python3 outils/glossaire/glossaire.py "Magic Storm" "Célérité"
+python3 outils/glossaire/glossaire.py --extrait outils/extracteur-wiki/extraits/<fichier>.md
+
+# 4. Créer la fiche préremplie d'un boss et sa page de statut
+python3 outils/generateur-fiche/generer_fiche.py "Gorseval" --essai   # bilan, sans créer la fiche
+python3 outils/generateur-fiche/generer_fiche.py "Gorseval"
+
+# 5. Vérifier une fiche et sa page de statut (toutes les fiches si aucun chemin)
+python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1-gardien-de-la-vallee --detail
+
+# Redessiner les schémas du Gardien de la Vallée
+python3 fiches/raids/aile1-gardien-de-la-vallee/schemas-source/dessiner_schemas.py --sortie /tmp/essai
+```
+
+Détails : [extracteur](outils/extracteur-wiki/LISEZMOI.md), [icônes](outils/recuperateur-icones/LISEZMOI.md), [glossaire](outils/glossaire/LISEZMOI.md), [générateur de fiche](outils/generateur-fiche/LISEZMOI.md), [vérificateur](outils/verificateur-fiche/LISEZMOI.md).
+
+Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et `render.guildwars2.com`. Le glossaire et le vérificateur marchent sans réseau. L'extracteur écrit dans `outils/extracteur-wiki/extraits/`, que git ignore : sur une nouvelle copie, relancer la commande.
+
+## Rédiger une nouvelle fiche de boss
+
+1. Lancer le générateur : il crée `fiches/raids/aileN-<boss>/`, la fiche préremplie, `statut.md` et l'extrait à lire. Passer ensuite le glossaire avec `--extrait` sur cet extrait.
+2. Remplacer chaque marque `[À RÉDIGER]`, `[À VÉRIFIER]` ou `[À FOURNIR]` en suivant le modèle, et retirer les skills sans intérêt.
+3. Récupérer les autres icônes, puis placer les images propres à la fiche dans son dossier `images/`.
+4. Dessiner les schémas de placement en partant du script de la fiche de référence.
+5. Compléter `statut.md` : images manquantes, points à vérifier, désaccords entre sources, vocabulaire non officiel.
+6. Lancer le vérificateur et corriger ses erreurs et alertes, puis mettre à jour `memoire/avancement.md`.
