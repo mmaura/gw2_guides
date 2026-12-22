@@ -20,10 +20,12 @@ Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec
 | `memoire/` | décisions, modèles et constats, un document par sujet |
 | `memoire/avancement.md` | ce qui est fait, ce qui reste, questions ouvertes |
 | `memoire/fiches-boss-de-raid.md` | modèle et règles des fiches de boss |
+| `memoire/pages-d-aile.md` | modèle et méthode des pages de présentation des ailes |
 | `memoire/outils.md` | constats sur les outils et leurs sources |
 | `outils/` | scripts ; chaque outil a son `LISEZMOI.md` |
 | `icones/` | icônes partagées par toutes les fiches ; `sources.json` garde l'origine de chacune |
 | `fiches/raids/aileN/<boss>/` | une fiche, rangée dans le dossier de son aile (`aile1/`, `aile2/`…) : `<boss>.md`, `statut.md`, `images/`, `schemas-source/` |
+| `fiches/raids/aileN/index.md` | présentation de l'aile, avec ses propres `images/` et `schemas-source/` |
 
 Les noms de dossiers et de fichiers sont en minuscules, sans accent ni espace, avec des tirets.
 

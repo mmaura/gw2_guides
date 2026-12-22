@@ -11,13 +11,17 @@ Mis à jour le 22 décembre 2026.
 - Outil 5 : vérificateur de fiche (marques, liens et images, plan du modèle, crédit, vocabulaire, nombres, page de statut). Sans erreur ni alerte sur la fiche de référence.
 - Première fiche : [Gardien de la Vallée](../fiches/raids/aile1/gardien-de-la-vallee/gardien-de-la-vallee.md), aile 1, relue et corrigée. Elle sert de référence.
 - Deuxième fiche : [Gorseval le Disparate](../fiches/raids/aile1/gorseval-le-disparate/gorseval-le-disparate.md), aile 1, rédigée, en relecture.
+- Troisième fiche : [Sabetha la saboteuse](../fiches/raids/aile1/sabetha-la-saboteuse/sabetha-la-saboteuse.md), aile 1, rédigée, en relecture. L'aile 1 est complète.
+- Page de présentation de l'aile 1 : [index.md](../fiches/raids/aile1/index.md), avec le plan du parcours. Images et script dans `aile1/images/` et `aile1/schemas-source/`.
 - Fiches de raid rangées par aile : `fiches/raids/aileN/<boss>/` (22 décembre 2026). Outils 4 et 5 adaptés.
 - Projet réuni dans ce dépôt, qui est désormais le lieu de travail.
 
 ## À faire, dans l'ordre
 
-6. Générateur de schémas. Base possible : `schemas-source/dessiner_schemas.py` des deux premières fiches. Celle de Gorseval dessine sur la carte vue de dessus, avec un repère simple (centre en 0, bord au rayon 1) et des panneaux côte à côte.
+6. Générateur de schémas. Base possible : `schemas-source/dessiner_schemas.py` des trois premières fiches. Celles de Gorseval et de Sabetha dessinent sur la carte vue de dessus, avec un repère simple (centre en 0, bord au rayon 1) et des panneaux côte à côte.
 7. Extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir plus bas).
+
+En parallèle des fiches : une page `index.md` pour chaque aile, selon le [modèle des pages d'aile](pages-d-aile.md). Faite pour l'aile 1 ; restent les ailes 2 à 8.
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
 
@@ -44,3 +48,9 @@ Un changement touche le générateur de fiche, le récupérateur d'icônes et le
 - Quatre captures en jeu à fournir : `images/a-fournir-*.png`.
 - Ordre des motifs de Saccage effroyable : une seule source, de 2023. À confirmer en jeu.
 - Le reste est dans la [page de statut](../fiches/raids/aile1/gorseval-le-disparate/statut.md).
+
+## Questions ouvertes sur Sabetha
+
+- Quatre captures en jeu à fournir : `images/a-fournir-*.png`.
+- Noms français des bandits (wiki français seulement) et de Sapper Bomb, Shell-Shocked et Target! (aucun trouvé) : à lire en jeu.
+- Le reste est dans la [page de statut](../fiches/raids/aile1/sabetha-la-saboteuse/statut.md).

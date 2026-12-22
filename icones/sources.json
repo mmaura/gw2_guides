@@ -129,6 +129,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/sapper-bomb.png": {
+  "type": "fichier",
+  "en": "Sapper Bomb",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Sapper_Bomb.png",
+  "demandes": [
+   "fichier:sapper bomb.png"
+  ],
+  "date": "2026-12-22"
+ },
  "divers/seeker-portrait.png": {
   "type": "fichier",
   "en": "Seeker portrait",
@@ -139,6 +152,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Seeker_portrait.png",
   "demandes": [
    "fichier:seeker portrait.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/shell-shocked.png": {
+  "type": "fichier",
+  "en": "Shell-Shocked",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Shell-Shocked.png",
+  "demandes": [
+   "fichier:shell-shocked.png"
   ],
   "date": "2026-12-22"
  },
@@ -178,6 +204,32 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Spirited_Fusion.png",
   "demandes": [
    "fichier:spirited fusion.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/target.png": {
+  "type": "fichier",
+  "en": "Target!",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Target!.png",
+  "demandes": [
+   "fichier:target!.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/time-bomb-spirit-vale.png": {
+  "type": "fichier",
+  "en": "Time Bomb (Spirit Vale)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Time_Bomb_(Spirit_Vale).png",
+  "demandes": [
+   "fichier:time bomb (spirit vale).png"
   ],
   "date": "2026-12-22"
  },
@@ -745,6 +797,32 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/blink-10200.png": {
+  "type": "skill",
+  "en": "Blink",
+  "fr": "Clignement",
+  "id": 10200,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/71CACFE9E642D9F4FB43D812AA78B9460C7CAD7D/103735.png",
+  "demandes": [
+   "skill:10200"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/call-to-anguish-27917.png": {
+  "type": "skill",
+  "en": "Call to Anguish",
+  "fr": "Appel à l'angoisse",
+  "id": 27917,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/CA26B3FC712CCF9BD695BD1128B51A759AFA0522/961452.png",
+  "demandes": [
+   "skill:27917"
+  ],
+  "date": "2026-12-22"
+ },
  "skills/chillblains.png": {
   "type": "skill",
   "en": "Chillblains",
@@ -794,6 +872,19 @@
   "url": "https://render.guildwars2.com/file/F532ED0DCE2AC7F4D51137B346D2F17AD006EC11/103101.png",
   "demandes": [
    "*:enchevetrement"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/epidemic-10606.png": {
+  "type": "skill",
+  "en": "Epidemic",
+  "fr": "Épidémie",
+  "id": 10606,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/5A9A3CED4C0C6313370E006B55500477AB1FE710/103139.png",
+  "demandes": [
+   "skill:10606"
   ],
   "date": "2026-12-22"
  },
@@ -849,6 +940,32 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/judges-intervention-9247.png": {
+  "type": "skill",
+  "en": "Judge's Intervention",
+  "fr": "Intervention du juge",
+  "id": 9247,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/0130A69F3F5F55A493AE9BFCA965603330C605AA/103668.png",
+  "demandes": [
+   "skill:9247"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/lightning-flash-5536.png": {
+  "type": "skill",
+  "en": "Lightning Flash",
+  "fr": "Flash éclair",
+  "id": 5536,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/BEB6010EC947E8A9525899242E7F6D703D023128/103337.png",
+  "demandes": [
+   "skill:5536"
+  ],
+  "date": "2026-12-22"
+ },
  "skills/magnetic-inversion.png": {
   "type": "skill",
   "en": "Magnetic Inversion",
@@ -900,6 +1017,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/sand-swell-42917.png": {
+  "type": "skill",
+  "en": "Sand Swell",
+  "fr": "Gonflement de sable",
+  "id": 42917,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/791B58AC799B4F90FD80EC0F529B0B5A15AF1D0F/1770543.png",
+  "demandes": [
+   "skill:42917"
+  ],
+  "date": "2026-12-22"
+ },
  "skills/scorched-earth.png": {
   "type": "skill",
   "en": "Scorched Earth",
@@ -910,6 +1040,19 @@
   "url": "https://render.guildwars2.com/file/BE01D01CCE7503A4FE1D7F0F0A680EED3230BAAA/1058643.png",
   "demandes": [
    "skill:scorched earth"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/shadowstep-13002.png": {
+  "type": "skill",
+  "en": "Shadowstep",
+  "fr": "Foulée de l'ombre",
+  "id": 13002,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/09C411D598E942F21FD64D1353B3725DFDFEF5CF/103286.png",
+  "demandes": [
+   "skill:13002"
   ],
   "date": "2026-12-22"
  },

@@ -7,6 +7,9 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Lire l'extrait au lieu des pages web. Il est en anglais ; `--sections` permet de n'en prendre qu'une partie.
 - Le wiki a des captures officielles que l'extracteur ne liste pas : chercher aussi les fichiers au nom du skill ou de l'ennemi (`File:Distributed Magic.jpg`, `File:Seeker.jpg`).
 - Les notes de version du wiki français (`Notes de version/AAAA-MM-JJ`) donnent des noms absents de l'API : Dévoreur de monde (World Eater), Rebelle (Rebel). Le wiki français a aussi « Puissance du pylône bleu » (Blue Pylon Power).
+- Carte plus nette que celle du wiki pour les schémas : tuiles officielles `https://tiles.guildwars2.com/1/1/7/<x>/<y>.jpg`, où x et y sont les coordonnées du boss (champ `coordinates` de sa page du wiki) divisées par 256. Utilisée pour Sabetha.
+- Snow Crows a aussi un guide par boss (`snowcrows.com/guides/raids/<aile>/<boss>`), parfois ancien : regarder sa date.
+- Sur le wiki, les images `User …` portent la mention `User image` : ne pas les utiliser.
 - MetaBattle décrit l'ordre des motifs de certains boss, que le wiki et GuildJen ne donnent pas ; ses pages peuvent être anciennes.
 
 ## Icônes (outil 2)
