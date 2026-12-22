@@ -19,3 +19,9 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Les termes choisis pour le projet sont dans `termes.json`. Passer par `--ajouter` pour le modifier.
 - À retenir : defiance bar = barre de défiance (pas « barre de défi ») ; challenge mote = particule de défi (« mode défi » dans l'usage) ; Seeker = Fureteur.
 - L'aide et les extraits de l'outil 1 écrivent encore « barre de défi » : corriger en rédigeant.
+
+## Générateur (outil 4)
+
+- Noms français des boss de l'aile 8 : l'API ne les donne en entier que dans les succès « Raid : … » (Greer, le porte-fléau ; Decima, l'antienne de la tempête ; Ura, la vapeur fulminante).
+- L'API ne rattache pas les succès à un boss. L'outil les attribue d'après leur condition ; ceux qui ne nomment aucun boss vont dans la page de statut.
+- Le wiki ne donne en tête que les PV et l'enrage d'une des Statues de Grenth, et aucun PV en tête pour le Trio de bandits et Decima.
