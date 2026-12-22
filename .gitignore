@@ -1,0 +1,14 @@
+# Extraits de l'outil 1 : ils contiennent le texte de GuildJen (tous droits réservés)
+outils/extracteur-wiki/extraits/
+
+# Python
+__pycache__/
+*.pyc
+
+# Fichiers système et d'éditeur
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
