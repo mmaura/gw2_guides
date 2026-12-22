@@ -385,6 +385,11 @@ def lire_succes(boss):
 
 # ---------------------------------------------------------------- images
 
+def place_normale(dossier):
+    """Place du dossier d'un boss dans le dépôt : fiches/raids/aileN/<boss>."""
+    return FICHES / dossier.parent.name / dossier.name
+
+
 class Images:
     """Prépare les images sans rien écrire dans le dossier de la fiche avant la fin."""
 
@@ -394,9 +399,9 @@ class Images:
         self.recup = icones.Recuperateur()
 
     def balise(self, chemin, alt, largeur):
-        # Hors du dépôt (--sortie ailleurs), le lien part de la place normale du dossier, fiches/raids/<boss>,
+        # Hors du dépôt (--sortie ailleurs), le lien part de la place normale du dossier, fiches/raids/aileN/<boss>,
         # pour rester relatif et valable une fois le dossier déplacé.
-        depart = self.dossier if RACINE in self.dossier.parents else FICHES / self.dossier.name
+        depart = self.dossier if RACINE in self.dossier.parents else place_normale(self.dossier)
         lien = Path(os.path.relpath(icones.ICONES / chemin, depart)).as_posix()
         return f'<img src="{lien}" alt="{alt.replace(chr(34), "&quot;")}" width="{largeur}">'
 
@@ -656,7 +661,7 @@ def generer(boss, extrait, dossier, avec_images, jour):
 
 
 def dossier_de(boss, extrait, base):
-    return base / f"aile{boss[0]}-{slug(nom_boss(boss, extrait, Vocabulaire())[0])}"
+    return base / f"aile{boss[0]}" / slug(nom_boss(boss, extrait, Vocabulaire())[0])
 
 
 def lire_extrait(boss, chemin):
@@ -673,7 +678,7 @@ def main():
     p = argparse.ArgumentParser(description="Crée la fiche préremplie et la page de statut d'un boss de raid.")
     p.add_argument("boss", help="nom français ou anglais, même partiel (voir extraire_boss.py --liste)")
     p.add_argument("--extrait", type=Path, metavar="FICHIER", help="extrait de l'outil 1 à réutiliser")
-    p.add_argument("--sortie", type=Path, default=FICHES, help="dossier où créer celui du boss (défaut : fiches/raids)")
+    p.add_argument("--sortie", type=Path, default=FICHES, help="dossier où créer aileN/<boss>/ (défaut : fiches/raids)")
     p.add_argument("--sans-images", action="store_true", help="sans images, icônes ni succès : aucun accès à l'API")
     p.add_argument("--essai", action="store_true", help="affiche le bilan sans créer la fiche ; implique --sans-images")
     a = p.parse_args()
@@ -691,7 +696,7 @@ def main():
         images.recup.enregistrer()
     print(f"{'Essai, rien de créé' if a.essai else 'Créé'} : {dossier}\n  {bilan}\n  extrait à lire : {source}")
     if RACINE not in dossier.parents:
-        print(f"  liens vers icones/ écrits pour {(FICHES / dossier.name).relative_to(RACINE).as_posix()} : "
+        print(f"  liens vers icones/ écrits pour {place_normale(dossier).relative_to(RACINE).as_posix()} : "
               "y placer le dossier pour qu'ils marchent")
     for alerte in dict.fromkeys([*extrait.alertes, *images.alertes]):
         print(f"  ! {alerte}")

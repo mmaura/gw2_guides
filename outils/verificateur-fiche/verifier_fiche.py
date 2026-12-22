@@ -2,7 +2,7 @@
 """Vérifie une fiche de boss de raid et sa page de statut, sans rien modifier (sauf --maj).
 
     python3 outils/verificateur-fiche/verifier_fiche.py                      # toutes les fiches de fiches/raids
-    python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1-gardien-de-la-vallee
+    python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gardien-de-la-vallee
     python3 outils/verificateur-fiche/verifier_fiche.py <fiche.md> --detail --maj
 
 Contrôle les marques laissées par l'outil 4, les liens et les images, le plan du modèle, les images
@@ -377,12 +377,19 @@ def verifier(fiche, maj=False):
 # ---------------------------------------------------------------- entrée
 
 def fiches_de(chemin):
-    """Fiche(s) désignée(s) par un fichier .md ou un dossier : celui d'un boss (aileN-<boss>) ou un dossier parent."""
+    """Fiche(s) désignée(s) par un fichier .md ou un dossier : celui d'un boss (aileN/<boss>), d'une aile ou un dossier parent."""
     if chemin.is_file():
         return [chemin]
     if not chemin.is_dir():
         raise SystemExit(f"Erreur : {chemin} n'existe pas")
-    dossiers = [chemin] if re.match(r"aile\d+-", chemin.name) else sorted(chemin.rglob("aile*-*"))
+    aile = re.compile(r"aile\d+")
+    absolu = chemin.resolve()
+    if aile.fullmatch(absolu.parent.name):
+        dossiers = [chemin]
+    elif aile.fullmatch(absolu.name):
+        dossiers = sorted(chemin.iterdir())
+    else:
+        dossiers = [d for d in sorted(chemin.rglob("aile*/*")) if aile.fullmatch(d.parent.name)]
     return [f for d in dossiers if d.is_dir() for f in sorted(d.glob("*.md")) if f.name != "statut.md"]
 
 

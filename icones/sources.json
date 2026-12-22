@@ -38,6 +38,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/ghastly-prison.png": {
+  "type": "fichier",
+  "en": "Ghastly Prison",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ghastly_Prison.png",
+  "demandes": [
+   "fichier:ghastly prison.png"
+  ],
+  "date": "2026-12-22"
+ },
  "divers/green-guardian-portrait.png": {
   "type": "fichier",
   "en": "Green Guardian portrait",
@@ -77,6 +90,32 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/protective-shadow.png": {
+  "type": "fichier",
+  "en": "Protective Shadow",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Protective_Shadow.png",
+  "demandes": [
+   "fichier:protective shadow.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/rebel.png": {
+  "type": "fichier",
+  "en": "Rebel",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Rebel.png",
+  "demandes": [
+   "fichier:rebel.png"
+  ],
+  "date": "2026-12-22"
+ },
  "divers/red-guardian-portrait.png": {
   "type": "fichier",
   "en": "Red Guardian portrait",
@@ -103,6 +142,58 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/spectral-darkness-overhead-icon.png": {
+  "type": "fichier",
+  "en": "Spectral Darkness (overhead icon)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Spectral_Darkness_(overhead_icon).png",
+  "demandes": [
+   "fichier:spectral darkness (overhead icon).png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/spectral-darkness.png": {
+  "type": "fichier",
+  "en": "Spectral Darkness",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Spectral_Darkness.png",
+  "demandes": [
+   "fichier:spectral darkness.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/spirited-fusion.png": {
+  "type": "fichier",
+  "en": "Spirited Fusion",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Spirited_Fusion.png",
+  "demandes": [
+   "fichier:spirited fusion.png"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/updraft-map-icon.png": {
+  "type": "fichier",
+  "en": "Updraft (map icon)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Updraft_(map_icon).png",
+  "demandes": [
+   "fichier:updraft (map icon).png"
+  ],
+  "date": "2026-12-22"
+ },
  "divers/vale-guardian.png": {
   "type": "divers",
   "en": "Vale Guardian",
@@ -113,6 +204,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Vale_Guardian_portrait.png",
   "demandes": [
    "*:vale guardian"
+  ],
+  "date": "2026-12-22"
+ },
+ "divers/vivid-echo.png": {
+  "type": "fichier",
+  "en": "Vivid Echo",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Vivid_Echo.png",
+  "demandes": [
+   "fichier:vivid echo.png"
   ],
   "date": "2026-12-22"
  },
@@ -413,6 +517,19 @@
   ],
   "date": "2026-12-22"
  },
+ "effets/superspeed.png": {
+  "type": "effet",
+  "en": "Superspeed",
+  "fr": "Super vitesse",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/E04392C3D8ED985125973AEB99D8460C483263F9/103458.png",
+  "demandes": [
+   "effet:superspeed"
+  ],
+  "date": "2026-12-22"
+ },
  "effets/swiftness.png": {
   "type": "effet",
   "en": "Swiftness",
@@ -628,6 +745,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/chillblains.png": {
+  "type": "skill",
+  "en": "Chillblains",
+  "fr": "Engelures",
+  "id": 10605,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/A33F6E0F51AD229AD57ED83D7AC040225DFD0FEA/103138.png",
+  "demandes": [
+   "skill:chillblains"
+  ],
+  "date": "2026-12-22"
+ },
  "skills/devouring-darkness-51647.png": {
   "type": "skill",
   "en": "Devouring Darkness",
@@ -638,6 +768,19 @@
   "url": "https://render.guildwars2.com/file/C6C5B119FBF201FFB46767DDEBE3B11D16FEA96A/2029306.png",
   "demandes": [
    "skill:51647"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/endothermic-shell.png": {
+  "type": "skill",
+  "en": "Endothermic Shell",
+  "fr": "Obus endothermique",
+  "id": 30307,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/7A6304CAC62449F57CD560F2DFEEF33620273E0E/103477.png",
+  "demandes": [
+   "skill:endothermic shell"
   ],
   "date": "2026-12-22"
  },
@@ -693,6 +836,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/inspiring-reinforcement.png": {
+  "type": "skill",
+  "en": "Inspiring Reinforcement",
+  "fr": "Renforcement mobilisateur",
+  "id": 28516,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/6405B93907AE1B1EEBB752AE52BE4280246ED3C4/961457.png",
+  "demandes": [
+   "skill:inspiring reinforcement"
+  ],
+  "date": "2026-12-22"
+ },
  "skills/magnetic-inversion.png": {
   "type": "skill",
   "en": "Magnetic Inversion",
@@ -731,6 +887,32 @@
   "demandes": [],
   "date": "2026-12-22"
  },
+ "skills/photon-blitz.png": {
+  "type": "skill",
+  "en": "Photon Blitz",
+  "fr": "Attaque éclair de photons",
+  "id": 45783,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/BCB4AFB0D811083A5FDF03F0493B67EA1D676C1A/1770403.png",
+  "demandes": [
+   "skill:photon blitz"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/scorched-earth.png": {
+  "type": "skill",
+  "en": "Scorched Earth",
+  "fr": "Terres brûlées",
+  "id": 29923,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/BE01D01CCE7503A4FE1D7F0F0A680EED3230BAAA/1058643.png",
+  "demandes": [
+   "skill:scorched earth"
+  ],
+  "date": "2026-12-22"
+ },
  "skills/shield-of-absorption-9091.png": {
   "type": "skill",
   "en": "Shield of Absorption",
@@ -754,6 +936,32 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Shield_of_Absorption.png",
   "demandes": [
    "*:shield of absorption"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/shield-of-courage.png": {
+  "type": "skill",
+  "en": "Shield of Courage",
+  "fr": "Bouclier de courage",
+  "id": 30029,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/09DE3F47930AFF2B2B3F4C20A401DCA9DC7344CC/1012865.png",
+  "demandes": [
+   "skill:shield of courage"
+  ],
+  "date": "2026-12-22"
+ },
+ "skills/stand-your-ground.png": {
+  "type": "skill",
+  "en": "\"Stand Your Ground!\"",
+  "fr": "\"Tenez bon !\"",
+  "id": 9153,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/7B3B7DFE6C2422C74891CE17E0A3EF15722805F8/103664.png",
+  "demandes": [
+   "skill:stand your ground!"
   ],
   "date": "2026-12-22"
  },

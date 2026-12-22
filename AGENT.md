@@ -10,7 +10,7 @@ Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec
 
 1. Lire ce fichier, puis [l'avancement](memoire/avancement.md) pour savoir quoi faire ensuite.
 2. Avant toute fiche de boss, lire le [modèle des fiches de boss de raid](memoire/fiches-boss-de-raid.md).
-3. Regarder la fiche de référence : [Gardien de la Vallée](fiches/raids/aile1-gardien-de-la-vallee/gardien-de-la-vallee.md) et sa [page de statut](fiches/raids/aile1-gardien-de-la-vallee/statut.md).
+3. Regarder la fiche de référence : [Gardien de la Vallée](fiches/raids/aile1/gardien-de-la-vallee/gardien-de-la-vallee.md) et sa [page de statut](fiches/raids/aile1/gardien-de-la-vallee/statut.md).
 
 ## Organisation du dépôt
 
@@ -23,7 +23,7 @@ Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec
 | `memoire/outils.md` | constats sur les outils et leurs sources |
 | `outils/` | scripts ; chaque outil a son `LISEZMOI.md` |
 | `icones/` | icônes partagées par toutes les fiches ; `sources.json` garde l'origine de chacune |
-| `fiches/raids/aileN-<boss>/` | une fiche : `<boss>.md`, `statut.md`, `images/`, `schemas-source/` |
+| `fiches/raids/aileN/<boss>/` | une fiche, rangée dans le dossier de son aile (`aile1/`, `aile2/`…) : `<boss>.md`, `statut.md`, `images/`, `schemas-source/` |
 
 Les noms de dossiers et de fichiers sont en minuscules, sans accent ni espace, avec des tirets.
 
@@ -44,7 +44,7 @@ Les noms de dossiers et de fichiers sont en minuscules, sans accent ni espace, a
 **Dépôt**
 
 - Il peut devenir public : aucune donnée personnelle, aucun mot de passe, aucun chemin propre à un ordinateur.
-- Utiliser des liens relatifs, valables depuis n'importe quelle copie. Depuis une fiche : `../../../icones/…`.
+- Utiliser des liens relatifs, valables depuis n'importe quelle copie. Depuis une fiche : `../../../../icones/…`.
 - Ne pas faire de commit ni de push sans demande du responsable du projet.
 
 **Mémoire**
@@ -65,7 +65,7 @@ python3 outils/extracteur-wiki/extraire_boss.py "Gorseval" --sections prelim,gui
 
 # 2. Récupérer des icônes et la ligne à coller dans la fiche
 python3 outils/recuperateur-icones/recuperer_icones.py "Célérité" Firebrand --taille 24 \
-  --fiche fiches/raids/aile1-gardien-de-la-vallee/gardien-de-la-vallee.md
+  --fiche fiches/raids/aile1/gardien-de-la-vallee/gardien-de-la-vallee.md
 
 # 3. Trouver le nom officiel d'un terme
 python3 outils/glossaire/glossaire.py "Magic Storm" "Célérité"
@@ -76,10 +76,10 @@ python3 outils/generateur-fiche/generer_fiche.py "Gorseval" --essai   # bilan, s
 python3 outils/generateur-fiche/generer_fiche.py "Gorseval"
 
 # 5. Vérifier une fiche et sa page de statut (toutes les fiches si aucun chemin)
-python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1-gardien-de-la-vallee --detail
+python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gardien-de-la-vallee --detail
 
 # Redessiner les schémas du Gardien de la Vallée
-python3 fiches/raids/aile1-gardien-de-la-vallee/schemas-source/dessiner_schemas.py --sortie /tmp/essai
+python3 fiches/raids/aile1/gardien-de-la-vallee/schemas-source/dessiner_schemas.py --sortie /tmp/essai
 ```
 
 Détails : [extracteur](outils/extracteur-wiki/LISEZMOI.md), [icônes](outils/recuperateur-icones/LISEZMOI.md), [glossaire](outils/glossaire/LISEZMOI.md), [générateur de fiche](outils/generateur-fiche/LISEZMOI.md), [vérificateur](outils/verificateur-fiche/LISEZMOI.md).
@@ -88,7 +88,7 @@ Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et
 
 ## Rédiger une nouvelle fiche de boss
 
-1. Lancer le générateur : il crée `fiches/raids/aileN-<boss>/`, la fiche préremplie, `statut.md` et l'extrait à lire. Passer ensuite le glossaire avec `--extrait` sur cet extrait.
+1. Lancer le générateur : il crée `fiches/raids/aileN/<boss>/`, la fiche préremplie, `statut.md` et l'extrait à lire. Passer ensuite le glossaire avec `--extrait` sur cet extrait.
 2. Remplacer chaque marque `[À RÉDIGER]`, `[À VÉRIFIER]` ou `[À FOURNIR]` en suivant le modèle, et retirer les skills sans intérêt.
 3. Récupérer les autres icônes, puis placer les images propres à la fiche dans son dossier `images/`.
 4. Dessiner les schémas de placement en partant du script de la fiche de référence.

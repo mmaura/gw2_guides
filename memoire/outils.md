@@ -6,6 +6,8 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 
 - Lire l'extrait au lieu des pages web. Il est en anglais ; `--sections` permet de n'en prendre qu'une partie.
 - Le wiki a des captures officielles que l'extracteur ne liste pas : chercher aussi les fichiers au nom du skill ou de l'ennemi (`File:Distributed Magic.jpg`, `File:Seeker.jpg`).
+- Les notes de version du wiki français (`Notes de version/AAAA-MM-JJ`) donnent des noms absents de l'API : Dévoreur de monde (World Eater), Rebelle (Rebel). Le wiki français a aussi « Puissance du pylône bleu » (Blue Pylon Power).
+- MetaBattle décrit l'ordre des motifs de certains boss, que le wiki et GuildJen ne donnent pas ; ses pages peuvent être anciennes.
 
 ## Icônes (outil 2)
 
@@ -25,7 +27,7 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Noms français des boss de l'aile 8 : l'API ne les donne en entier que dans les succès « Raid : … » (Greer, le porte-fléau ; Decima, l'antienne de la tempête ; Ura, la vapeur fulminante).
 - L'API ne rattache pas les succès à un boss. L'outil les attribue d'après leur condition ; ceux qui ne nomment aucun boss vont dans la page de statut.
 - Le wiki ne donne en tête que les PV et l'enrage d'une des Statues de Grenth, et aucun PV en tête pour le Trio de bandits et Decima.
-- Avec `--sortie` hors du dépôt, les liens vers `icones/` sont écrits pour la place normale du dossier, `fiches/raids/<boss>/` (corrigé le 22 décembre 2026 : ils contenaient avant un chemin propre à l'ordinateur).
+- Avec `--sortie` hors du dépôt, les liens vers `icones/` sont écrits pour la place normale du dossier, `fiches/raids/aileN/<boss>/` (corrigé le 22 décembre 2026 : ils contenaient avant un chemin propre à l'ordinateur).
 - Le générateur ajoute ses nouvelles icônes à `icones/` et à `sources.json`, même pour un essai avec `--sortie` : les retirer si la fiche n'est pas gardée.
 
 ## Vérificateur (outil 5)

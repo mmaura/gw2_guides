@@ -8,9 +8,10 @@ Commandes à lancer depuis la racine du dépôt :
 
 ```bash
 python3 outils/verificateur-fiche/verifier_fiche.py                                            # toutes les fiches de fiches/raids
-python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1-gardien-de-la-vallee    # un dossier de boss
-python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1-gardien-de-la-vallee --detail
-python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1-gorseval-le-disparate --maj
+python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gardien-de-la-vallee    # un dossier de boss
+python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1                         # toutes les fiches d'une aile
+python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gardien-de-la-vallee --detail
+python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gorseval-le-disparate --maj
 ```
 
 | Option | Effet |

@@ -25,10 +25,10 @@ Trois gardiens colorés (bleu, vert, rouge) barrent l'accès à l'arène, dans u
 
 ## Mécaniques clés à retenir
 
-1. <img src="../../../icones/skills/monster-skill.png" alt="Distribution de magie" width="24"> **Cercle vert\*** : 4 joueurs dedans avant l'explosion, sinon toute l'escouade perd 80 % de sa vie maximale.
-2. <img src="../../../icones/skills/monster-skill.png" alt="Pointe magique instable" width="24"> **Cercles bleus\*** : en sortir, esquiver ou bloquer, sinon téléportation au hasard dans l'arène.
-3. <img src="../../../icones/divers/seeker-portrait.png" alt="Fureteur" width="24"> **Fureteurs** (Seekers) : orbes rouges à tenir loin du groupe. On ne les tue pas.
-4. <img src="../../../icones/skills/unstable-pylon-31539.png" alt="Pylône instable" width="24"> **Dalles\* allumées** : à partir de 66 %, le sol brûle par tiers. Le tank déplace le boss avant le changement.
+1. <img src="../../../../icones/skills/monster-skill.png" alt="Distribution de magie" width="24"> **Cercle vert\*** : 4 joueurs dedans avant l'explosion, sinon toute l'escouade perd 80 % de sa vie maximale.
+2. <img src="../../../../icones/skills/monster-skill.png" alt="Pointe magique instable" width="24"> **Cercles bleus\*** : en sortir, esquiver ou bloquer, sinon téléportation au hasard dans l'arène.
+3. <img src="../../../../icones/divers/seeker-portrait.png" alt="Fureteur" width="24"> **Fureteurs** (Seekers) : orbes rouges à tenir loin du groupe. On ne les tue pas.
+4. <img src="../../../../icones/skills/unstable-pylon-31539.png" alt="Pylône instable" width="24"> **Dalles\* allumées** : à partir de 66 %, le sol brûle par tiers. Le tank déplace le boss avant le changement.
 
 ## Composition du groupe
 
@@ -36,7 +36,7 @@ Trois gardiens colorés (bleu, vert, rouge) barrent l'accès à l'arène, dans u
 
 **2 heals (dont 1 tank), 8 DPS (dont 1 ou 2 condi).**
 
-Le <img src="../../../icones/divers/red-guardian-portrait.png" alt="Gardien rouge" width="24"> **Gardien rouge se DPS en condi** : les dégâts de frappe (power) ne lui font presque rien.
+Le <img src="../../../../icones/divers/red-guardian-portrait.png" alt="Gardien rouge" width="24"> **Gardien rouge se DPS en condi** : les dégâts de frappe (power) ne lui font presque rien.
 
 ### Rôles spécifiques
 
@@ -44,14 +44,14 @@ Le <img src="../../../icones/divers/red-guardian-portrait.png" alt="Gardien roug
 |---|---|---|
 | **Tank** | 1 | Plus haute Robustesse de l'escouade. Un des deux heals. Oriente et déplace le boss. |
 | **Équipe rouge** | 1 ou 2 | DPS condi. Va au Gardien rouge à chaque séparation. |
-| **Retrait d'avantages\*** | 1 ou 2, hors équipe rouge | Retire <img src="../../../icones/divers/blue-pylon-power.png" alt="Blue Pylon Power" width="24"> Blue Pylon Power (sans nom français connu), qui protège le Gardien bleu. |
+| **Retrait d'avantages\*** | 1 ou 2, hors équipe rouge | Retire <img src="../../../../icones/divers/blue-pylon-power.png" alt="Blue Pylon Power" width="24"> Blue Pylon Power (sans nom français connu), qui protège le Gardien bleu. |
 | **Contrôle des Fureteurs** | 1 ou 2 | Les repousse, les attire ailleurs ou les ralentit. |
 | **Cercles verts** | 4, dont 3 suffisent en séparation | Seulement si l'escouade choisit de les prendre. Joueurs à distance de préférence. |
 
 Skills utiles :
 
-- **Retrait d'avantages** : <img src="../../../icones/skills/mind-spike.png" alt="Pointe mentale" width="24"> Pointe mentale (épée d'Envoûteur), <img src="../../../icones/skills/feast-of-corruption.png" alt="Festin de corruption" width="24"> Festin de corruption ou <img src="../../../icones/skills/devouring-darkness-51647.png" alt="Festin de ténèbres" width="24"> Festin de ténèbres (sceptre de Nécromant), <img src="../../../icones/skills/banish-enchantment-27505.png" alt="Bannissement d'enchantement" width="24"> Bannissement d'enchantement (Revenant).
-- **Contrôle des Fureteurs** : <img src="../../../icones/skills/temporal-curtain.png" alt="Rideau temporel" width="24"> Rideau temporel (focus d'Envoûteur), <img src="../../../icones/skills/shield-of-absorption-9091.png" alt="Bouclier d'absorption" width="24"> Bouclier d'absorption (bouclier de Gardien), <img src="../../../icones/skills/entangle.png" alt="Enchevêtrement" width="24"> Enchevêtrement et <img src="../../../icones/skills/glyph-of-the-tides-29558.png" alt="Glyphe des marées" width="24"> Glyphe des marées (Rôdeur), <img src="../../../icones/skills/magnetic-inversion.png" alt="Inversion magnétique" width="24"> Inversion magnétique (bouclier d'Ingénieur).
+- **Retrait d'avantages** : <img src="../../../../icones/skills/mind-spike.png" alt="Pointe mentale" width="24"> Pointe mentale (épée d'Envoûteur), <img src="../../../../icones/skills/feast-of-corruption.png" alt="Festin de corruption" width="24"> Festin de corruption ou <img src="../../../../icones/skills/devouring-darkness-51647.png" alt="Festin de ténèbres" width="24"> Festin de ténèbres (sceptre de Nécromant), <img src="../../../../icones/skills/banish-enchantment-27505.png" alt="Bannissement d'enchantement" width="24"> Bannissement d'enchantement (Revenant).
+- **Contrôle des Fureteurs** : <img src="../../../../icones/skills/temporal-curtain.png" alt="Rideau temporel" width="24"> Rideau temporel (focus d'Envoûteur), <img src="../../../../icones/skills/shield-of-absorption-9091.png" alt="Bouclier d'absorption" width="24"> Bouclier d'absorption (bouclier de Gardien), <img src="../../../../icones/skills/entangle.png" alt="Enchevêtrement" width="24"> Enchevêtrement et <img src="../../../../icones/skills/glyph-of-the-tides-29558.png" alt="Glyphe des marées" width="24"> Glyphe des marées (Rôdeur), <img src="../../../../icones/skills/magnetic-inversion.png" alt="Inversion magnétique" width="24"> Inversion magnétique (bouclier d'Ingénieur).
 
 # Trash / préliminaires
 
@@ -65,10 +65,10 @@ Chaque gardien est entouré d'une grande zone rouge, l'Aura magique, qui blesse 
 
 | Ennemi | Mécanique | Réaction |
 |---|---|---|
-| <img src="../../../icones/divers/blue-guardian-portrait.png" alt="Gardien bleu" width="36"> **Gardien bleu** | <img src="../../../icones/divers/blue-pylon-power.png" alt="Blue Pylon Power" width="24"> Blue Pylon Power le rend presque insensible aux dégâts. Il le reprend toutes les 10 s, avec <img src="../../../icones/effets/protection.png" alt="Protection" width="24"> Protection. | Retirer ou corrompre ses avantages, puis frapper. |
+| <img src="../../../../icones/divers/blue-guardian-portrait.png" alt="Gardien bleu" width="36"> **Gardien bleu** | <img src="../../../../icones/divers/blue-pylon-power.png" alt="Blue Pylon Power" width="24"> Blue Pylon Power le rend presque insensible aux dégâts. Il le reprend toutes les 10 s, avec <img src="../../../../icones/effets/protection.png" alt="Protection" width="24"> Protection. | Retirer ou corrompre ses avantages, puis frapper. |
 | | Cercle vert toutes les 15 s, explosion après 5 s environ. | S'y placer à 3 selon le wiki, à 4 selon GuildJen. **Y aller à 4 convient dans les deux cas.** |
-| <img src="../../../icones/divers/green-guardian-portrait.png" alt="Gardien vert" width="36"> **Gardien vert** | Cercles bleus sous les joueurs proches toutes les 10 s, explosion après 2 à 3 s. | Sortir, esquiver ou bloquer. |
-| <img src="../../../icones/divers/red-guardian-portrait.png" alt="Gardien rouge" width="36"> **Gardien rouge** | Robustesse extrême : les dégâts de frappe ne lui font presque rien. | Dégâts par altération. |
+| <img src="../../../../icones/divers/green-guardian-portrait.png" alt="Gardien vert" width="36"> **Gardien vert** | Cercles bleus sous les joueurs proches toutes les 10 s, explosion après 2 à 3 s. | Sortir, esquiver ou bloquer. |
+| <img src="../../../../icones/divers/red-guardian-portrait.png" alt="Gardien rouge" width="36"> **Gardien rouge** | Robustesse extrême : les dégâts de frappe ne lui font presque rien. | Dégâts par altération. |
 | | Deux Fureteurs toutes les 15 s, présents 20 s. | Les repousser ou les ralentir. |
 
 ## Stratégie
@@ -96,14 +96,14 @@ La plupart de ces skills n'ont dans le jeu que l'icône générique des monstres
 
 | Icône | Skill | Effet | Signal visuel | Réaction |
 |---|---|---|---|---|
-| <img src="../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Distribution de magie** (Distributed Magic), dit « cercle vert » | Toutes les 15 s, dans la dalle où se trouve le boss. Sans assez de joueurs : 80 % de la vie maximale de chacun. | <img src="images/capture-cercle-vert.jpg" alt="Cercle vert au sol" width="170"> | 4 joueurs debout dans le cercle (3 pour celui du Gardien bleu en séparation), ou toute l'escouade encaisse avec soins et Barrière. Une esquive au moment de l'explosion ne compte pas. |
-| <img src="../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Pointe magique instable** (Unstable Magic Spike), dit « cercle bleu » | Gros dégâts et téléportation au hasard. | <img src="images/capture-cercle-bleu.jpg" alt="Cercle bleu au sol" width="130"><br>Bord de l'écran jaune et grésillement quand on est dedans. | Sortir, esquiver ou bloquer, par exemple avec <img src="../../../icones/effets/aegis.png" alt="Égide" width="24"> Égide. Deux cercles superposés comptent séparément. |
-| <img src="../../../icones/divers/seeker-portrait.png" alt="Fureteur" width="32"> | **Fureteurs**, Pulsation magique (Magic Pulse) | Un par dalle, présent 20 s. Gros dégâts chaque seconde autour de lui. | <img src="images/capture-fureteur.jpg" alt="Fureteur et sa zone de dégâts" width="170"> | Repoussement, Attraction, <img src="../../../icones/effets/chilled.png" alt="Givre" width="24"> Givre, <img src="../../../icones/effets/crippled.png" alt="Infirmité" width="24"> Infirmité, <img src="../../../icones/effets/immobile.png" alt="Immobilisation" width="24"> Immobilisation. Ne pas chercher à le tuer. |
-| <img src="../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Tempête magique** (Magic Storm), à partir de la phase 3 | Le boss s'arrête et projette des orbes. Aucun nouveau cercle vert pendant ce temps. Recharge de 30 s. Sans rupture, elle dure 20 à 30 s (le wiki donne les deux valeurs). | <img src="images/a-fournir-tempete-magique.png" alt="Capture à fournir : Tempête magique" width="170"> | Briser la barre de défiance (2k) sans attendre. |
-| <img src="../../../icones/skills/unstable-pylon-31828.png" alt="Pylône instable, vert" width="32"><br><img src="../../../icones/skills/unstable-pylon-31884.png" alt="Pylône instable, bleu" width="32"><br><img src="../../../icones/skills/unstable-pylon-31539.png" alt="Pylône instable, rouge" width="32"> | **Pylône instable** (Unstable Pylon), dit « dalle allumée » | 2k dégâts par seconde sur la dalle, sans réduction possible. | <img src="images/a-fournir-dalle-allumee.png" alt="Capture à fournir : dalle allumée" width="170"> | Quitter la dalle, si possible avant qu'elle s'allume. |
-| <img src="../../../icones/divers/magic-aura.png" alt="Aura magique" width="32"> | **Aura magique** (Magic Aura) | Dégâts faibles toutes les 3 s pendant tout le combat. | Aucun près du boss ; grande zone rouge autour des gardiens colorés. | Soins de zone. |
-| <img src="../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Tempête de balles** (Bullet Storm) | Orbes blancs lents, dégâts modérés, pendant la séparation. | Orbes qui flottent dans l'arène. | Faire un pas de côté. |
-| <img src="../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Coup de poing** (Punch) | Frappe devant le boss et touche plusieurs cibles. | Le boss fait face au tank. | Tank seul devant, escouade derrière. |
+| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Distribution de magie** (Distributed Magic), dit « cercle vert » | Toutes les 15 s, dans la dalle où se trouve le boss. Sans assez de joueurs : 80 % de la vie maximale de chacun. | <img src="images/capture-cercle-vert.jpg" alt="Cercle vert au sol" width="170"> | 4 joueurs debout dans le cercle (3 pour celui du Gardien bleu en séparation), ou toute l'escouade encaisse avec soins et Barrière. Une esquive au moment de l'explosion ne compte pas. |
+| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Pointe magique instable** (Unstable Magic Spike), dit « cercle bleu » | Gros dégâts et téléportation au hasard. | <img src="images/capture-cercle-bleu.jpg" alt="Cercle bleu au sol" width="130"><br>Bord de l'écran jaune et grésillement quand on est dedans. | Sortir, esquiver ou bloquer, par exemple avec <img src="../../../../icones/effets/aegis.png" alt="Égide" width="24"> Égide. Deux cercles superposés comptent séparément. |
+| <img src="../../../../icones/divers/seeker-portrait.png" alt="Fureteur" width="32"> | **Fureteurs**, Pulsation magique (Magic Pulse) | Un par dalle, présent 20 s. Gros dégâts chaque seconde autour de lui. | <img src="images/capture-fureteur.jpg" alt="Fureteur et sa zone de dégâts" width="170"> | Repoussement, Attraction, <img src="../../../../icones/effets/chilled.png" alt="Givre" width="24"> Givre, <img src="../../../../icones/effets/crippled.png" alt="Infirmité" width="24"> Infirmité, <img src="../../../../icones/effets/immobile.png" alt="Immobilisation" width="24"> Immobilisation. Ne pas chercher à le tuer. |
+| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Tempête magique** (Magic Storm), à partir de la phase 3 | Le boss s'arrête et projette des orbes. Aucun nouveau cercle vert pendant ce temps. Recharge de 30 s. Sans rupture, elle dure 20 à 30 s (le wiki donne les deux valeurs). | <img src="images/a-fournir-tempete-magique.png" alt="Capture à fournir : Tempête magique" width="170"> | Briser la barre de défiance (2k) sans attendre. |
+| <img src="../../../../icones/skills/unstable-pylon-31828.png" alt="Pylône instable, vert" width="32"><br><img src="../../../../icones/skills/unstable-pylon-31884.png" alt="Pylône instable, bleu" width="32"><br><img src="../../../../icones/skills/unstable-pylon-31539.png" alt="Pylône instable, rouge" width="32"> | **Pylône instable** (Unstable Pylon), dit « dalle allumée » | 2k dégâts par seconde sur la dalle, sans réduction possible. | <img src="images/a-fournir-dalle-allumee.png" alt="Capture à fournir : dalle allumée" width="170"> | Quitter la dalle, si possible avant qu'elle s'allume. |
+| <img src="../../../../icones/divers/magic-aura.png" alt="Aura magique" width="32"> | **Aura magique** (Magic Aura) | Dégâts faibles toutes les 3 s pendant tout le combat. | Aucun près du boss ; grande zone rouge autour des gardiens colorés. | Soins de zone. |
+| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Tempête de balles** (Bullet Storm) | Orbes blancs lents, dégâts modérés, pendant la séparation. | Orbes qui flottent dans l'arène. | Faire un pas de côté. |
+| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Coup de poing** (Punch) | Frappe devant le boss et touche plusieurs cibles. | Le boss fait face au tank. | Tank seul devant, escouade derrière. |
 
 ## Déroulé par phase
 
@@ -123,9 +123,9 @@ La plupart de ces skills n'ont dans le jeu que l'icône générique des monstres
 
 | Gardien | PV | Qui | Consigne |
 |---|---|---|---|
-| <img src="../../../icones/divers/red-guardian-portrait.png" alt="Gardien rouge" width="32"> Rouge (sud) | 541k | 1 ou 2 DPS condi | Combattre en évitant le Fureteur, qui apparaît toutes les 15 s. |
-| <img src="../../../icones/divers/blue-guardian-portrait.png" alt="Gardien bleu" width="32"> Bleu (nord-est) | 541k | Reste de l'escouade | Retirer Blue Pylon Power, prendre le cercle vert à 3. |
-| <img src="../../../icones/divers/green-guardian-portrait.png" alt="Gardien vert" width="32"> Vert (nord-ouest) | 723k | 1 joueur l'attire | L'amener près du Gardien bleu pour frapper les deux ensemble. |
+| <img src="../../../../icones/divers/red-guardian-portrait.png" alt="Gardien rouge" width="32"> Rouge (sud) | 541k | 1 ou 2 DPS condi | Combattre en évitant le Fureteur, qui apparaît toutes les 15 s. |
+| <img src="../../../../icones/divers/blue-guardian-portrait.png" alt="Gardien bleu" width="32"> Bleu (nord-est) | 541k | Reste de l'escouade | Retirer Blue Pylon Power, prendre le cercle vert à 3. |
+| <img src="../../../../icones/divers/green-guardian-portrait.png" alt="Gardien vert" width="32"> Vert (nord-ouest) | 723k | 1 joueur l'attire | L'amener près du Gardien bleu pour frapper les deux ensemble. |
 
 - **Affinité** : à l'apparition des gardiens, chaque joueur reçoit l'affinité (rouge, verte ou bleue) de la dalle où il se tient. L'aura d'un gardien d'une autre couleur blesse beaucoup plus. L'équipe rouge doit donc être sur la dalle rouge **avant** la séparation, et les autres sur la dalle bleue.
 - À 1 % de vie, chaque gardien doit être achevé en brisant sa barre de défiance (1k).
@@ -201,16 +201,16 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 
 | Sous-groupe | Rôle | Build | Mis à jour le |
 |---|---|---|---|
-| 1 | Heal célérité, **tank** | <img src="../../../icones/specialisations/herald.png" alt="Héraut" width="24"> Héraut : [Heal Quickness Herald](https://snowcrows.com/builds/raids/revenant/heal-quickness-herald-staff-scepter-shield) | 11/11/2026 |
-| 1 | DPS alacrité, **retrait d'avantages** | <img src="../../../icones/specialisations/scourge.png" alt="Fléau" width="24"> Fléau : [Condition Alacrity Scourge](https://snowcrows.com/builds/raids/necromancer/condition-alacrity-scourge-scepter-torch-pistol) | 15/11/2026 |
-| 1 | DPS power | <img src="../../../icones/specialisations/willbender.png" alt="Subjugueur" width="24"> Subjugueur : [Power Willbender](https://snowcrows.com/builds/raids/guardian/power-willbender-spear-greatsword) | 21/11/2026 |
-| 1 | DPS power | <img src="../../../icones/specialisations/dragonhunter.png" alt="Draconnier" width="24"> Draconnier : [Power Dragonhunter](https://snowcrows.com/builds/raids/guardian/power-dragonhunter-virtues-spear-greatsword) | 05/12/2026 |
-| 1 | DPS power | <img src="../../../icones/specialisations/ritualist.png" alt="Ritualiste" width="24"> Ritualiste : [Power Ritualist](https://snowcrows.com/builds/raids/necromancer/power-ritualist-greatsword-spear) | 18/12/2026 |
-| 2 | Heal alacrité | <img src="../../../icones/specialisations/scourge.png" alt="Fléau" width="24"> Fléau : [Heal Alacrity Scourge](https://snowcrows.com/builds/raids/necromancer/heal-alacrity-scourge-staff-dagger-warhorn) | 11/11/2026 |
-| 2 | DPS célérité | <img src="../../../icones/specialisations/firebrand.png" alt="Incendiaire" width="24"> Incendiaire : [Condition Quickness Firebrand](https://snowcrows.com/builds/raids/guardian/condition-quickness-firebrand-axe-torch-pistol-pistol) | 18/11/2026 |
-| 2 | DPS condi, **équipe rouge** | <img src="../../../icones/specialisations/willbender.png" alt="Subjugueur" width="24"> Subjugueur : [Condition Willbender](https://snowcrows.com/builds/raids/guardian/condition-willbender-pistol-torch-pistol) | 05/12/2026 |
-| 2 | DPS condi, **équipe rouge** | <img src="../../../icones/specialisations/weaver.png" alt="Tissesort" width="24"> Tissesort : [Condition Weaver](https://snowcrows.com/builds/raids/elementalist/condition-weaver-scepter-warhorn) | 05/12/2026 |
-| 2 | DPS power | <img src="../../../icones/specialisations/harbinger.png" alt="Augure" width="24"> Augure : [Power Harbinger](https://snowcrows.com/builds/raids/necromancer/power-harbinger-greatsword-spear) | 12/11/2026 |
+| 1 | Heal célérité, **tank** | <img src="../../../../icones/specialisations/herald.png" alt="Héraut" width="24"> Héraut : [Heal Quickness Herald](https://snowcrows.com/builds/raids/revenant/heal-quickness-herald-staff-scepter-shield) | 11/11/2026 |
+| 1 | DPS alacrité, **retrait d'avantages** | <img src="../../../../icones/specialisations/scourge.png" alt="Fléau" width="24"> Fléau : [Condition Alacrity Scourge](https://snowcrows.com/builds/raids/necromancer/condition-alacrity-scourge-scepter-torch-pistol) | 15/11/2026 |
+| 1 | DPS power | <img src="../../../../icones/specialisations/willbender.png" alt="Subjugueur" width="24"> Subjugueur : [Power Willbender](https://snowcrows.com/builds/raids/guardian/power-willbender-spear-greatsword) | 21/11/2026 |
+| 1 | DPS power | <img src="../../../../icones/specialisations/dragonhunter.png" alt="Draconnier" width="24"> Draconnier : [Power Dragonhunter](https://snowcrows.com/builds/raids/guardian/power-dragonhunter-virtues-spear-greatsword) | 05/12/2026 |
+| 1 | DPS power | <img src="../../../../icones/specialisations/ritualist.png" alt="Ritualiste" width="24"> Ritualiste : [Power Ritualist](https://snowcrows.com/builds/raids/necromancer/power-ritualist-greatsword-spear) | 18/12/2026 |
+| 2 | Heal alacrité | <img src="../../../../icones/specialisations/scourge.png" alt="Fléau" width="24"> Fléau : [Heal Alacrity Scourge](https://snowcrows.com/builds/raids/necromancer/heal-alacrity-scourge-staff-dagger-warhorn) | 11/11/2026 |
+| 2 | DPS célérité | <img src="../../../../icones/specialisations/firebrand.png" alt="Incendiaire" width="24"> Incendiaire : [Condition Quickness Firebrand](https://snowcrows.com/builds/raids/guardian/condition-quickness-firebrand-axe-torch-pistol-pistol) | 18/11/2026 |
+| 2 | DPS condi, **équipe rouge** | <img src="../../../../icones/specialisations/willbender.png" alt="Subjugueur" width="24"> Subjugueur : [Condition Willbender](https://snowcrows.com/builds/raids/guardian/condition-willbender-pistol-torch-pistol) | 05/12/2026 |
+| 2 | DPS condi, **équipe rouge** | <img src="../../../../icones/specialisations/weaver.png" alt="Tissesort" width="24"> Tissesort : [Condition Weaver](https://snowcrows.com/builds/raids/elementalist/condition-weaver-scepter-warhorn) | 05/12/2026 |
+| 2 | DPS power | <img src="../../../../icones/specialisations/harbinger.png" alt="Augure" width="24"> Augure : [Power Harbinger](https://snowcrows.com/builds/raids/necromancer/power-harbinger-greatsword-spear) | 12/11/2026 |
 
 **À savoir sur ces builds**
 
@@ -234,10 +234,10 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 
 | | Succès | Condition | Points | Point de maîtrise |
 |---|---|---|---|---|
-| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Dans la Vallée oh oh** | Vaincre le Gardien de la Vallée. | 10 <img src="../../../icones/divers/ap.png" alt="Points de succès" width="20"> | <img src="../../../icones/divers/mastery-point-heart-of-thorns.png" alt="Point de maîtrise Heart of Thorns" width="28"> Heart of Thorns (HoT) |
-| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Arlequin** | Obtenir l'affinité de chaque pylône une fois et vaincre le boss. | 1 <img src="../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Fuyez pauvres fous** | Ne pas être touché par Tempête magique et vaincre le boss. | 2 <img src="../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Bruit blanc** | Tuer les trois gardiens d'une séparation dans les 10 s suivant la mort du premier, puis vaincre le boss. | 3 <img src="../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Dans la Vallée oh oh** | Vaincre le Gardien de la Vallée. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | <img src="../../../../icones/divers/mastery-point-heart-of-thorns.png" alt="Point de maîtrise Heart of Thorns" width="28"> Heart of Thorns (HoT) |
+| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Arlequin** | Obtenir l'affinité de chaque pylône une fois et vaincre le boss. | 1 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Fuyez pauvres fous** | Ne pas être touché par Tempête magique et vaincre le boss. | 2 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Bruit blanc** | Tuer les trois gardiens d'une séparation dans les 10 s suivant la mort du premier, puis vaincre le boss. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 Ces succès n'ont pas d'icône propre dans le jeu : l'icône est celle de leur catégorie, « Vallée des esprits ».
 

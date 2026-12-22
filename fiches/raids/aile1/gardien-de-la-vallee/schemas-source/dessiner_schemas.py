@@ -1,8 +1,8 @@
 """Dessine les schémas de la fiche et prépare ses captures. Dépendances : numpy et Pillow.
 
-    python3 fiches/raids/aile1-gardien-de-la-vallee/schemas-source/dessiner_schemas.py                 # écrit dans le dossier images/ de la fiche
-    python3 fiches/raids/aile1-gardien-de-la-vallee/schemas-source/dessiner_schemas.py --sortie /tmp/essai  # écrit ailleurs, sans toucher à la fiche
-    python3 fiches/raids/aile1-gardien-de-la-vallee/schemas-source/dessiner_schemas.py --police /chemin/vers/une-police-grasse.ttf
+    python3 fiches/raids/aile1/gardien-de-la-vallee/schemas-source/dessiner_schemas.py                 # écrit dans le dossier images/ de la fiche
+    python3 fiches/raids/aile1/gardien-de-la-vallee/schemas-source/dessiner_schemas.py --sortie /tmp/essai  # écrit ailleurs, sans toucher à la fiche
+    python3 fiches/raids/aile1/gardien-de-la-vallee/schemas-source/dessiner_schemas.py --police /chemin/vers/une-police-grasse.ttf
 """
 import argparse, math, os, numpy as np
 from pathlib import Path
@@ -12,7 +12,7 @@ a=argparse.ArgumentParser(description="Schémas de la fiche Gardien de la Vallé
 a.add_argument("--sortie",type=Path,default=ICI.parent/"images")
 a.add_argument("--police",help="police grasse TrueType (défaut : DejaVu Sans Bold)")
 a=a.parse_args()
-W=f"{ICI}/captures/"; I=f"{ICI.parents[3]}/icones/"
+W=f"{ICI}/captures/"; I=f"{ICI.parents[4]}/icones/"
 OUT=f"{a.sortie}/"; os.makedirs(OUT,exist_ok=True)
 def trouver_police():
     for nom in [a.police] if a.police else ["DejaVuSans-Bold.ttf","/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf","/usr/share/fonts/TTF/DejaVuSans-Bold.ttf","/usr/share/fonts/dejavu-sans-fonts/DejaVuSans-Bold.ttf","arialbd.ttf","Arial Bold.ttf"]:

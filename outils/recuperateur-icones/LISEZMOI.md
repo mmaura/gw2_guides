@@ -12,7 +12,7 @@ python3 outils/recuperateur-icones/recuperer_icones.py --lot boons --lot profess
 python3 outils/recuperateur-icones/recuperer_icones.py "skill:31539"                  # par identifiant
 python3 outils/recuperateur-icones/recuperer_icones.py "Vale Guardian"                # portrait du boss
 python3 outils/recuperateur-icones/recuperer_icones.py Quickness --taille 24 \
-  --fiche fiches/raids/aile1-gardien-de-la-vallee/gardien-de-la-vallee.md
+  --fiche fiches/raids/aile1/gardien-de-la-vallee/gardien-de-la-vallee.md
 python3 outils/recuperateur-icones/recuperer_icones.py --chercher "pylône"            # noms EN et FR, identifiants
 ```
 
