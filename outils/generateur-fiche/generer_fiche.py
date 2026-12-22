@@ -394,7 +394,10 @@ class Images:
         self.recup = icones.Recuperateur()
 
     def balise(self, chemin, alt, largeur):
-        lien = Path(os.path.relpath(icones.ICONES / chemin, self.dossier)).as_posix()
+        # Hors du dépôt (--sortie ailleurs), le lien part de la place normale du dossier, fiches/raids/<boss>,
+        # pour rester relatif et valable une fois le dossier déplacé.
+        depart = self.dossier if RACINE in self.dossier.parents else FICHES / self.dossier.name
+        lien = Path(os.path.relpath(icones.ICONES / chemin, depart)).as_posix()
         return f'<img src="{lien}" alt="{alt.replace(chr(34), "&quot;")}" width="{largeur}">'
 
     def locale(self, nom, alt, largeur):
@@ -687,6 +690,9 @@ def main():
             icones.ecrire(dossier / nom, contenu.encode())
         images.recup.enregistrer()
     print(f"{'Essai, rien de créé' if a.essai else 'Créé'} : {dossier}\n  {bilan}\n  extrait à lire : {source}")
+    if RACINE not in dossier.parents:
+        print(f"  liens vers icones/ écrits pour {(FICHES / dossier.name).relative_to(RACINE).as_posix()} : "
+              "y placer le dossier pour qu'ils marchent")
     for alerte in dict.fromkeys([*extrait.alertes, *images.alertes]):
         print(f"  ! {alerte}")
     return 0

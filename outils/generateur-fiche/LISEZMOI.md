@@ -38,7 +38,8 @@ La page de statut compte ces marques au moment de la création ; ce nombre ne se
 
 - L'extrait complet, préliminaires compris, est gardé dans `outils/extracteur-wiki/extraits/` (ignoré par git), même avec `--essai`. C'est lui qu'il faut lire pour rédiger.
 - Aucun texte de GuildJen n'est copié dans la fiche.
-- Sans `--sans-images`, les nouvelles icônes s'ajoutent au dossier partagé `icones/` et à `sources.json`.
+- Sans `--sans-images`, les nouvelles icônes s'ajoutent au dossier partagé `icones/` et à `sources.json`, même si la fiche est créée ailleurs avec `--sortie`.
+- Avec `--sortie` hors du dépôt, les liens vers `icones/` sont écrits pour la place normale du dossier, `fiches/raids/<boss>/` : l'y déplacer pour qu'ils marchent.
 - Un skill de boss reçoit le nom officiel d'un skill qui porte le même nom anglais, parfois un skill de joueur. S'il a plusieurs traductions, la page de statut le signale.
 - Les images que le wiki ne marque pas comme officielles sont écartées et signalées.
 - La liste des skills est volontairement large : retirer ceux qui n'apportent rien au lecteur.
