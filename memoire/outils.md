@@ -25,3 +25,10 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Noms français des boss de l'aile 8 : l'API ne les donne en entier que dans les succès « Raid : … » (Greer, le porte-fléau ; Decima, l'antienne de la tempête ; Ura, la vapeur fulminante).
 - L'API ne rattache pas les succès à un boss. L'outil les attribue d'après leur condition ; ceux qui ne nomment aucun boss vont dans la page de statut.
 - Le wiki ne donne en tête que les PV et l'enrage d'une des Statues de Grenth, et aucun PV en tête pour le Trio de bandits et Decima.
+- Avec `--sortie` hors du dépôt, les liens vers `icones/` partent du dossier de sortie et contiennent un chemin propre à l'ordinateur. Pour un essai, générer dans `fiches/raids/` puis supprimer le dossier, ou corriger les liens ; le vérificateur les signale.
+- Le générateur ajoute ses nouvelles icônes à `icones/` et à `sources.json`, même pour un essai avec `--sortie` : les retirer si la fiche n'est pas gardée.
+
+## Vérificateur (outil 5)
+
+- Essayé sur la fiche de référence (aucune erreur) et sur une fiche de Gorseval tout juste générée (87 marques, aucune erreur).
+- Les numéros de révision du wiki, cités dans les sources des fiches générées, ne sont pas des nombres à abréger : le vérificateur les ignore.

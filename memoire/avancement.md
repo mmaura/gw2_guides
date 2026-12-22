@@ -8,12 +8,12 @@ Mis à jour le 22 décembre 2026.
 - Outil 2 : récupérateur d'icônes. Avantages, altérations, professions et spécialisations d'élite déjà téléchargés.
 - Outil 3 : glossaire français-anglais.
 - Outil 4 : générateur de fiche, qui crée aussi la page de statut. Essayé sur les 24 rencontres ; aucune fiche générée n'est encore dans le dépôt.
+- Outil 5 : vérificateur de fiche (marques, liens et images, plan du modèle, crédit, vocabulaire, nombres, page de statut). Sans erreur ni alerte sur la fiche de référence.
 - Première fiche : [Gardien de la Vallée](../fiches/raids/aile1-gardien-de-la-vallee/gardien-de-la-vallee.md), aile 1, relue et corrigée. Elle sert de référence.
 - Projet réuni dans ce dépôt, qui est désormais le lieu de travail.
 
 ## À faire, dans l'ordre
 
-5. Vérificateur de fiche. Il devra notamment compter les marques `[À RÉDIGER]`, `[À VÉRIFIER]` et `[À FOURNIR]` laissées par l'outil 4.
 6. Générateur de schémas. Base possible : `schemas-source/dessiner_schemas.py` de la première fiche.
 7. Extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir plus bas).
 

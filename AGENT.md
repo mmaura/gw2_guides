@@ -75,13 +75,16 @@ python3 outils/glossaire/glossaire.py --extrait outils/extracteur-wiki/extraits/
 python3 outils/generateur-fiche/generer_fiche.py "Gorseval" --essai   # bilan, sans créer la fiche
 python3 outils/generateur-fiche/generer_fiche.py "Gorseval"
 
+# 5. Vérifier une fiche et sa page de statut (toutes les fiches si aucun chemin)
+python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1-gardien-de-la-vallee --detail
+
 # Redessiner les schémas du Gardien de la Vallée
 python3 fiches/raids/aile1-gardien-de-la-vallee/schemas-source/dessiner_schemas.py --sortie /tmp/essai
 ```
 
-Détails : [extracteur](outils/extracteur-wiki/LISEZMOI.md), [icônes](outils/recuperateur-icones/LISEZMOI.md), [glossaire](outils/glossaire/LISEZMOI.md), [générateur de fiche](outils/generateur-fiche/LISEZMOI.md).
+Détails : [extracteur](outils/extracteur-wiki/LISEZMOI.md), [icônes](outils/recuperateur-icones/LISEZMOI.md), [glossaire](outils/glossaire/LISEZMOI.md), [générateur de fiche](outils/generateur-fiche/LISEZMOI.md), [vérificateur](outils/verificateur-fiche/LISEZMOI.md).
 
-Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et `render.guildwars2.com`. Le glossaire marche sans réseau. L'extracteur écrit dans `outils/extracteur-wiki/extraits/`, que git ignore : sur une nouvelle copie, relancer la commande.
+Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et `render.guildwars2.com`. Le glossaire et le vérificateur marchent sans réseau. L'extracteur écrit dans `outils/extracteur-wiki/extraits/`, que git ignore : sur une nouvelle copie, relancer la commande.
 
 ## Rédiger une nouvelle fiche de boss
 
@@ -90,4 +93,4 @@ Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et
 3. Récupérer les autres icônes, puis placer les images propres à la fiche dans son dossier `images/`.
 4. Dessiner les schémas de placement en partant du script de la fiche de référence.
 5. Compléter `statut.md` : images manquantes, points à vérifier, désaccords entre sources, vocabulaire non officiel.
-6. Contrôler les liens et les images, puis mettre à jour `memoire/avancement.md`.
+6. Lancer le vérificateur et corriger ses erreurs et alertes, puis mettre à jour `memoire/avancement.md`.
