@@ -18,6 +18,9 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Captures d'attaques sur le wiki anglais : regarder aussi les fichiers numérotés, comme « The Key of Ahdashim screenshot N.jpg ».
 - Vidéos officielles vues pour l'aile 7 : la bande-annonce et Guild Chat 87 ne montrent aucune attaque utile.
 
+- PV sur le wiki : la page du raid est plus à jour que celle du boss (Decima : 54,15M contre 60,17M, ancienne valeur).
+- Aile 8 : Snow Crows n'a que des builds et Hardstuck ne se lit pas sans JavaScript. Silverhalf et MetaBattle ont servi à la place.
+
 ## Icônes (outil 2)
 
 - Demander une icône déjà présente la retélécharge, parfois avec un contenu différent, et `skill:<id>` crée un doublon si elle existe sous un autre nom. Regarder d'abord dans `icones/`, puis contrôler `git status`.

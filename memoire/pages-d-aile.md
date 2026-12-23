@@ -32,11 +32,13 @@ Le détail des combats reste dans les fiches de boss : la page d'aile y renvoie.
   | 5 | 1264 | -32 / 1 | 195 |
   | 6 | 1303 | -38 / 12 | 215 |
   | 7 | 1323 | 49 / 12 | 229 |
-  | 8 | 1564 (wiki) | à chercher | 438 |
+  | 8 | 1564 | 1 / 18 | 438 |
 
 - Le wiki a parfois une carte complète de l'aile, plus nette que les tuiles : `File:Salvation Pass map.jpg` (aile 2), `File:Bastion of the Penitent map.jpg` (aile 4). Pour l'aile 7, celle du wiki allemand (`Datei:Schlüssel von Ahdashim Karte.jpg`) n'a pas les traits de secteurs.
+- Tuiles deux fois plus nettes : même adresse avec le niveau 7 (`/1/1/7/<x>/<y>.jpg`) et des coordonnées divisées par 256. Utilisées pour l'aile 8.
+- Captures de lieux : la page du lieu n'en montre souvent aucune, mais `File:<nom anglais du lieu>.jpg` existe presque toujours.
 - Aile horizontale (aile 4) : placer la légende sous le plan.
 - Noms français des maîtrises : API `/v2/masteries?ids=all&lang=fr`. Le glossaire ne les trouve pas.
 - Succès : catégorie de l'aile dans l'API (tableau ci-dessus) ; titres dans `/v2/titles`. Comparer la catégorie entière aux succès cités dans les fiches et la page d'aile : le vérificateur ne signale pas un oubli. Normaliser d'abord les espaces insécables, que l'API met avant certains « : ».
-- « Mentor de raid : … » (5 points) est l'oubli le plus fréquent. L'API ne liste pas ceux de l'Horreur sans âme (9133), de Dhuum (9167) et de Sabir (9165) : les prendre sur le wiki. Paressor et le trio n'en ont pas.
+- « Mentor de raid : … » (5 points) est l'oubli le plus fréquent. L'API ne liste pas ceux de l'Horreur sans âme (9133), de Dhuum (9167) et de Sabir (9165) : les prendre sur le wiki. Paressor et le trio n'en ont pas. Ceux de l'aile 8 rapportent 0 point, et non 5 (API).
 - Le vérificateur (outil 5) ne contrôle pas ces pages : vérifier à part les liens, les images et les ancres.

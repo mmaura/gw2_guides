@@ -20,35 +20,28 @@ Mis à jour le 23 décembre 2026.
 - Aile 5 (23 décembre 2026) : fiches de l'Horreur sans âme, des Statues de Grenth (avec la Rivière des âmes) et de Dhuum, relues une fois, et [page de l'aile](../fiches/raids/aile5/index.md).
 - Aile 6 (23 décembre 2026) : fiches de l'Amalgame conjuré, des Jumeaux Largos et de Qadim, relues une fois, et [page de l'aile](../fiches/raids/aile6/index.md).
 - Aile 7 (23 décembre 2026) : fiches de la cardinale Adina (avec la porte), du cardinal Sabir et de Qadim l'Inégalé, relues une fois, et [page de l'aile](../fiches/raids/aile7/index.md).
+- Aile 8 (23 décembre 2026) : fiches de Greer, de Decima et d'Ura (avec le mode légendaire), relues une fois, et [page de l'aile](../fiches/raids/aile8/index.md). Les huit ailes sont rédigées.
+- [Page des raids](../fiches/raids/index.md) (23 décembre 2026) : raids, strikes et convergences séparés.
 - Fiches de raid rangées par aile : `fiches/raids/aileN/<boss>/` (22 décembre 2026). Outils 4 et 5 adaptés.
 - Onze captures manquantes de l'aile 1 remplacées par des schémas `signal-*.jpg` (23 décembre 2026).
 - Projet réuni dans ce dépôt, qui est désormais le lieu de travail.
 
 ## À faire, dans l'ordre
 
-1. **Aile 8, mont Balrior** : rien n'est rédigé. Les fiches de Greer, Decima et Ura sortent du générateur (environ 300 marques à remplacer, `statut.md` compris). Des schémas et leurs scripts existent dans chaque dossier, mais n'ont pas été relus. Prévoir le mode légendaire d'Ura, puis la page de l'aile.
-2. **`fiches/raids/index.md`**, après l'aile 8 : trois sections séparées. Décisions et liste dans « Page des raids » ci-dessous.
-3. « Mentor de raid » : l'API laisse un blanc dans le texte, mais son palier (`tiers[].count`) et le wiki donnent 1000 joueurs. Remplacer « Aider des joueurs » par « Aider 1k joueurs » dans toutes les fiches, d'un seul coup.
-4. Outil 6 : générateur de schémas. Y inclure les signaux d'attaque (`signal()` et `joueur()`, copiés dans deux scripts). Base conseillée : `aile2/schemas-source/commun.py`, module commun aux scripts des ailes 2 et 3. Il resterait à le déplacer dans `outils/` et à y raccorder l'aile 1, dont les scripts ont chacun leur copie. Celles de Gorseval et de Sabetha dessinent sur la carte vue de dessus, avec un repère simple (centre en 0, bord au rayon 1) et des panneaux côte à côte.
-5. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir plus bas).
+1. « Mentor de raid » : l'API laisse un blanc dans le texte, mais son palier (`tiers[].count`) et le wiki donnent 1000 joueurs. Remplacer « Aider des joueurs » par « Aider 1k joueurs » dans les fiches des ailes 1 à 7, d'un seul coup. L'aile 8 est déjà à jour.
+2. Outil 6 : générateur de schémas. Y inclure les signaux d'attaque (`signal()` et `joueur()`, copiés dans deux scripts). Base conseillée : `aile2/schemas-source/commun.py`, module commun aux scripts des ailes 2 et 3. Il resterait à le déplacer dans `outils/` et à y raccorder l'aile 1, dont les scripts ont chacun leur copie. Celles de Gorseval et de Sabetha dessinent sur la carte vue de dessus, avec un repère simple (centre en 0, bord au rayon 1) et des panneaux côte à côte.
+3. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir plus bas).
 
-En parallèle des fiches : une page `index.md` pour chaque aile, selon le [modèle des pages d'aile](pages-d-aile.md). Faite pour les ailes 1 à 7 ; reste l'aile 8.
+4. Fiches des strikes : aucune n'est commencée. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
+5. Convergences : contenu à ajouter plus tard (voir « Page des raids »).
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
 
 ## Page des raids (`fiches/raids/index.md`)
 
-Demande du responsable du projet, 23 décembre 2026 : séparer raids, strikes et convergences. Les convergences ne sont qu'un emplacement réservé, leur contenu viendra plus tard.
-
-- Le jeu a fusionné les strikes (Strike Missions) avec les raids le 3 février 2026, sous le nom de rencontres de raid. Garder la séparation demandée et signaler ce changement.
-- **Raids** : huit ailes, il n'y a pas d'aile 9 (wiki, page `Raid`, 26 novembre 2026).
-- **Strikes**, sans fiche pour l'instant (noms anglais, noms français à chercher) :
-  - Jeu de base : Secret Lair of the Snowmen (Hivernel), Old Lion's Court.
-  - Icebrood Saga : Shiverpeaks Pass, Voice of the Fallen and Claw of the Fallen, Fraenir of Jormag, Boneskinner, Whisper of Jormag, Forging Steel, Cold War.
-  - End of Dragons : Aetherblade Hideout, Xunlai Jade Junkyard, Kaineng Overlook, Harvest Temple.
-  - Secrets of the Obscure : Cosmic Observatory, Temple of Febe.
-  - Visions of Eternity : Guardian's Glade (3 février 2026), Nexus of Eternity (15 septembre 2026). Sorties comme rencontres de raid isolées, après la fusion : les ranger ici en le précisant.
-- **Convergences**, pour plus tard : Outer Nayos, Mount Balrior, Nexus of Eternity.
+- Raids, strikes et convergences restent séparés, à la demande du responsable du projet, même si le jeu a fusionné strikes et raids le 3 février 2026.
+- Guardian's Glade et Nexus of Eternity sont rangés avec les strikes, parce qu'ils ne font partie d'aucune aile.
+- La section des convergences est un emplacement réservé. À y mettre : Nayos extérieur (Outer Nayos), mont Balrior, Cœur de l'éternité (Nexus of Eternity).
 - `fiches/raids/index.json` existe déjà (nom, description, bannière vide) : ne pas l'écraser.
 
 ## Déjà tranché, ne pas redemander
@@ -135,3 +128,12 @@ Un changement touche le générateur de fiche, le récupérateur d'icônes et le
 - Dix-huit schémas `signal-*` à remplacer par des captures : 5 pour Adina, 6 pour Sabir, 7 pour Qadim l'Inégalé.
 - Noms officiels non trouvés : Décharge, Bouclier ionique, Follet paralysant, Mains d'érosion et d'éruption.
 - Barres de défiance de Sabir en mode défi et de Qadim l'Inégalé : valeurs inconnues.
+
+## Questions ouvertes sur l'aile 8
+
+- Vingt et un schémas `signal-*` à remplacer par des captures : 8 pour Greer, 7 pour Decima, 6 pour Ura.
+- « Vite fait, bien fait : Mont Balrior » : limite de temps introuvable.
+- Noms officiels non trouvés : Empowering Beast, Proto-Greerling, Dispel, Deterrence, Godsquall Decima.
+- Ura : le geyser de rejeton de Titan apparaît-il quand sa barre est brisée pendant le bond ? Sources en désaccord, à voir en jeu.
+- Sous-groupes et marqueurs : proposés par nous, à essayer en raid.
+- Le reste est dans les pages de statut.
