@@ -113,7 +113,7 @@ La plupart de ces skills n'ont dans le jeu que l'icône générique des monstres
 
 - Le tank amène le boss au bord, sur la limite entre bleu et rouge, et le tourne vers l'extérieur.
 - L'escouade reste groupée derrière le boss. Cette position éloigne le groupe des trois Fureteurs.
-- À 66 %, le boss devient invulnérable et court au centre. Plus il en est loin, plus l'escouade a de temps pour se soigner.
+- À 66 %, le boss devient invulnérable et court au centre. Son trajet laisse un répit, plus long depuis le bord : en profiter pour remonter les vies.
 
 ### Phase 2 : première séparation
 
@@ -176,7 +176,7 @@ Dans les deux cas :
 
 | Rôle | Consignes |
 |---|---|
-| **Tank** | Dos au bord, boss tourné vers l'extérieur. Changer de dalle un peu en avance plutôt qu'en retard. Éviter les cercles bleus sans quitter son poste, ou les bloquer. |
+| **Tank** | Dos au bord, boss tourné vers l'extérieur. Quitter une dalle avant qu'elle s'allume, sans attendre les premiers dégâts. Éviter les cercles bleus sans quitter son poste, ou les bloquer. |
 | **Soigneurs** | Remonter tout le monde avant chaque cercle vert, puis soigner fort juste après. Garder la Barrière et la Protection pour ce moment. |
 | **DPS condi (équipe rouge)** | Être sur la dalle rouge à 66 % et à 33 %. L'équipe rouge n'a normalement pas besoin de soigneur si elle garde l'affinité rouge et évite le Fureteur. |
 | **DPS power** | Aller au Gardien bleu. Frapper après le retrait de Blue Pylon Power. |

@@ -182,7 +182,7 @@ Après un premier essai raté, ces temps peuvent se décaler (bug signalé par l
 - Sabetha quitte l'arène et un lieutenant prend sa place. Les canons continuent.
 - Il n'y a plus de Tir antiaérien ni de Bombe à retardement : le kiter rejoint le groupe.
 - Expulser chaque **bombe lourde** dès qu'elle tombe.
-- Sabetha revient quand le lieutenant est à 25 % de vie, ou au bout d'une minute. Si elle est prête, **Tempête de flammes** part aussitôt.
+- Le lieutenant est seul une minute au plus : le descendre à 25 % de vie fait revenir Sabetha plus tôt. S'attendre à une **Tempête de flammes** dès son retour, si elle est rechargée.
 - Finir le lieutenant avant de reprendre Sabetha.
 
 ## Stratégie
@@ -193,8 +193,8 @@ Après un premier essai raté, ces temps peuvent se décaler (bug signalé par l
 - **Tout le monde peut recevoir la bombe de sapeur.** Régler la touche d'action spéciale avant le combat et lancer sans attendre les 5 s.
 - **Laisser agir le sapeur** jusqu'à ce qu'il ait donné sa bombe : ni contrôle, ni mise à mort avant.
 - **Rapprocher et tuer les autres bandits.** Un larron peut pousser un joueur dans Tempête de flammes.
-- **Canon manqué** : l'ignorer jusqu'à son prochain tour, ou envoyer un remplaçant. Le canonnier en retard garderait Shell-Shocked au moment de son canon suivant.
-- **Fin de combat** : sous 20 à 15 % de vie, arrêter les canons si la plate-forme est encore solide, et finir Sabetha.
+- **Canon manqué** : ne pas y envoyer le canonnier en retard, que Shell-Shocked bloquerait pour son canon suivant. Choisir un remplaçant, ou laisser passer ce tour.
+- **Fin de combat** : sous 20 à 15 % de vie, tout miser sur Sabetha. Si la plate-forme est encore solide, les derniers canons peuvent rester actifs.
 
 ### Consignes par rôle
 
@@ -202,7 +202,7 @@ Après un premier essai raté, ces temps peuvent se décaler (bug signalé par l
 |---|---|
 | **Kiter** | Rester loin de Sabetha, mais à portée du sapeur. Poser les flaques entre les plates-formes de saut, jamais dessus. Revenir au centre pendant Tempête de flammes. |
 | **Canonniers** | Être sur la plate-forme de saut au plus tard 5 s après l'apparition du canon (xx:25 et xx:55 au compteur), quand le sapeur arrive, sauf si le mur approche. Ne pas être invulnérable au moment de la projection : elle serait annulée. Détruire le canon, puis revenir en deltaplane après le passage du mur ; un courant ascendant à usage unique permet d'attendre. |
-| **Soigneurs** | Soigner fort sous 25 %, quand débris, tourelles et bombes s'ajoutent. Un heal qui kite peut alors échanger sa place avec un DPS à distance. |
+| **Soigneurs** | Soigner fort sous 25 %, quand débris, tourelles et bombes s'ajoutent. Si le kiter est un heal, un DPS à distance prend le relais : l'escouade gagne un soigneur près de Sabetha. |
 | **DPS** | Garder des contrôles pour Mornifle. Frapper le lieutenant d'abord, Sabetha ensuite. |
 | **DPS à distance** | Détruire les tourelles de Karde. |
 

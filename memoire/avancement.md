@@ -26,12 +26,9 @@ En parallèle des fiches : une page `index.md` pour chaque aile, selon le [modè
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
 
-## Droits : à faire avant de publier le site
+## Déjà tranché, ne pas redemander
 
-À rappeler au responsable du projet tant que ce n'est pas fait (noté le 22 décembre 2026).
-
-- [ ] Comparer la mention ArenaNet de [COPYRIGHT.md](../COPYRIGHT.md) aux [conditions officielles](https://www.arena.net/en/legal/content-terms-of-use), et lire les conditions d'usage. La page ne s'affiche que dans un navigateur : c'est au responsable de le faire. La mention actuelle reprend celle de Blish HUD, un autre projet de fans.
-- [ ] Comparer les fiches de l'aile 1 aux textes du wiki et reformuler les passages traduits presque mot à mot : ils relèvent de la GFDL et ne peuvent pas passer sous CC BY-NC-SA 4.0.
+- Mention ArenaNet de [COPYRIGHT.md](../COPYRIGHT.md) : validée par le responsable du projet le 23 décembre 2026.
 
 ## Question ouverte sur le format des images
 

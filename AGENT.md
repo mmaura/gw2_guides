@@ -37,6 +37,7 @@ Les noms de dossiers et de fichiers sont en minuscules, sans accent ni espace, a
 
 - Écrire en français, avec les noms officiels du jeu. Vérifier chaque terme avec le glossaire et signaler les traductions non officielles.
 - Ne rien inventer. Citer les sources ; si elles se contredisent, donner les deux valeurs et le noter dans la page de statut.
+- Ne jamais traduire une phrase du wiki ou d'un guide : reprendre les faits, avec nos propres phrases. Méthode dans le [modèle](memoire/fiches-boss-de-raid.md), « Reformuler les sources dès la rédaction ».
 - Vérifier en ligne ce qui change avec les mises à jour du jeu (builds, équilibrage) et dater l'information.
 
 **Images et droits**
@@ -57,7 +58,7 @@ Les noms de dossiers et de fichiers sont en minuscules, sans accent ni espace, a
 
 - Noter une décision ou un constat durable dans le document de `memoire/` qui traite ce sujet, dès qu'il est connu. Un document par sujet.
 - Une correction qui vaut pour toutes les fiches d'un type s'ajoute au modèle de ce type.
-- Mettre à jour `memoire/avancement.md` à la fin de chaque tâche.
+- Mettre à jour `memoire/avancement.md` à la fin de chaque tâche. Supprimer les points terminés au lieu de les cocher, sauf s'il faut s'en souvenir pour ne pas reposer la question : les garder alors en une ligne sous « Déjà tranché ».
 
 ## Commandes des outils
 
@@ -99,4 +100,5 @@ Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et
 3. Récupérer les autres icônes, puis placer les images propres à la fiche dans son dossier `images/`.
 4. Dessiner les schémas de placement en partant du script de la fiche de référence. Si la capture d'une attaque est introuvable, suivre « Captures d'attaques introuvables » dans le [modèle](memoire/fiches-boss-de-raid.md).
 5. Compléter `statut.md` : images manquantes, points à vérifier, désaccords entre sources, vocabulaire non officiel.
-6. Lancer le vérificateur et corriger ses erreurs et alertes, puis mettre à jour `memoire/avancement.md`.
+6. Comparer la fiche à l'extrait et reformuler toute phrase calquée sur une source.
+7. Lancer le vérificateur et corriger ses erreurs et alertes, puis mettre à jour `memoire/avancement.md`.

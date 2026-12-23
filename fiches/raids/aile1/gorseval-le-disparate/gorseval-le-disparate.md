@@ -88,7 +88,7 @@ Après le Gardien de la Vallée, l'escouade entre dans le Bois des esprits. La r
 
 **2. La fuite**
 
-5. Les plus gros DPS courent vers la barrière suivante. Deux à quatre joueurs, plutôt les soutiens, restent dans les brèches. Il y en a une avant chacune des deux premières barrières, deux avant la troisième et trois avant la dernière.
+5. Se répartir les tâches : la barrière pour les plus gros DPS, les brèches pour deux à quatre joueurs, soutiens de préférence. Nombre de brèches avant chaque barrière : 1, 1, 2, puis 3.
 6. Juste après la troisième barrière, ouvrir le deltaplane pour franchir le vide.
 7. Garder plus de monde dans les brèches avant la dernière barrière.
 
@@ -219,7 +219,7 @@ Pour **la barre de défiance**, choisir avant le combat :
 
 | Rôle | Consignes |
 |---|---|
-| **Tank** | Tourner le boss dos à l'escouade et le garder immobile. S'il s'est éloigné du centre, le changement de phase est plus lent, car il doit y revenir avant que Dévoreur de monde s'arrête. |
+| **Tank** | Tourner le boss dos à l'escouade et le garder immobile. Sauf pour planer, rester près du centre : au changement de phase, Dévoreur de monde continue tant que Gorseval n'a pas rejoint le milieu. |
 | **Soigneurs** | Donner <img src="../../../../icones/effets/aegis.png" alt="Égide" width="24"> Égide ou <img src="../../../../icones/effets/stability.png" alt="Stabilité" width="24"> Stabilité avant chaque Impact spectral. Soigner fort pendant Saccage effroyable : deux explosions de suite sans soin mettent à terre. |
 | **DPS** | Garder les plus gros dégâts pour la fin de phase. Surveiller sa vie sous <img src="../../../../icones/divers/vivid-echo.png" alt="Vivid Echo" width="24"> Vivid Echo. |
 | **DPS à distance** | Nettoyer les orbes proches du centre dès qu'ils apparaissent. |

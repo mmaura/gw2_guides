@@ -66,6 +66,18 @@ Ces listes ne figurent pas dans la fiche.
 - Sources en désaccord : donner les deux valeurs avec leur source, et les lister dans la page de statut.
 - GuildJen est « tous droits réservés » : reformuler en citant, ne pas reprendre ses captures.
 
+## Reformuler les sources dès la rédaction
+
+Décision du 23 décembre 2026. Les textes du wiki (GFDL) et des guides (tous droits réservés) ne peuvent pas passer sous notre licence CC BY-NC-SA, même traduits.
+
+- **Réutilisable** : les faits (chiffres, durées, noms de skills, positions, ordre des événements).
+- **À éviter** : traduire une phrase, ou garder sa tournure et l'enchaînement de ses idées.
+- **Méthode** : noter les faits, fermer la source, puis écrire la consigne du point de vue du joueur (quoi faire, puis pourquoi). Une liste de valeurs vaut mieux qu'une phrase calquée.
+- **Contrôle avant de rendre la fiche** : relire l'extrait de l'outil 1 à côté de la fiche. Regarder surtout les consignes par rôle, le déroulé par phase et les préliminaires, où les phrases calquées de l'aile 1 se trouvaient. Traiter d'abord GuildJen, puis le wiki.
+- **Ne rien changer au sens** : vérifier chiffres et conditions après chaque reformulation.
+
+Exemple. Source : *Moving onto a lit section early is preferred over getting there late*. Calqué : « Changer de dalle un peu en avance plutôt qu'en retard ». Reformulé : « Quitter une dalle avant qu'elle s'allume, sans attendre les premiers dégâts ».
+
 ## Images et icônes
 
 Obligatoires :
