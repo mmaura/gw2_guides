@@ -12,7 +12,7 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Sur le wiki, les images `User …` portent la mention `User image` : ne pas les utiliser.
 - Tuiles de carte : pour l'aile 2, elles ne montrent que la végétation au-dessus des arènes. S'en servir comme fond assombri et dessiner le sol par-dessus.
 - MetaBattle décrit l'ordre des motifs de certains boss, que le wiki et GuildJen ne donnent pas ; ses pages peuvent être anciennes.
-- Vidéos officielles : `yt-dlp` en 360p pour les parcourir, puis `--download-sections '*<début>-<fin>'` en 1080p pour le passage utile. Les sous-titres automatiques (`--write-auto-subs`) disent souvent ce que l'image montre. Vidéos vues pour l'aile 2 : `6PseAcOhag8` (Matthias) et `1ApYM2f12ys` (Paressor) ont servi ; `qqbQgVOMEVw`, `3mllePt-2Tc` et `bja--ZizelI` ne montrent aucune attaque de l'aile.
+- Vidéos officielles : `yt-dlp` en 360p pour les parcourir, puis `--download-sections '*<début>-<fin>'` en 1080p pour le passage utile. Les sous-titres automatiques (`--write-auto-subs`) disent souvent ce que l'image montre. Vidéos vues pour l'aile 2 : `6PseAcOhag8` (Matthias) et `1ApYM2f12ys` (Paressor) ont servi ; `qqbQgVOMEVw`, `3mllePt-2Tc` et `bja--ZizelI` ne montrent aucune attaque de l'aile. Pour l'aile 3 : `rntQy8Mxqqc` (Titan du fort) et `hDXV6DjBHGo` (Xera, 1:15:50, cinématique de fin) ont servi ; `lpXI44O0gdQ` et `HS75M_f6RWU` ne montrent aucune attaque utile.
 
 ## Icônes (outil 2)
 
