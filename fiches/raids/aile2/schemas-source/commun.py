@@ -132,6 +132,11 @@ class Panneau:
         for i in range(60):
             self.calque(lambda d: d.rectangle([50 + i, 175 + i, 849 - i, 774 - i], outline=(*couleur, 235 - 4 * i)))
 
+    def barre(self):
+        # barre de défiance entamée, en haut du cadre gardé par signal()
+        self.calque(lambda d: d.rounded_rectangle((210, 200, 690, 242), 10, fill=(20, 20, 20, 255), outline=(255, 255, 255), width=4))
+        self.calque(lambda d: d.rectangle((220, 209, 600, 233), fill=(90, 210, 230, 255)))
+
     def fini(self):
         if self.titre:
             self.texte(self.titre, COTE / 2, 36, 30)

@@ -238,6 +238,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Arlequin** | Obtenir l'affinité de chaque pylône une fois et vaincre le boss. | 1 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Fuyez pauvres fous** | Ne pas être touché par Tempête magique et vaincre le boss. | 2 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Bruit blanc** | Tuer les trois gardiens d'une séparation dans les 10 s suivant la mort du premier, puis vaincre le boss. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Mentor de raid : Gardien de la Vallée** | Aider des joueurs à le vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 Ces succès n'ont pas d'icône propre dans le jeu : l'icône est celle de leur catégorie, « Vallée des esprits ».
 

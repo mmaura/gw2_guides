@@ -12,6 +12,32 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/arcane-blast.png": {
+  "type": "fichier",
+  "en": "Arcane Blast",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Arcane_Blast.png",
+  "demandes": [
+   "fichier:arcane blast.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/binding-roots.png": {
+  "type": "fichier",
+  "en": "Binding Roots",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Binding_Roots.png",
+  "demandes": [
+   "fichier:binding roots.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/blood-fueled.png": {
   "type": "fichier",
   "en": "Blood Fueled",
@@ -77,6 +103,71 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/bolt-break.png": {
+  "type": "fichier",
+  "en": "Bolt Break",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Bolt_Break.png",
+  "demandes": [
+   "fichier:bolt break.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/break-out.png": {
+  "type": "fichier",
+  "en": "Break Out!",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Break_Out!.png",
+  "demandes": [
+   "fichier:break out!.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/bud-of-the-pale-tree.png": {
+  "type": "fichier",
+  "en": "Bud of the Pale Tree",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Bud_of_the_Pale_Tree.png",
+  "demandes": [
+   "fichier:bud of the pale tree.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/celestial-dash.png": {
+  "type": "fichier",
+  "en": "Celestial Dash",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Celestial_Dash.png",
+  "demandes": [
+   "fichier:celestial dash.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/claim.png": {
+  "type": "fichier",
+  "en": "Claim",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Claim.png",
+  "demandes": [
+   "fichier:claim.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/compromised.png": {
   "type": "fichier",
   "en": "Compromised",
@@ -87,6 +178,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Compromised.png",
   "demandes": [
    "fichier:compromised.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/countdown.png": {
+  "type": "fichier",
+  "en": "Countdown",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Countdown.png",
+  "demandes": [
+   "fichier:countdown.png"
   ],
   "date": "2026-12-23"
  },
@@ -142,6 +246,45 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/exposed-statue-of-darkness.png": {
+  "type": "fichier",
+  "en": "Exposed (Statue of Darkness)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Exposed_(Statue_of_Darkness).png",
+  "demandes": [
+   "fichier:exposed (statue of darkness).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/feeding-frenzy-gw1.png": {
+  "type": "fichier",
+  "en": "Feeding Frenzy (GW1)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Feeding_Frenzy_(GW1).png",
+  "demandes": [
+   "fichier:feeding frenzy (gw1).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/fist.png": {
+  "type": "fichier",
+  "en": "Fist",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Fist.png",
+  "demandes": [
+   "fichier:fist.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/fixated-purple.png": {
   "type": "fichier",
   "en": "Fixated (purple)",
@@ -152,6 +295,45 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Fixated_(purple).png",
   "demandes": [
    "fichier:fixated (purple).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/flash-discharge.png": {
+  "type": "fichier",
+  "en": "Flash Discharge",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Flash_Discharge.png",
+  "demandes": [
+   "fichier:flash discharge.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/floating-mine.png": {
+  "type": "fichier",
+  "en": "Floating Mine",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Floating_Mine.png",
+  "demandes": [
+   "fichier:floating mine.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/flux-disruptor-activate.png": {
+  "type": "fichier",
+  "en": "Flux Disruptor- Activate",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Flux_Disruptor-_Activate.png",
+  "demandes": [
+   "fichier:flux disruptor- activate.png"
   ],
   "date": "2026-12-23"
  },
@@ -194,6 +376,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/grasp-of-joko-effect.png": {
+  "type": "fichier",
+  "en": "Grasp of Joko (effect)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Grasp_of_Joko_(effect).png",
+  "demandes": [
+   "fichier:grasp of joko (effect).png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/green-guardian-portrait.png": {
   "type": "fichier",
   "en": "Green Guardian portrait",
@@ -217,6 +412,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Heat_Wave_(Matthias_Gabrel_effect).png",
   "demandes": [
    "fichier:heat wave (matthias gabrel effect).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/hounds-of-balthazar.png": {
+  "type": "fichier",
+  "en": "Hounds of Balthazar",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Hounds_of_Balthazar.png",
+  "demandes": [
+   "fichier:hounds of balthazar.png"
   ],
   "date": "2026-12-23"
  },
@@ -311,6 +519,45 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/mantra-of-lightning.png": {
+  "type": "fichier",
+  "en": "Mantra of Lightning",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mantra_of_Lightning.png",
+  "demandes": [
+   "fichier:mantra of lightning.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/mantra-of-recovery.png": {
+  "type": "fichier",
+  "en": "Mantra of Recovery",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mantra_of_Recovery.png",
+  "demandes": [
+   "fichier:mantra of recovery.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/mantra-of-signets.png": {
+  "type": "fichier",
+  "en": "Mantra of Signets",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mantra_of_Signets.png",
+  "demandes": [
+   "fichier:mantra of signets.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/mastery-point-heart-of-thorns.png": {
   "type": "fichier",
   "en": "Mastery point (Heart of Thorns)",
@@ -323,6 +570,32 @@
    "fichier:mastery point (heart of thorns).png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/mastery-point-janthir-wilds.png": {
+  "type": "fichier",
+  "en": "Mastery point (Janthir Wilds)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mastery_point_(Janthir_Wilds).png",
+  "demandes": [
+   "fichier:mastery point (janthir wilds).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/mastery-point-path-of-fire.png": {
+  "type": "fichier",
+  "en": "Mastery point (Path of Fire)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mastery_point_(Path_of_Fire).png",
+  "demandes": [
+   "fichier:mastery point (path of fire).png"
+  ],
+  "date": "2026-12-23"
  },
  "divers/nauseated.png": {
   "type": "fichier",
@@ -363,6 +636,32 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/playback-mode.png": {
+  "type": "fichier",
+  "en": "Playback Mode",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Playback_Mode.png",
+  "demandes": [
+   "fichier:playback mode.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/protect.png": {
+  "type": "fichier",
+  "en": "Protect",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Protect.png",
+  "demandes": [
+   "fichier:protect.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/protective-shadow.png": {
   "type": "fichier",
   "en": "Protective Shadow",
@@ -386,6 +685,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Radiant_Attunement_overhead_icon.png",
   "demandes": [
    "fichier:radiant attunement overhead icon.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/reaper-of-grenth.png": {
+  "type": "fichier",
+  "en": "Reaper of Grenth",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Reaper_of_Grenth.png",
+  "demandes": [
+   "fichier:reaper of grenth.png"
   ],
   "date": "2026-12-23"
  },
@@ -441,6 +753,32 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/shared-agony-skill.png": {
+  "type": "fichier",
+  "en": "Shared Agony (skill)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Shared_Agony_(skill).png",
+  "demandes": [
+   "fichier:shared agony (skill).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/shared-agony.png": {
+  "type": "fichier",
+  "en": "Shared Agony",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Shared_Agony.png",
+  "demandes": [
+   "fichier:shared agony.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/shell-shocked.png": {
   "type": "fichier",
   "en": "Shell-Shocked",
@@ -467,6 +805,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/skill.png": {
+  "type": "fichier",
+  "en": "Skill",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Skill.png",
+  "demandes": [
+   "fichier:skill.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/snowstorm-matthias-gabrel-effect.png": {
   "type": "fichier",
   "en": "Snowstorm (Matthias Gabrel effect)",
@@ -477,6 +828,32 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Snowstorm_(Matthias_Gabrel_effect).png",
   "demandes": [
    "fichier:snowstorm (matthias gabrel effect).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/soul-siphon.png": {
+  "type": "fichier",
+  "en": "Soul Siphon",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Soul_Siphon.png",
+  "demandes": [
+   "fichier:soul siphon.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/soul-swarm-effect.png": {
+  "type": "fichier",
+  "en": "Soul Swarm (effect)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Soul_Swarm_(effect).png",
+  "demandes": [
+   "fichier:soul swarm (effect).png"
   ],
   "date": "2026-12-23"
  },
@@ -519,6 +896,45 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/summon-healing-spring.png": {
+  "type": "fichier",
+  "en": "Summon Healing Spring",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Summon_Healing_Spring.png",
+  "demandes": [
+   "fichier:summon healing spring.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/symbol-of-judgment.png": {
+  "type": "fichier",
+  "en": "Symbol of Judgment",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Symbol_of_Judgment.png",
+  "demandes": [
+   "fichier:symbol of judgment.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/tailor-icon-white.png": {
+  "type": "fichier",
+  "en": "Tailor Icon White",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Tailor_Icon_White.png",
+  "demandes": [
+   "fichier:tailor icon white.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/target.png": {
   "type": "fichier",
   "en": "Target!",
@@ -531,6 +947,58 @@
    "fichier:target!.png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/tear-instability.png": {
+  "type": "fichier",
+  "en": "Tear Instability",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Tear_Instability.png",
+  "demandes": [
+   "fichier:tear instability.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/temp-icon-red.png": {
+  "type": "fichier",
+  "en": "Temp icon (red)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Temp_icon_(red).png",
+  "demandes": [
+   "fichier:temp icon (red).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/temp-icon-teal.png": {
+  "type": "fichier",
+  "en": "Temp icon (teal)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Temp_icon_(teal).png",
+  "demandes": [
+   "fichier:temp icon (teal).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/throw-balloon.png": {
+  "type": "fichier",
+  "en": "Throw Balloon",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Throw_Balloon.png",
+  "demandes": [
+   "fichier:throw balloon.png"
+  ],
+  "date": "2026-12-23"
  },
  "divers/time-bomb-spirit-vale.png": {
   "type": "fichier",
@@ -558,6 +1026,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/unnatural-signet.png": {
+  "type": "fichier",
+  "en": "Unnatural Signet",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Unnatural_Signet.png",
+  "demandes": [
+   "fichier:unnatural signet.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/unrelenting-assault.png": {
   "type": "fichier",
   "en": "Unrelenting Assault",
@@ -568,6 +1049,32 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Unrelenting_Assault.png",
   "demandes": [
    "fichier:unrelenting assault.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/unseen-burden-deimos.png": {
+  "type": "fichier",
+  "en": "Unseen Burden (Deimos)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Unseen_Burden_(Deimos).png",
+  "demandes": [
+   "fichier:unseen burden (deimos).png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/unseen-burden.png": {
+  "type": "fichier",
+  "en": "Unseen Burden",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Unseen_Burden.png",
+  "demandes": [
+   "fichier:unseen burden.png"
   ],
   "date": "2026-12-23"
  },
@@ -596,6 +1103,19 @@
    "fichier:updraft (map icon).png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/updraft.png": {
+  "type": "fichier",
+  "en": "Updraft",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Updraft.png",
+  "demandes": [
+   "fichier:updraft.png"
+  ],
+  "date": "2026-12-23"
  },
  "divers/vale-guardian.png": {
   "type": "divers",
@@ -662,6 +1182,45 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/water-attunement.png": {
+  "type": "fichier",
+  "en": "Water Attunement",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Water_Attunement.png",
+  "demandes": [
+   "fichier:water attunement.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/wrath.png": {
+  "type": "fichier",
+  "en": "Wrath",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Wrath.png",
+  "demandes": [
+   "fichier:wrath.png"
+  ],
+  "date": "2026-12-23"
+ },
+ "divers/wurm-spit.png": {
+  "type": "fichier",
+  "en": "Wurm Spit",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Wurm_Spit.png",
+  "demandes": [
+   "fichier:wurm spit.png"
+  ],
+  "date": "2026-12-23"
+ },
  "divers/xeras-embrace.png": {
   "type": "fichier",
   "en": "Xera's Embrace",
@@ -715,6 +1274,19 @@
    "effet:alacrity"
   ],
   "date": "2026-12-22"
+ },
+ "effets/basilisk-venom.png": {
+  "type": "effet",
+  "en": "Basilisk Venom",
+  "fr": "Venin de basilic",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/535F5CFC1D9C09F437A3B05F39CFD044434CDDBC/104109.png",
+  "demandes": [
+   "effet:basilisk venom"
+  ],
+  "date": "2026-12-23"
  },
  "effets/bleeding.png": {
   "type": "effet",
@@ -795,6 +1367,19 @@
    "effet:crippled"
   ],
   "date": "2026-12-22"
+ },
+ "effets/daze.png": {
+  "type": "effet",
+  "en": "Daze",
+  "fr": "Stupeur",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/9AE125E930C92FEA0DD99E7EBAEDE4CF5EC556B6/433474.png",
+  "demandes": [
+   "effet:stupeur"
+  ],
+  "date": "2026-12-23"
  },
  "effets/exposed.png": {
   "type": "effet",
@@ -958,6 +1543,19 @@
    "effet:resolution"
   ],
   "date": "2026-12-22"
+ },
+ "effets/rite-of-the-great-dwarf.png": {
+  "type": "effet",
+  "en": "Rite of the Great Dwarf",
+  "fr": "Rituel du Grand Nain",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/D8AEB219F1A057F3F4E47E5E54A12BBABFC8474F/961437.png",
+  "demandes": [
+   "*:rituel du grand nain"
+  ],
+  "date": "2026-12-23"
  },
  "effets/slow.png": {
   "type": "effet",
@@ -1200,6 +1798,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/advance-9084.png": {
+  "type": "skill",
+  "en": "\"Advance!\"",
+  "fr": "\"En avant !\"",
+  "id": 9084,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/4EB81AB80FA319D32A1A11566EA10639A14AC708/103635.png",
+  "demandes": [
+   "skill:9084"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/banish-enchantment-27505.png": {
   "type": "skill",
   "en": "Banish Enchantment",
@@ -1212,6 +1823,19 @@
    "skill:27505"
   ],
   "date": "2026-12-22"
+ },
+ "skills/battle-standard.png": {
+  "type": "skill",
+  "en": "Battle Standard",
+  "fr": "Étendard",
+  "id": 14419,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/EFA30928146834B9F1F4C2C3E8DE9A446553DF5C/103707.png",
+  "demandes": [
+   "*:etendard"
+  ],
+  "date": "2026-12-23"
  },
  "skills/binding-blade-9147.png": {
   "type": "skill",
@@ -1278,6 +1902,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/defense-field-30027.png": {
+  "type": "skill",
+  "en": "Defense Field",
+  "fr": "Champ de défense",
+  "id": 30027,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/0D0C05CAE794150306C01DA4C9D09B11260DA79D/1058598.png",
+  "demandes": [
+   "skill:30027"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/devouring-darkness-51647.png": {
   "type": "skill",
   "en": "Devouring Darkness",
@@ -1316,6 +1953,19 @@
    "skill:endothermic shell"
   ],
   "date": "2026-12-22"
+ },
+ "skills/endure-pain-14392.png": {
+  "type": "skill",
+  "en": "Endure Pain",
+  "fr": "Résistance à la douleur",
+  "id": 14392,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/9D66F0BCCEC7A7C344170659D4CF7C7E3ECF0C60/102867.png",
+  "demandes": [
+   "skill:14392"
+  ],
+  "date": "2026-12-23"
  },
  "skills/entangle.png": {
   "type": "skill",
@@ -1395,6 +2045,19 @@
   ],
   "date": "2026-12-23"
  },
+ "skills/garish-pillar-44428.png": {
+  "type": "skill",
+  "en": "Garish Pillar",
+  "fr": "Pilier voyant",
+  "id": 44428,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/DFBEE101026A00E7AF0E1A023F6B21E291650795/1770536.png",
+  "demandes": [
+   "skill:44428"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/glyph-of-the-stars-31677.png": {
   "type": "skill",
   "en": "Glyph of the Stars",
@@ -1431,6 +2094,19 @@
   "url": "https://render.guildwars2.com/file/636CBDAB7A6026B62FF2317CD610D7414FDEC99C/1012881.png",
   "demandes": [
    "skill:30359"
+  ],
+  "date": "2026-12-23"
+ },
+ "skills/hallowed-ground-9253.png": {
+  "type": "skill",
+  "en": "Hallowed Ground",
+  "fr": "Sol consacré",
+  "id": 9253,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/06C916D4A05B790110976BD61E7DDE6932B5B2C6/103676.png",
+  "demandes": [
+   "skill:9253"
   ],
   "date": "2026-12-23"
  },
@@ -1499,6 +2175,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/lunar-impact-31318.png": {
+  "type": "skill",
+  "en": "Lunar Impact",
+  "fr": "Impact lunaire",
+  "id": 31318,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/2708F4B3239D05C7A063FDC37838C9EFF5FCED50/1128625.png",
+  "demandes": [
+   "skill:31318"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/magnetic-inversion.png": {
   "type": "skill",
   "en": "Magnetic Inversion",
@@ -1511,6 +2200,19 @@
    "*:inversion magnetique"
   ],
   "date": "2026-12-22"
+ },
+ "skills/mantra-of-liberation.png": {
+  "type": "skill",
+  "en": "Mantra of Liberation",
+  "fr": "Mantra de libération",
+  "id": 43357,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/2BF01DA54BCDCEC209E503774C047E1DC5DAE126/1770460.png",
+  "demandes": [
+   "*:mantra de liberation"
+  ],
+  "date": "2026-12-23"
  },
  "skills/mass-invisibility-10245.png": {
   "type": "skill",
@@ -1563,6 +2265,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/point-blank-shot-12511.png": {
+  "type": "skill",
+  "en": "Point-Blank Shot",
+  "fr": "Tir à bout portant",
+  "id": 12511,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/0C976CDCD10C3A7F4E54CABDC09ABEB6C1CB230D/103251.png",
+  "demandes": [
+   "skill:12511"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/portal-entre-10197.png": {
   "type": "skill",
   "en": "Portal Entre",
@@ -1576,6 +2291,32 @@
   ],
   "date": "2026-12-23"
  },
+ "skills/protective-solace-26821.png": {
+  "type": "skill",
+  "en": "Protective Solace",
+  "fr": "Réconfort protecteur",
+  "id": 26821,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/D5B16367CFE84826CCC80E92EE785F202AE9F200/1013017.png",
+  "demandes": [
+   "skill:26821"
+  ],
+  "date": "2026-12-23"
+ },
+ "skills/rebound-29968.png": {
+  "type": "skill",
+  "en": "\"Rebound!\"",
+  "fr": "\"Reprenez-vous !\"",
+  "id": 29968,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/7B1B6E07A10B0FE8CED391354390EE993F51C3F7/1029984.png",
+  "demandes": [
+   "skill:29968"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/renewed-focus-9154.png": {
   "type": "skill",
   "en": "Renewed Focus",
@@ -1586,6 +2327,19 @@
   "url": "https://render.guildwars2.com/file/344C7EEC3F6FE10568720E4F75EF91C37A58C43C/103665.png",
   "demandes": [
    "skill:9154"
+  ],
+  "date": "2026-12-23"
+ },
+ "skills/sanctuary-9128.png": {
+  "type": "skill",
+  "en": "Sanctuary",
+  "fr": "Sanctuaire",
+  "id": 9128,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/2E31D763EA1D05432949EBB39603CD6DBBE29870/103541.png",
+  "demandes": [
+   "skill:9128"
   ],
   "date": "2026-12-23"
  },
@@ -1693,6 +2447,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/skull-crack-14414.png": {
+  "type": "skill",
+  "en": "Skull Crack",
+  "fr": "Brise-crâne",
+  "id": 14414,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/F4F19D3AA21DD174389D01ACD9D76433750CE9DF/103280.png",
+  "demandes": [
+   "skill:14414"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/slow-burn-34464.png": {
   "type": "skill",
   "en": "Slow Burn",
@@ -1719,6 +2486,19 @@
   ],
   "date": "2026-12-23"
  },
+ "skills/spirit-of-nature.png": {
+  "type": "skill",
+  "en": "Spirit of Nature",
+  "fr": "Esprit de la Nature",
+  "id": 12569,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/E23D450D539B92FE0D36DEDF1B2D6010A961E612/104011.png",
+  "demandes": [
+   "*:esprit de la nature"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/stand-your-ground.png": {
   "type": "skill",
   "en": "\"Stand Your Ground!\"",
@@ -1742,6 +2522,32 @@
   "url": "https://render.guildwars2.com/file/CB54A104F1B64FD26D24F3F55C05DDD2631619D5/1128627.png",
   "demandes": [
    "skill:31496"
+  ],
+  "date": "2026-12-23"
+ },
+ "skills/surge-of-the-mists-28978.png": {
+  "type": "skill",
+  "en": "Surge of the Mists",
+  "fr": "Impulsion des Brumes",
+  "id": 28978,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/F4355F2FB422A7C316EDCBF6E897EC9A72C4D26D/1012999.png",
+  "demandes": [
+   "skill:28978"
+  ],
+  "date": "2026-12-23"
+ },
+ "skills/swirling-winds-5530.png": {
+  "type": "skill",
+  "en": "Swirling Winds",
+  "fr": "Vents tourbillonnants",
+  "id": 5530,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/2931CBED030FDBF30F0A0B293A0010925B90FDA6/103250.png",
+  "demandes": [
+   "skill:5530"
   ],
   "date": "2026-12-23"
  },
@@ -1833,6 +2639,32 @@
   "url": "https://render.guildwars2.com/file/73CD1C36D50DD05FA009A5119166AF9BF665B5F1/103566.png",
   "demandes": [
    "skill:10607"
+  ],
+  "date": "2026-12-23"
+ },
+ "skills/well-of-precognition-29526.png": {
+  "type": "skill",
+  "en": "Well of Precognition",
+  "fr": "Puits de précognition",
+  "id": 29526,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/C91EEC3C35FE97B349C77B2403400DDCB17F5606/1012904.png",
+  "demandes": [
+   "skill:29526"
+  ],
+  "date": "2026-12-23"
+ },
+ "skills/winds-of-disenchantment.png": {
+  "type": "skill",
+  "en": "Winds of Disenchantment",
+  "fr": "Vents de désenchantement",
+  "id": 45333,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/0C185490CB6D7215360704CA345150D807444968/1770659.png",
+  "demandes": [
+   "*:vents de desenchantement"
   ],
   "date": "2026-12-23"
  },
