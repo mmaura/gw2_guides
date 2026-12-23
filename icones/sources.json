@@ -1314,6 +1314,19 @@
   ],
   "date": "2026-12-22"
  },
+ "effets/bloodstone-saturation.png": {
+  "type": "effet",
+  "en": "Bloodstone Saturation",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Heat_Level.png",
+  "demandes": [
+   "effet:bloodstone saturation"
+  ],
+  "date": "2026-12-23"
+ },
  "effets/burning.png": {
   "type": "effet",
   "en": "Burning",
@@ -1326,6 +1339,19 @@
    "effet:burning"
   ],
   "date": "2026-12-22"
+ },
+ "effets/charge-decima.png": {
+  "type": "effet",
+  "en": "Charge (Decima)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Electrical_Buildup.png",
+  "demandes": [
+   "effet:charge (decima)"
+  ],
+  "date": "2026-12-23"
  },
  "effets/chilled.png": {
   "type": "effet",
@@ -1378,6 +1404,45 @@
   "url": "https://render.guildwars2.com/file/9AE125E930C92FEA0DD99E7EBAEDE4CF5EC556B6/433474.png",
   "demandes": [
    "effet:stupeur"
+  ],
+  "date": "2026-12-23"
+ },
+ "effets/debilitated.png": {
+  "type": "effet",
+  "en": "Debilitated",
+  "fr": "Abattement",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/3415104C2CEB01FD90D4351CC8F4E7E2BD9C70B8/2678688.png",
+  "demandes": [
+   "effet:debilitated"
+  ],
+  "date": "2026-12-23"
+ },
+ "effets/deterrence.png": {
+  "type": "effet",
+  "en": "Deterrence",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Luck_of_Kings.png",
+  "demandes": [
+   "effet:deterrence"
+  ],
+  "date": "2026-12-23"
+ },
+ "effets/empowered-effect.png": {
+  "type": "effet",
+  "en": "Empowered (effect)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Might.png",
+  "demandes": [
+   "effet:empowered"
   ],
   "date": "2026-12-23"
  },
@@ -1434,6 +1499,32 @@
   ],
   "date": "2026-12-22"
  },
+ "effets/galvanic-sensitivity.png": {
+  "type": "effet",
+  "en": "Galvanic Sensitivity",
+  "fr": "Sensibilité galvanique",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/11089CFF98086A316D09116537FE0D0A2ED28030/1896037.png",
+  "demandes": [
+   "effet:galvanic sensitivity"
+  ],
+  "date": "2026-12-23"
+ },
+ "effets/harmonic-sensitivity.png": {
+  "type": "effet",
+  "en": "Harmonic Sensitivity",
+  "fr": "Sensibilité harmonique",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/C05BBF7DAC50A55F2DDCE60701635FCC05997BF9/563472.png",
+  "demandes": [
+   "effet:harmonic sensitivity"
+  ],
+  "date": "2026-12-23"
+ },
  "effets/immobile.png": {
   "type": "effet",
   "en": "Immobile",
@@ -1448,6 +1539,19 @@
   ],
   "date": "2026-12-22"
  },
+ "effets/infectious-rot.png": {
+  "type": "effet",
+  "en": "Infectious Rot",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Infectious_Rot.png",
+  "demandes": [
+   "effet:infectious rot"
+  ],
+  "date": "2026-12-23"
+ },
  "effets/might.png": {
   "type": "effet",
   "en": "Might",
@@ -1461,6 +1565,45 @@
    "effet:might"
   ],
   "date": "2026-12-22"
+ },
+ "effets/peal-of-discord.png": {
+  "type": "effet",
+  "en": "Peal of Discord",
+  "fr": "Discorde grondante",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/563F3A97A568FA3BC49BCC27FEA14DDF16EA69C7/831712.png",
+  "demandes": [
+   "effet:peal of discord"
+  ],
+  "date": "2026-12-23"
+ },
+ "effets/peal-of-harmony.png": {
+  "type": "effet",
+  "en": "Peal of Harmony",
+  "fr": "Harmonie grondante",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/514B5C1C503548FC71182EAC979A936DA6253717/2156519.png",
+  "demandes": [
+   "effet:peal of harmony"
+  ],
+  "date": "2026-12-23"
+ },
+ "effets/plague-rot.png": {
+  "type": "effet",
+  "en": "Plague Rot",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Infectious_Rot.png",
+  "demandes": [
+   "effet:plague rot"
+  ],
+  "date": "2026-12-23"
  },
  "effets/poisoned.png": {
   "type": "effet",
@@ -1544,6 +1687,19 @@
   ],
   "date": "2026-12-22"
  },
+ "effets/rising-pressure.png": {
+  "type": "effet",
+  "en": "Rising Pressure",
+  "fr": "Hausse de pression",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Fiery_Tornado_(effect).png",
+  "demandes": [
+   "effet:rising pressure"
+  ],
+  "date": "2026-12-23"
+ },
  "effets/rite-of-the-great-dwarf.png": {
   "type": "effet",
   "en": "Rite of the Great Dwarf",
@@ -1583,6 +1739,19 @@
   ],
   "date": "2026-12-22"
  },
+ "effets/sulfuric-acid.png": {
+  "type": "effet",
+  "en": "Sulfuric Acid",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Grasp_of_Joko_(effect).png",
+  "demandes": [
+   "effet:sulfuric acid"
+  ],
+  "date": "2026-12-23"
+ },
  "effets/superspeed.png": {
   "type": "effet",
   "en": "Superspeed",
@@ -1621,6 +1790,19 @@
    "effet:taunt"
   ],
   "date": "2026-12-22"
+ },
+ "effets/titanic-resistance.png": {
+  "type": "effet",
+  "en": "Titanic Resistance",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Titanic_Resistance.png",
+  "demandes": [
+   "effet:titanic resistance"
+  ],
+  "date": "2026-12-23"
  },
  "effets/torment.png": {
   "type": "effet",
@@ -1902,6 +2084,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/corrosive-poison-cloud.png": {
+  "type": "skill",
+  "en": "Corrosive Poison Cloud",
+  "fr": "Nuage de poison corrosif",
+  "id": 10689,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/2B32FAFBD66F35AB51C3D97E910912AB74DD57A0/102897.png",
+  "demandes": [
+   "skill:corrosive poison cloud"
+  ],
+  "date": "2026-12-23"
+ },
  "skills/defense-field-30027.png": {
   "type": "skill",
   "en": "Defense Field",
@@ -1927,6 +2122,19 @@
    "skill:51647"
   ],
   "date": "2026-12-22"
+ },
+ "skills/dispel-mount-balrior.png": {
+  "type": "skill",
+  "en": "Dispel (Mount Balrior)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Consume_Bloodstone_Fragment.png",
+  "demandes": [
+   "skill:dispel (mount balrior)"
+  ],
+  "date": "2026-12-23"
  },
  "skills/distortion-10192.png": {
   "type": "skill",
@@ -2548,6 +2756,19 @@
   "url": "https://render.guildwars2.com/file/2931CBED030FDBF30F0A0B293A0010925B90FDA6/103250.png",
   "demandes": [
    "skill:5530"
+  ],
+  "date": "2026-12-23"
+ },
+ "skills/tale-of-the-august-queen.png": {
+  "type": "skill",
+  "en": "Tale of the August Queen",
+  "fr": "Conte de l'auguste reine",
+  "id": 76971,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/3FE0BC0317E63419FBCCC374A0D0A358E3A225F7/3680157.png",
+  "demandes": [
+   "skill:tale of the august queen"
   ],
   "date": "2026-12-23"
  },

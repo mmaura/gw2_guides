@@ -16,7 +16,7 @@ from commun import *  # noqa: E402,F403
 C, S = preparer(__file__, "Schémas de la fiche Ura, la vapeur fulminante")
 URA = (C / "Ura.jpg", (.5, .2, .12))
 ECLAT = (C / "Bloodstone_Shard.jpg", (.5, .24, .2))
-FOND = fond_carte(C / "tuile_arene.png", (230, 256), 172, .6, 1)
+FOND = fond_carte(C / "tuile_arene.png", (225, 268), 130, .6, 1)
 VIDE = fond_carte(C / "tuile_arene.png", (230, 256), 110, .45, 5)
 TOXIQUE, SOUFRE = (170, 220, 60, 170), (240, 190, 60, 170)
 
@@ -26,34 +26,35 @@ def geyser(p, a, r, couleur, bord):
     p.cercle(a, r * .28, (50, 40, 25, 255), bord, 3)
 
 
-a = Panneau(FOND, "100 à 70 %")
-for x, y in ((.75, .6), (.52, .48), (.72, .3)):
-    geyser(a, (x, y), .13, TOXIQUE, (210, 255, 110))
-a.tete(*URA, (0, 0), 120)
-for x, y in ((-.3, -.18), (-.38, -.05), (-.24, -.3)):
-    a.joueur((x, y), BLEU, .75)
-a.joueur((-.8, -.45), VERT, .85)
-a.fleche((-.12, -.2), (-.6, -.55), JAUNE, 9)
-a.cercle((-.55, .25), .13, (255, 140, 40, 130), OR, 5)
-a.joueur((-.55, .25), OR, .7)
-b = Panneau(FOND, "70 à 40 %")
-b.tete(*URA, (0, 0), 120)
-for x, y in ((-.3, -.18), (-.38, -.05), (-.24, -.3)):
-    b.joueur((x, y), BLEU, .75)
-geyser(b, (-.36, -.18), .24, (240, 190, 60, 80), (255, 215, 110))
-geyser(b, (.25, .82), .15, SOUFRE, (255, 215, 110))
-geyser(b, (.5, -.35), .13, (255, 90, 50, 170), ROUGE)
-b.jeton("F", (.32, -.3), 24, ROUGE)
-c = Panneau(FOND, "40 à 0 %")
-c.tete(*URA, (0, 0), 120)
-for x, y in ((.7, -.55), (.5, -.42), (.3, -.32), (.45, -.65), (.25, -.6)):
-    geyser(c, (x, y), .12, TOXIQUE, (210, 255, 110))
-geyser(c, (-.6, .6), .15, SOUFRE, (255, 215, 110))
-geyser(c, (.55, .5), .13, (255, 90, 50, 170), ROUGE)
-for x, y in ((-.3, -.1), (-.38, .03), (-.24, -.22)):
-    c.joueur((x, y), BLEU, .75)
-c.joueur((-.85, .1), VERT, .85)
-bande([a, b, c], S / "schema-geysers.jpg", "Vert-jaune : toxique. Jaune : sulfurique. Rouge : rejeton de Titan (F : ennemi). Joueur vert : appât.", 1600)
+def g(x, y):
+    """Position relevée sur un plan de l'arène de 752 x 800 pixels, ramenée au repère du panneau."""
+    return ((.625 * x + 149) * .575 - 225) / 86.7, (275.2 - (.644 * y + 215) * .575) / 86.7
+
+
+DEPART = g(367, 449)
+TOXIQUES = [(610, 383), (542, 254), (594, 516), (542, 442), (460, 365), (425, 238), (517, 593),
+            (448, 472), (366, 331), (446, 607), (371, 481), (268, 375), (331, 605), (224, 515)]
+TITANS = [(390, 346), (502, 411), (494, 521), (355, 552), (290, 445)]
+ZONE = [(100, 390), (115, 300), (200, 185), (290, 120), (415, 125), (420, 175), (325, 260), (235, 320), (205, 400)]
+
+a = Panneau(FOND, "Geysers toxiques : ordre d'apparition")
+a.cercle(DEPART, .2, (90, 170, 255, 90), BLEU, 4)
+a.tete(*URA, DEPART, 100)
+for n, q in enumerate(TOXIQUES, 1):
+    a.jeton(str(n), g(*q), 27, (190, 235, 90))
+bande([a], S / "schema-arene.jpg", "Début : 1. Sous 70 % en défi : 8. Sous 40 % : 7.", 820)
+
+b = Panneau(FOND, "Dès 70 %")
+b.calque(lambda d: d.polygon([b.pos(g(*q)) for q in ZONE], fill=(110, 230, 120, 110), outline=(140, 255, 160, 255)))
+b.texte("Geysers sulfuriques", *b.pos(g(250, 235)), 24, VERT)
+b.tete(*URA, DEPART, 100)
+for q in TITANS:
+    b.jeton("T", g(*q), 27, ROUGE)
+for x, y in ((320, 385), (345, 370), (300, 400)):
+    b.joueur(g(x, y), BLEU, .7)
+b.joueur(g(285, 330), OR, .8)
+b.fleche(g(270, 318), g(225, 280), OR, 8)
+bande([b], S / "schema-phases.jpg", "T : rejeton de Titan. Orange : joueur visé. Places approximatives.", 820)
 
 p = Panneau(VIDE)
 p.cercle((-.45, -.05), .34, (255, 140, 40, 120), OR, 10)
@@ -96,4 +97,5 @@ p.tete(*URA, (0, -.08), 250)
 p.barre()
 signal(p, S / "signal-barre.jpg")
 capture(C / "Ura.jpg", S / "portrait-ura.jpg", 960)
-cote_a_cote([(C / "Toxic_Geyser.jpg", "Geyser toxique", (.5, .5)), (C / "Bloodstone_Shard.jpg", "Éclat de pierre de sang", (.5, .5))], S / "decor-geyser-eclat.jpg", (380, 380))
+cote_a_cote([(C / "Toxic_Geyser.jpg", "Geyser toxique", (.5, .5)), (C / "Bloodstone_Shard.jpg", "Fragment de pierre de sang", (.5, .5))], S / "decor-geyser-eclat.jpg", (380, 380))
+cote_a_cote([(C / "Fumaroller.jpg", "Fumerolle", (.5, .5)), (C / "Ventshot.jpg", "Tirevent", (.5, .5))], S / "portraits-ennemis.jpg", (400, 340))

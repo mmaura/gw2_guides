@@ -40,28 +40,54 @@ def etincelle(p, a, r=.09, n="1"):
     p.texte(n, *p.pos(a), 20, VERT)
 
 
-a = arene("100 à 75 %", {(.72, 0), (.98, 0)})
-a.joueur((.93, -.28), VERT, .9)
-a.fleche((.2, -.08), (.8, -.25), OR, 10)
-for x, y in ((-.3, .1), (-.34, -.06), (-.26, -.2)):
-    a.joueur((x, y), BLEU, .75)
-etincelle(a, (.4, .24))
-b = arene("75 à 40 % : deux groupes", {(.72, 3), (.45, 3)})
-for n, t in enumerate((-32, -20, -8, 4, 16), 1):
-    b.fleche(pol(.3, t), pol(.86, t), ROUGE if n == 3 else OR, 7)
-    b.joueur(pol(.97, t), VERT if n == 3 else JAUNE, .7)
-for x, y in ((-.3, .1), (-.34, -.06), (-.26, -.2)):
-    b.joueur((x, y), BLEU, .75)
-etincelle(b, (-.5, .14))
-c = arene("40 à 0 % : flèche verte", {(.45, 0)})
-for t in (-30, -14, 2, 18):
-    c.fleche(pol(.3, t), pol(.86, t), OR, 7)
-    c.joueur(pol(.97, t), JAUNE, .7)
-c.joueur((1.18, -.02), VERT, .8)
-c.fleche(pol(.24, 180), pol(.9, 180), VERT, 14)
-for x in (-.42, -.55, -.68):
-    c.joueur((x, .06), BLEU, .7)
-bande([a, b, c], S / "schema-groupes.jpg", "Vert : kiter. Jaune : distance. Bleu : mêlée. Points : conduits. Places approximatives.", 1600)
+def equipe(p, places, couleur, k=.75):
+    for x in places:
+        p.joueur(x, couleur, k)
+
+
+MELEE = [pol(.42, t) for t in (106, 122, 138)]
+DISTANCE = [pol(.62, -38), pol(.7, -22), pol(.55, -14), pol(.78, -34)]
+
+a = arene("100 à 75 %", {(.72, 3), (.45, 3)}, -20)
+a.fleche(pol(.24, 189), pol(.8, 189), OR, 10)
+a.joueur(pol(.92, 189), VERT, .9)
+equipe(a, MELEE + [pol(.56, t) for t in (100, 116, 132)], BLEU)
+etincelle(a, pol(.58, 172))
+bande([a], S / "schema-arene.jpg", "Vert : kiter. Bleu : groupe. Points : conduits. Places approximatives.", 820)
+
+b = arene("75 à 40 %", {(.72, 3), (.45, 3)}, -20)
+b.fleche(pol(.24, 200), pol(.92, 200), ROUGE, 10)
+b.joueur(pol(1.14, 200), VERT, .9)
+for t in (-38, -30, -22, -14):
+    b.fleche(pol(.24, t), pol(.5, t), OR, 6)
+equipe(b, DISTANCE, JAUNE)
+equipe(b, MELEE, BLEU)
+etincelle(b, pol(.58, 172))
+c = arene("40 à 0 %", {(.72, 0), (.45, 0)}, 8)
+for t in (-38, -30, -22, -14):
+    c.fleche(pol(.24, t), pol(.5, t), OR, 6)
+equipe(c, DISTANCE, JAUNE)
+c.joueur(pol(.92, 12), VERT, .9)
+c.fleche(pol(.24, 192), pol(.92, 192), (90, 230, 120), 14)
+equipe(c, [pol(r, 190) for r in (.4, .54, .68)], BLEU)
+bande([b, c], S / "schema-groupes.jpg", "Vert : kiter. Jaune : distance. Bleu : mêlée. Points : conduits. Places approximatives.", 1300)
+
+d = Panneau(FOND, "Mode défi : trois cages")
+for (x, y), t in (((.55, 0), "Decima"), ((-.35, .58), "Rocher"), ((-.35, -.58), "Rocher")):
+    pts = [(x + u, y + v) for u, v in (pol(.36, k * 60) for k in range(6))]
+    for k in range(6):
+        d.calque(lambda e, k=k: e.line((d.pos(pts[k]), d.pos(pts[(k + 1) % 6])), fill=(170, 90, 255, 230), width=8))
+    for q in pts:
+        d.cercle(q, .04, (240, 240, 255, 255), (20, 20, 30), 3)
+    if t == "Decima":
+        d.tete(*DECIMA, (x, y), 100)
+    else:
+        d.jeton("R", (x, y), 36, OR)
+equipe(d, [(-.58, .64), (-.56, .5), (-.42, .76)], JAUNE)
+equipe(d, [(-.16, -.5), (-.18, -.64), (-.3, -.4)], BLEU)
+d.fleche((-.02, .5), (.26, .2), VIOLET, 8)
+d.fleche((-.02, -.5), (.26, -.2), VIOLET, 8)
+bande([d], S / "schema-defi.jpg", "R : rochers. Violet : retour par portail. Places approximatives.", 820)
 
 p = Panneau(VIDE)
 p.fleche((-.6, 0), (.42, 0), OR, 26)
@@ -111,3 +137,4 @@ p.barre()
 signal(p, S / "signal-nova.jpg")
 capture(C / "Decima.jpg", S / "portrait-decima.jpg", 960)
 capture(C / "Enlightened_Conduit.jpg", S / "decor-conduit.jpg", 420)
+capture(C / "Decima_combat.jpg", S / "decor-barrieres.jpg", 960)
