@@ -13,6 +13,10 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Tuiles de carte : pour l'aile 2, elles ne montrent que la végétation au-dessus des arènes. S'en servir comme fond assombri et dessiner le sol par-dessus.
 - MetaBattle décrit l'ordre des motifs de certains boss, que le wiki et GuildJen ne donnent pas ; ses pages peuvent être anciennes.
 - Vidéos officielles : `yt-dlp` en 360p pour les parcourir, puis `--download-sections '*<début>-<fin>'` en 1080p pour le passage utile. Les sous-titres automatiques (`--write-auto-subs`) disent souvent ce que l'image montre. Vidéos vues pour l'aile 2 : `6PseAcOhag8` (Matthias) et `1ApYM2f12ys` (Paressor) ont servi ; `qqbQgVOMEVw`, `3mllePt-2Tc` et `bja--ZizelI` ne montrent aucune attaque de l'aile. Pour l'aile 3 : `rntQy8Mxqqc` (Titan du fort) et `hDXV6DjBHGo` (Xera, 1:15:50, cinématique de fin) ont servi ; `lpXI44O0gdQ` et `HS75M_f6RWU` ne montrent aucune attaque utile.
+- Wiki français : il donne des noms absents de l'API. Exemples : Ruement céleste (Celestial Dash), Avarice (Greed, mais aussi « Avidité » ailleurs), et les ennemis de l'aile 6 sur la page « Gambit de forgeconte », où « Private Reserve » est mal traduit. Les dialogues officiels traduits en donnent aussi (aile 7).
+- Snow Crows : donne des délais absents du wiki, mais intervertit parfois Nikare et Kenut (aile 6). Hardstuck est ancien (environ quatre ans pour l'aile 5).
+- Captures d'attaques sur le wiki anglais : regarder aussi les fichiers numérotés, comme « The Key of Ahdashim screenshot N.jpg ».
+- Vidéos officielles vues pour l'aile 7 : la bande-annonce et Guild Chat 87 ne montrent aucune attaque utile.
 
 ## Icônes (outil 2)
 
@@ -27,6 +31,7 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Les termes choisis pour le projet sont dans `termes.json`. Passer par `--ajouter` pour le modifier.
 - À retenir : defiance bar = barre de défiance (pas « barre de défi ») ; challenge mote = particule de défi (« mode défi » dans l'usage) ; Seeker = Fureteur.
 - L'aide et les extraits de l'outil 1 écrivent encore « barre de défi » : corriger en rédigeant.
+- Noms de l'API à retenir : Taillade (Slash, Dhuum), Perturbateur de flux (Flux Disruptor), Qadim l'Inégalé, cardinale Adina (féminin), cardinal Sabir (masculin).
 
 ## Générateur (outil 4)
 
@@ -40,3 +45,4 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 
 - Essayé sur la fiche de référence (aucune erreur) et sur une fiche de Gorseval tout juste générée (87 marques, aucune erreur).
 - Les numéros de révision du wiki, cités dans les sources des fiches générées, ne sont pas des nombres à abréger : le vérificateur les ignore.
+- « Prête » veut dire que la forme est complète, pas que le contenu est juste : la relecture des ailes 4 à 7 a trouvé des erreurs dans des fiches sans alerte.

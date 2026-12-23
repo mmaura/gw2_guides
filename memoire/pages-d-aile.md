@@ -21,8 +21,22 @@ Le détail des combats reste dans les fiches de boss : la page d'aile y renvoie.
 
 - Images propres à la page dans `aileN/images/`, script et captures d'origine dans `aileN/schemas-source/`. Partir de `dessiner_images.py` de l'aile 1.
 - Bannière : écran de chargement de l'aile sur le wiki (`File:Spirit Vale loading screen.jpg` pour l'aile 1). Captures des lieux : chercher les fichiers au nom du lieu.
-- Plan : tuiles officielles `https://tiles.guildwars2.com/1/1/6/<x>/<y>.jpg` (x et y : coordonnées divisées par 512). Positions et noms français des lieux : API `/v2/continents/1/floors/1/regions/10/maps/<id>?lang=fr` (1062 pour l'aile 1, 1149 pour l'aile 2, 1156 pour l'aile 3 ; à vérifier pour les autres).
-- Le wiki a parfois une carte complète de l'aile (`File:Salvation Pass map.jpg`), plus nette que les tuiles : utilisée pour l'aile 2.
+- Plan : tuiles officielles `https://tiles.guildwars2.com/1/1/6/<x>/<y>.jpg` (x et y : coordonnées divisées par 512). Positions et noms français des lieux : API `/v2/continents/1/floors/1/regions/10/maps/<id>?lang=fr` (étage et région : ceux des ailes 1 à 3 ; voir le tableau pour les autres).
+
+  | Aile | Carte | Étage / région | Catégorie de succès |
+  |---|---|---|---|
+  | 1 | 1062 | 1 / 10 | 124 |
+  | 2 | 1149 | 1 / 10 | 134 |
+  | 3 | 1156 | 1 / 10 | 138 |
+  | 4 | 1188 | non noté | 155 |
+  | 5 | 1264 | -32 / 1 | 195 |
+  | 6 | 1303 | -38 / 12 | 215 |
+  | 7 | 1323 | 49 / 12 | 229 |
+  | 8 | 1564 (wiki) | à chercher | 438 |
+
+- Le wiki a parfois une carte complète de l'aile, plus nette que les tuiles : `File:Salvation Pass map.jpg` (aile 2), `File:Bastion of the Penitent map.jpg` (aile 4). Pour l'aile 7, celle du wiki allemand (`Datei:Schlüssel von Ahdashim Karte.jpg`) n'a pas les traits de secteurs.
+- Aile horizontale (aile 4) : placer la légende sous le plan.
 - Noms français des maîtrises : API `/v2/masteries?ids=all&lang=fr`. Le glossaire ne les trouve pas.
-- Succès : catégorie de l'aile dans l'API (124 pour l'aile 1, 134 pour l'aile 2, 138 pour l'aile 3) ; titres dans `/v2/titles`.
-- Le vérificateur (outil 5) ne contrôle pas ces pages : vérifier les liens à part.
+- Succès : catégorie de l'aile dans l'API (tableau ci-dessus) ; titres dans `/v2/titles`. Comparer la catégorie entière aux succès cités dans les fiches et la page d'aile : le vérificateur ne signale pas un oubli. Normaliser d'abord les espaces insécables, que l'API met avant certains « : ».
+- « Mentor de raid : … » (5 points) est l'oubli le plus fréquent. L'API ne liste pas ceux de l'Horreur sans âme (9133), de Dhuum (9167) et de Sabir (9165) : les prendre sur le wiki. Paressor et le trio n'en ont pas.
+- Le vérificateur (outil 5) ne contrôle pas ces pages : vérifier à part les liens, les images et les ancres.

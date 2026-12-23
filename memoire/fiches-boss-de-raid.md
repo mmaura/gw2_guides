@@ -127,3 +127,23 @@ Le script réécrit toutes les images de la fiche. Une autre version de Pillow p
 - Orientation de l'arène : la vérifier sur la capture et la carte. Hardstuck se trompe sur la dalle verte du Gardien de la Vallée, qui est au nord-ouest.
 - Succès : API `/v2/achievements`. Une récompense de type `Mastery` donne la région (Maguuma = HoT). Sans champ `icon`, prendre l'icône de la catégorie (`/v2/achievements/categories`).
 - Icône de maîtrise : outil 2, avec `"fichier:Mastery point (Heart of Thorns).png"`.
+
+## Relire une fiche avant de la rendre
+
+Constat du 23 décembre 2026, sur les ailes 4 à 7. Relire la fiche à côté de son extrait et des guides, en cherchant surtout :
+
+- **Éléments inventés** : combats préliminaires (Horreur sans âme), barre de défiance (jumeaux Largos). Tout ce qui n'est dans aucune source se retire.
+- **DPS minimal** : compter tous les ennemis obligatoires (les deux Guldhem de Samarog, les dix mains d'Adina).
+- **Schémas** : les comparer au texte. Erreurs trouvées : placement contraire à la consigne, joueur dessiné dans la zone dangereuse, étiquette qui masque un ennemi, angle faux.
+- **Images** : vérifier que le portrait et les captures montrent bien le bon ennemi et la bonne attaque.
+- **Succès** : voir la comparaison avec l'API dans les [pages d'aile](pages-d-aile.md).
+
+## Confier une aile à un thread
+
+Demande du responsable du projet, 23 décembre 2026 : un thread dédié par aile, un seul à la fois. Consignes à donner au thread :
+
+- lire `AGENT.md` et ce modèle, ne toucher qu'à son aile et à `icones/`, ne lancer aucun autre agent ;
+- ne rien commiter, et ne pas écraser sans les lire des fichiers que git ne suit pas encore ;
+- écrire les fichiers temporaires hors du dépôt ;
+- laisser `memoire/` et `outils/` au coordinateur, et lui rapporter les constats et questions ouvertes ;
+- rédiger une fiche à la fois et l'enregistrer aussitôt : le thread de l'aile 8 a été coupé par la limite d'usage avant d'avoir rien écrit.
