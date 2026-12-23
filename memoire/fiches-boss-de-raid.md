@@ -102,9 +102,10 @@ Décision du 23 décembre 2026 : dessiner un schéma en attendant une vraie capt
 
 Ordre à suivre :
 
-1. **Chercher sur les wikis** anglais, français, allemand et espagnol (`wiki`, `wiki-fr`, `wiki-de`, `wiki-es`), par leur `api.php` : images d'une page (`prop=images`) et recherche de fichiers (`list=search`, `srnamespace=6`). Chercher le boss, l'aile et chaque attaque. Pour l'aile 1, aucune des onze attaques manquantes n'y figure. Les pages contiennent surtout le portrait, l'arène et des icônes.
-2. **Sinon, dessiner un schéma** : `images/signal-<attaque>.jpg`.
-3. **Le remplacer par une vraie capture** dès que possible, extraite d'une vidéo de raid du responsable du projet (`ffmpeg`), en masquant le chat et les noms des joueurs : le dépôt est public.
+1. **Chercher sur les wikis** anglais, français, allemand et espagnol (`wiki`, `wiki-fr`, `wiki-de`, `wiki-es`), par leur `api.php` : images d'une page (`prop=images`) et recherche de fichiers (`list=search`, `srnamespace=6`). Chercher le boss, l'aile et chaque attaque. Pour les ailes 1 et 2, aucune des attaques manquantes n'y figure. Les pages contiennent surtout le portrait, l'arène et des icônes.
+2. **Chercher dans les publications officielles d'ArenaNet** : articles de guildwars2.com et chaîne YouTube Guild Wars (« Behind the Scenes », « Guild Chat », recherche dans la chaîne). ArenaNet est l'ayant droit du jeu, pas un tiers. Parcourir la vidéo en planche-contact (`ffmpeg`, filtre `tile`), couper les logos et les incrustations, puis citer la vidéo et le moment dans les crédits. N'attribuer une image à une attaque qu'après comparaison avec sa description. Résultat pour l'aile 2 : 4 images sur les vidéos de 2016.
+3. **Sinon, dessiner un schéma** : `images/signal-<attaque>.jpg`.
+4. **Le remplacer par une vraie capture** dès que possible, extraite d'une vidéo de raid du responsable du projet (`ffmpeg`), en masquant le chat et les noms des joueurs : le dépôt est public.
 
 Ne pas générer d'image par IA : elle aurait l'air vraie avec des signaux inventés. Ne pas reprendre les captures de guides ou de vidéos de tiers sans l'accord de leur auteur.
 
@@ -113,7 +114,7 @@ Règles des schémas `signal-*` :
 - Ne dessiner que ce que les sources décrivent (forme, couleur, position). Ce qui est supposé se note dans la page de statut.
 - Affichage à 170 px dans les tableaux : quelques grandes formes, presque sans texte, mention « SCHÉMA » en gros. Contrôler le rendu à cette taille.
 - Base : carte ou vue de l'arène. Le wiki a aussi des modèles détourés de certains boss (`<boss> front right render.png`), utiles quand la pose compte ; les réduire et ajouter leur crédit dans la fiche.
-- Code : fonctions `signal()` et `joueur()` à la fin de `dessiner_schemas.py` (Gorseval, Sabetha), à reprendre pour les fiches suivantes.
+- Code : `signal()` et `joueur()` sont dans `aile2/schemas-source/commun.py`, à importer pour les fiches suivantes au lieu de recopier les fonctions.
 - Placer les ennemis à leur vraie position dans l'arène, comme sur les autres schémas de la fiche.
 - Un schéma ne montre pas bien une pose ou un geste (Impact spectral) : ces captures sont prioritaires.
 - Dans la page de statut, les lister sous « Images manquantes », avec la capture souhaitée.

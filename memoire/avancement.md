@@ -13,16 +13,17 @@ Mis à jour le 23 décembre 2026.
 - Deuxième fiche : [Gorseval le Disparate](../fiches/raids/aile1/gorseval-le-disparate/gorseval-le-disparate.md), aile 1, rédigée, en relecture.
 - Troisième fiche : [Sabetha la saboteuse](../fiches/raids/aile1/sabetha-la-saboteuse/sabetha-la-saboteuse.md), aile 1, rédigée, en relecture. L'aile 1 est complète.
 - Page de présentation de l'aile 1 : [index.md](../fiches/raids/aile1/index.md), avec le plan du parcours. Images et script dans `aile1/images/` et `aile1/schemas-source/`.
+- Aile 2 (23 décembre 2026) : fiches de [Paressor](../fiches/raids/aile2/paressor/paressor.md), du [Trio de bandits](../fiches/raids/aile2/trio-de-bandits/trio-de-bandits.md) et de [Matthias Gabrel](../fiches/raids/aile2/matthias-gabrel/matthias-gabrel.md), rédigées, en relecture, et [page de l'aile](../fiches/raids/aile2/index.md).
 - Fiches de raid rangées par aile : `fiches/raids/aileN/<boss>/` (22 décembre 2026). Outils 4 et 5 adaptés.
 - Onze captures manquantes de l'aile 1 remplacées par des schémas `signal-*.jpg` (23 décembre 2026).
 - Projet réuni dans ce dépôt, qui est désormais le lieu de travail.
 
 ## À faire, dans l'ordre
 
-6. Générateur de schémas. Y inclure les signaux d'attaque (`signal()` et `joueur()`, copiés dans deux scripts). Base possible : `schemas-source/dessiner_schemas.py` des trois premières fiches. Celles de Gorseval et de Sabetha dessinent sur la carte vue de dessus, avec un repère simple (centre en 0, bord au rayon 1) et des panneaux côte à côte.
+6. Générateur de schémas. Y inclure les signaux d'attaque (`signal()` et `joueur()`, copiés dans deux scripts). Base conseillée : `aile2/schemas-source/commun.py`, module commun aux scripts de l'aile 2. Il resterait à le déplacer dans `outils/` et à y raccorder l'aile 1, dont les scripts ont chacun leur copie. Celles de Gorseval et de Sabetha dessinent sur la carte vue de dessus, avec un repère simple (centre en 0, bord au rayon 1) et des panneaux côte à côte.
 7. Extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir plus bas).
 
-En parallèle des fiches : une page `index.md` pour chaque aile, selon le [modèle des pages d'aile](pages-d-aile.md). Faite pour l'aile 1 ; restent les ailes 2 à 8.
+En parallèle des fiches : une page `index.md` pour chaque aile, selon le [modèle des pages d'aile](pages-d-aile.md). Faite pour les ailes 1 et 2 ; restent les ailes 3 à 8.
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
 
@@ -59,3 +60,13 @@ Un changement touche le générateur de fiche, le récupérateur d'icônes et le
 - Quatre captures en jeu souhaitées, remplacées pour l'instant par des schémas : `images/signal-*.jpg`.
 - Noms français des bandits (wiki français seulement) et de Sapper Bomb, Shell-Shocked et Target! (aucun trouvé) : à lire en jeu.
 - Le reste est dans la [page de statut](../fiches/raids/aile1/sabetha-la-saboteuse/statut.md).
+- Piste pour `signal-tempete-de-flammes.jpg` : l'article officiel [Encounter Design](https://www.guildwars2.com/en/news/encounter-design-killing-players-in-fun-and-interesting-ways/) montre le mur de flammes en jeu.
+- Vidéos officielles pas encore fouillées en détail pour les captures de toute l'aile 1 : [Raids in Guild Wars 2: Heart of Thorns](https://www.youtube.com/watch?v=gaJqeFrM2bM) et [Guild Chat, épisode 23](https://www.youtube.com/watch?v=J6ejp1Vvoy0).
+
+## Questions ouvertes sur l'aile 2
+
+- Quatorze captures en jeu souhaitées, remplacées pour l'instant par des schémas `images/signal-*.jpg` : 4 pour Paressor, 4 pour le trio, 6 pour Matthias. Wikis (en, fr, de, es) et vidéos officielles déjà fouillés le 23 décembre 2026 : ne pas recommencer, il faut une vidéo de raid.
+- Images tirées des vidéos officielles d'ArenaNet (Matthias, Paressor) : vérifier les conditions d'utilisation avant la publication.
+- PV de Berg, Zane et Narella : une seule source, Snow Crows en 2023. Un journal dps.report trancherait.
+- Plan du camp du trio (`File:Trio.jpg`) : annoté par un contributeur du wiki, mais classé là-bas parmi les images d'ArenaNet. À confirmer avant la publication, ou à refaire depuis une capture de la carte.
+- Le reste est dans les pages de statut : [Paressor](../fiches/raids/aile2/paressor/statut.md), [trio](../fiches/raids/aile2/trio-de-bandits/statut.md), [Matthias](../fiches/raids/aile2/matthias-gabrel/statut.md).

@@ -10,10 +10,13 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 - Carte plus nette que celle du wiki pour les schémas : tuiles officielles `https://tiles.guildwars2.com/1/1/7/<x>/<y>.jpg`, où x et y sont les coordonnées du boss (champ `coordinates` de sa page du wiki) divisées par 256. Utilisée pour Sabetha.
 - Snow Crows a aussi un guide par boss (`snowcrows.com/guides/raids/<aile>/<boss>`), parfois ancien : regarder sa date.
 - Sur le wiki, les images `User …` portent la mention `User image` : ne pas les utiliser.
+- Tuiles de carte : pour l'aile 2, elles ne montrent que la végétation au-dessus des arènes. S'en servir comme fond assombri et dessiner le sol par-dessus.
 - MetaBattle décrit l'ordre des motifs de certains boss, que le wiki et GuildJen ne donnent pas ; ses pages peuvent être anciennes.
+- Vidéos officielles : `yt-dlp` en 360p pour les parcourir, puis `--download-sections '*<début>-<fin>'` en 1080p pour le passage utile. Les sous-titres automatiques (`--write-auto-subs`) disent souvent ce que l'image montre. Vidéos vues pour l'aile 2 : `6PseAcOhag8` (Matthias) et `1ApYM2f12ys` (Paressor) ont servi ; `qqbQgVOMEVw`, `3mllePt-2Tc` et `bja--ZizelI` ne montrent aucune attaque de l'aile.
 
 ## Icônes (outil 2)
 
+- Demander une icône déjà présente la retélécharge, parfois avec un contenu différent, et `skill:<id>` crée un doublon si elle existe sous un autre nom. Regarder d'abord dans `icones/`, puis contrôler `git status`.
 - `index-api.json` contient les noms officiels français et anglais des skills, aptitudes, spécialisations, professions et effets. Le glossaire s'en sert.
 - L'API contient aussi des skills de boss, avec nom et description en français (31419 : Tempête magique).
 - Pour les noms français, se fier à l'API, pas au wiki : Alacrity = Alacrité et Might = Pouvoir (le wiki dit Euphorie et Puissance).
