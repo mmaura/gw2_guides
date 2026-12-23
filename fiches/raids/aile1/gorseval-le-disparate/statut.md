@@ -1,24 +1,24 @@
 # Statut de la fiche Gorseval le Disparate
 
-Suivi de la fiche [Gorseval le Disparate](gorseval-le-disparate.md), au 22 décembre 2026.
+Suivi de la fiche [Gorseval le Disparate](gorseval-le-disparate.md), au 23 décembre 2026.
 
 | | État |
 |---|---|
 | **Fiche** | Rédigée, en relecture |
-| **Images manquantes** | 4 |
+| **Images manquantes** | 0 (4 schémas à remplacer par une capture) |
 | **Références manquantes ou à vérifier** | 8 |
 | **Points où les sources divergent** | 6 |
 
 ## Images manquantes
 
-Remplacer le fichier du dossier `images/` en gardant le même nom.
+Aucun emplacement vide, mais ces schémas sont dessinés d'après la description des attaques : formes, couleurs et tailles sont approximatives. Une vraie capture reste souhaitée. L'ajouter dans `images/` sous le nom `capture-…`, changer le lien dans la fiche, puis retirer le schéma et son dessin dans `dessiner_schemas.py`.
 
-| Fichier | À montrer | Section de la fiche |
+| Schéma actuel | Capture souhaitée | Section de la fiche |
 |---|---|---|
-| `a-fournir-devoreur-de-monde.png` | Dévoreur de monde : le cercle rouge qui grandit | Boss > Skills |
-| `a-fournir-impact-spectral.png` | Impact spectral : Gorseval, le bras levé | Boss > Skills |
-| `a-fournir-tenebres-spectrales.png` | Un orbe, sa zone bleue et les petits orbes dorés | Boss > Skills |
-| `a-fournir-prison-effrayante.png` | Les cercles orange sous les joueurs, en phase 5 | Boss > Skills |
+| `signal-devoreur-de-monde.jpg` | Dévoreur de monde : le cercle rouge qui grandit | Boss > Skills |
+| `signal-impact-spectral.jpg` | Impact spectral : Gorseval, le bras levé (prioritaire : le schéma ne montre pas la pose, et le bras concerné est à vérifier) | Boss > Skills |
+| `signal-tenebres-spectrales.jpg` | Un orbe, sa zone bleue et les petits orbes dorés | Boss > Skills |
+| `signal-prison-effrayante.jpg` | Les cercles orange sous les joueurs, en phase 5 | Boss > Skills |
 
 ## Références manquantes ou à vérifier
 

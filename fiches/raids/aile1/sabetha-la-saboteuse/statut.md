@@ -1,24 +1,24 @@
 # Statut de la fiche Sabetha la saboteuse
 
-Suivi de la fiche [Sabetha la saboteuse](sabetha-la-saboteuse.md), au 22 décembre 2026.
+Suivi de la fiche [Sabetha la saboteuse](sabetha-la-saboteuse.md), au 23 décembre 2026.
 
 | | État |
 |---|---|
 | **Fiche** | Rédigée, en relecture |
-| **Images manquantes** | 4 |
+| **Images manquantes** | 0 (4 schémas à remplacer par une capture) |
 | **Références manquantes ou à vérifier** | 7 |
 | **Points où les sources divergent** | 7 |
 
 ## Images manquantes
 
-Remplacer le fichier du dossier `images/` en gardant le même nom.
+Aucun emplacement vide, mais ces schémas sont dessinés d'après la description des attaques : formes, couleurs et tailles sont approximatives. Une vraie capture reste souhaitée. L'ajouter dans `images/` sous le nom `capture-…`, changer le lien dans la fiche, puis retirer le schéma et son dessin dans `dessiner_schemas.py`.
 
-| Fichier | À montrer | Section de la fiche |
+| Schéma actuel | Capture souhaitée | Section de la fiche |
 |---|---|---|
-| `a-fournir-tempete-de-flammes.png` | La flèche rouge au sol, puis le mur | Boss > Skills |
-| `a-fournir-bombe-a-retardement.png` | Le grand cercle orange autour du joueur | Boss > Skills |
-| `a-fournir-tir-antiaerien.png` | Les flaques de feu au sol | Boss > Skills |
-| `a-fournir-bombe-de-sapeur.png` | Le cercle vert et le bord de l'écran coloré | Boss > Skills |
+| `signal-tempete-de-flammes.jpg` | La flèche rouge au sol, puis le mur | Boss > Skills |
+| `signal-bombe-a-retardement.jpg` | Le grand cercle orange autour du joueur | Boss > Skills |
+| `signal-tir-antiaerien.jpg` | Les flaques de feu au sol | Boss > Skills |
+| `signal-bombe-de-sapeur.jpg` | Le cercle vert et le bord de l'écran coloré | Boss > Skills |
 
 ## Références manquantes ou à vérifier
 

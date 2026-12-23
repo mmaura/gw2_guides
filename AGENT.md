@@ -97,6 +97,6 @@ Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et
 1. Lancer le générateur : il crée `fiches/raids/aileN/<boss>/`, la fiche préremplie, `statut.md` et l'extrait à lire. Passer ensuite le glossaire avec `--extrait` sur cet extrait.
 2. Remplacer chaque marque `[À RÉDIGER]`, `[À VÉRIFIER]` ou `[À FOURNIR]` en suivant le modèle, et retirer les skills sans intérêt.
 3. Récupérer les autres icônes, puis placer les images propres à la fiche dans son dossier `images/`.
-4. Dessiner les schémas de placement en partant du script de la fiche de référence.
+4. Dessiner les schémas de placement en partant du script de la fiche de référence. Si la capture d'une attaque est introuvable, suivre « Captures d'attaques introuvables » dans le [modèle](memoire/fiches-boss-de-raid.md).
 5. Compléter `statut.md` : images manquantes, points à vérifier, désaccords entre sources, vocabulaire non officiel.
 6. Lancer le vérificateur et corriger ses erreurs et alertes, puis mettre à jour `memoire/avancement.md`.

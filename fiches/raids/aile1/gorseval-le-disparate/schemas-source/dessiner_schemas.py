@@ -303,23 +303,59 @@ for i, (f, t) in enumerate((("Angered_Spirit.jpg", "Esprit courroucé"), ("Enrag
     ImageDraw.Draw(s).text((180 + i * 360, 605), t, font=police(26), fill=BLANC, anchor="mm")
 s.save(args.sortie / "deux-esprits.jpg", quality=90)
 
-# Emplacements des captures à fournir (jamais écrasés)
-for nom, t in (
-        ("a-fournir-impact-spectral.png", "Impact spectral :\nGorseval, le bras levé,\njuste avant de frapper le sol"),
-        ("a-fournir-devoreur-de-monde.png", "Dévoreur de monde :\nle cercle rouge qui grandit"),
-        ("a-fournir-tenebres-spectrales.png", "Ténèbres spectrales :\nun orbe, sa zone bleue\net les petits orbes dorés"),
-        ("a-fournir-prison-effrayante.png", "Prison effrayante :\ncercles orange sous les joueurs")):
-    chemin = args.sortie / nom
-    if chemin.exists():
-        continue
-    im = Image.new("RGB", (800, 450), (238, 238, 240))
+# Signaux visuels des attaques, dessinés d'après leur description en attendant de vraies captures.
+# Ils s'affichent en petit dans les tableaux : formes simples, presque sans texte.
+def joueur(q, p, couleur=BLEU, k=1.0):
+    u, v = q.pos(p)
+    d = ImageDraw.Draw(q.im)
+    d.pieslice([u - 27 * k, v - 2 * k, u + 27 * k, v + 58 * k], 180, 360, fill=couleur, outline=(0, 0, 0), width=4)
+    d.ellipse([u - 15 * k, v - 28 * k, u + 15 * k, v + 2 * k], fill=couleur, outline=(0, 0, 0), width=4)
+
+
+def signal(q, nom, boite=(50, 175, 850, 775)):
+    im = q.im.convert("RGB").crop(boite).resize((800, 600), Image.LANCZOS)
     d = ImageDraw.Draw(im)
-    for x in range(12, 788, 24):
-        for y in (12, 437):
-            d.line([x, y, x + 12, y], fill=(150, 150, 155), width=3)
-    for y in range(12, 437, 24):
-        for x in (12, 787):
-            d.line([x, y, x, y + 12], fill=(150, 150, 155), width=3)
-    d.text((400, 130), "CAPTURE À FOURNIR", font=police(40), fill=(190, 60, 40), anchor="mm")
-    d.multiline_text((400, 265), t, font=police(28), fill=(60, 60, 66), anchor="mm", align="center", spacing=10)
-    im.save(chemin)
+    d.rounded_rectangle([590, 546, 794, 594], 10, fill=(0, 0, 0))
+    d.text((692, 570), "SCHÉMA", font=police(38), fill=(255, 220, 90), anchor="mm")
+    im.save(args.sortie / nom, quality=88)
+
+
+# Dévoreur de monde : le cercle rouge part du centre et gagne le bord
+p = Panneau("")
+p.cercle((0, 0), .66, (225, 30, 30, 130), ROUGE, 10)
+for deg in (0, 90, 180, 270):
+    p.fleche(pol(.68, deg), pol(.97, deg), BLANC, 13)
+p.boss(taille=150)
+signal(p, "signal-devoreur-de-monde.jpg")
+
+# Ténèbres spectrales : à gauche l'orbe et sa zone, à droite les deux orbes dorés une fois l'orbe détruit
+p = Panneau("")
+p.cercle((-.55, 0), .56, (70, 190, 255, 140), (170, 230, 255), 8)
+p.cercle((-.55, 0), .15, (15, 10, 30, 255), (170, 120, 255), 8)
+for deg in (45, 135, 225, 315):
+    x, y = pol(.24, deg)
+    x2, y2 = pol(.50, deg)
+    p.fleche((x - .55, y), (x2 - .55, y2), BLANC, 8)
+p.fleche((.10, 0), (.46, 0), BLANC, 15)
+for y in (.2, -.2):
+    p.cercle((.80, y), .17, (255, 200, 40, 90))
+    p.cercle((.80, y), .09, (255, 215, 70, 255), (255, 250, 200), 5)
+signal(p, "signal-tenebres-spectrales.jpg")
+
+# Prison effrayante : un cercle orange sous chaque joueur
+p = Panneau("")
+p.boss((0, .5), 130)
+for x, y in ((-.75, .1), (-.42, -.42), (.08, -.25), (.5, -.55), (.8, .05)):
+    p.cercle((x, y), .22, (255, 140, 20, 130), (255, 175, 60), 8)
+    joueur(p, (x, y))
+signal(p, "signal-prison-effrayante.jpg")
+
+# Impact spectral : modèle officiel de Gorseval, zone de frappe devant et sous lui
+p = Panneau("")
+p.im = Image.new("RGBA", (COTE, COTE), (38, 44, 54, 255))
+p.calque(lambda d: d.ellipse([110, 520, 830, 760], fill=(225, 40, 40, 130), outline=ROUGE, width=8))
+g = Image.open(CAPTURES / "Gorseval_front_right_render.png").convert("RGBA")
+g = ImageEnhance.Brightness(g.resize((720, round(g.height * 720 / g.width)), Image.LANCZOS)).enhance(1.35)
+p.im.alpha_composite(g, (80, 245))
+p.fleche(((775 - 450) / RAYON, (475 - 440) / RAYON), ((775 - 450) / RAYON, (475 - 205) / RAYON), JAUNE, 20)
+signal(p, "signal-impact-spectral.jpg")

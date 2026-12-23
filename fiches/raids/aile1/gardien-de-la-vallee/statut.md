@@ -1,23 +1,23 @@
 # Statut de la fiche Gardien de la Vallée
 
-Suivi de la fiche [Gardien de la Vallée](gardien-de-la-vallee.md), au 22 décembre 2026.
+Suivi de la fiche [Gardien de la Vallée](gardien-de-la-vallee.md), au 23 décembre 2026.
 
 | | État |
 |---|---|
 | **Fiche** | Rédigée, en relecture |
-| **Images manquantes** | 3 |
+| **Images manquantes** | 0 (3 schémas à remplacer par une capture) |
 | **Références manquantes ou à vérifier** | 6 |
 | **Points où les sources divergent** | 4 |
 
 ## Images manquantes
 
-Remplacer le fichier du dossier `images/` en gardant le même nom.
+Aucun emplacement vide, mais ces schémas sont dessinés d'après la description des attaques : formes, couleurs et tailles sont approximatives. Une vraie capture reste souhaitée. L'ajouter dans `images/` sous le nom `capture-…`, changer le lien dans la fiche, puis retirer le schéma et son dessin dans `dessiner_schemas.py`.
 
-| Fichier | À montrer | Section de la fiche |
+| Schéma actuel | Capture souhaitée | Section de la fiche |
 |---|---|---|
-| `a-fournir-tempete-magique.png` | Tempête magique : boss immobile, orbes et barre de défiance | Boss > Skills |
-| `a-fournir-dalle-allumee.png` | Une dalle allumée en phase 3 | Boss > Skills |
-| `a-fournir-separation.png` | Un gardien et sa grande zone rouge pendant la séparation | Boss > Déroulé, phase 2 |
+| `signal-tempete-magique.jpg` | Tempête magique : boss immobile, orbes et barre de défiance | Boss > Skills |
+| `signal-dalle-allumee.jpg` | Une dalle allumée en phase 3 | Boss > Skills |
+| `signal-separation.jpg` | Un gardien et sa grande zone rouge pendant la séparation | Boss > Déroulé, phase 2 |
 
 ## Références manquantes ou à vérifier
 

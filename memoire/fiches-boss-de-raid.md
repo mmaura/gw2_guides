@@ -84,6 +84,30 @@ Sans image : résumé des trash, mécaniques clés (simples icônes), erreurs fr
 
 Plans annotés et schémas de phase : dessinés par-dessus une carte ou une capture du jeu, avec les icônes officielles et la mention « schéma ».
 
+## Captures d'attaques introuvables
+
+Décision du 23 décembre 2026 : dessiner un schéma en attendant une vraie capture. Exemples dans les trois fiches de l'aile 1.
+
+Ordre à suivre :
+
+1. **Chercher sur les wikis** anglais, français, allemand et espagnol (`wiki`, `wiki-fr`, `wiki-de`, `wiki-es`), par leur `api.php` : images d'une page (`prop=images`) et recherche de fichiers (`list=search`, `srnamespace=6`). Chercher le boss, l'aile et chaque attaque. Pour l'aile 1, aucune des onze attaques manquantes n'y figure. Les pages contiennent surtout le portrait, l'arène et des icônes.
+2. **Sinon, dessiner un schéma** : `images/signal-<attaque>.jpg`.
+3. **Le remplacer par une vraie capture** dès que possible, extraite d'une vidéo de raid du responsable du projet (`ffmpeg`), en masquant le chat et les noms des joueurs : le dépôt est public.
+
+Ne pas générer d'image par IA : elle aurait l'air vraie avec des signaux inventés. Ne pas reprendre les captures de guides ou de vidéos de tiers sans l'accord de leur auteur.
+
+Règles des schémas `signal-*` :
+
+- Ne dessiner que ce que les sources décrivent (forme, couleur, position). Ce qui est supposé se note dans la page de statut.
+- Affichage à 170 px dans les tableaux : quelques grandes formes, presque sans texte, mention « SCHÉMA » en gros. Contrôler le rendu à cette taille.
+- Base : carte ou vue de l'arène. Le wiki a aussi des modèles détourés de certains boss (`<boss> front right render.png`), utiles quand la pose compte ; les réduire et ajouter leur crédit dans la fiche.
+- Code : fonctions `signal()` et `joueur()` à la fin de `dessiner_schemas.py` (Gorseval, Sabetha), à reprendre pour les fiches suivantes.
+- Placer les ennemis à leur vraie position dans l'arène, comme sur les autres schémas de la fiche.
+- Un schéma ne montre pas bien une pose ou un geste (Impact spectral) : ces captures sont prioritaires.
+- Dans la page de statut, les lister sous « Images manquantes », avec la capture souhaitée.
+
+Le script réécrit toutes les images de la fiche. Une autre version de Pillow peut changer les fichiers sans changement visible : dessiner avec `--sortie /tmp/essai`, puis ne copier que les images voulues.
+
 ## Méthode constatée
 
 - Builds : Snow Crows affiche une date par build. La comparer au dernier équilibrage du wiki (`Game updates/AAAA-MM-JJ`).

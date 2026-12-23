@@ -135,11 +135,28 @@ s=Image.new("RGB",(1080,640),(20,20,24))
 for i,(f,t) in enumerate((("Blue","Gardien bleu"),("Green","Gardien vert"),("Red","Gardien rouge"))):
     im=Image.open(W+f+"_Guardian.jpg").convert("RGB");k=560/im.height;im=im.resize((int(im.width*k),560),1);s.paste(im,(180+i*360-im.width//2,10));ImageDraw.Draw(s).text((180+i*360,605),t,font=F(26),fill=(255,255,255),anchor="mm")
 s.save(OUT+"trois-gardiens.jpg",quality=90)
-for n,t in(("a-fournir-tempete-magique.png","Tempête magique :\nle boss immobile, orbes au sol\net barre de défiance visible"),("a-fournir-dalle-allumee.png","Dalle allumée\n(Pylône instable), phase 3"),("a-fournir-separation.png","Phase de séparation :\nun gardien et sa grande zone rouge")):
-    im=Image.new("RGB",(800,450),(238,238,240));d=ImageDraw.Draw(im)
-    for x in range(12,788,24):
-        for y in(12,437):d.line([x,y,x+12,y],fill=(150,150,155),width=3)
-    for y in range(12,437,24):
-        for x in(12,787):d.line([x,y,x,y+12],fill=(150,150,155),width=3)
-    d.text((400,130),"CAPTURE À FOURNIR",font=F(40),fill=(190,60,40),anchor="mm");d.multiline_text((400,265),t,font=F(28),fill=(60,60,66),anchor="mm",align="center",spacing=10)
-    if not os.path.exists(OUT+n): im.save(OUT+n)
+# signaux visuels, dessinés d'après leur description en attendant de vraies captures (affichés en petit : presque sans texte)
+def signal(s,n,boite):
+    im=s.im.convert("RGB").crop(boite).resize((800,round(800*(boite[3]-boite[1])/(boite[2]-boite[0]))),1);d=ImageDraw.Draw(im)
+    d.rounded_rectangle([590,im.height-54,794,im.height-6],10,fill=(0,0,0));d.text((692,im.height-30),"SCHÉMA",font=F(38),fill=(255,220,90),anchor="mm")
+    im.save(OUT+n,quality=88)
+def vue(sol=()):
+    s=S()
+    for k in sol: s.sec(k,170,(255,120,30))
+    return s
+# Tempête magique : boss immobile, orbes projetés tout autour, barre de défiance
+s=vue()
+for i in range(8):
+    p=pol(.60 if i%2 else .74,22+i*45);s.arrow(pol(.24,22+i*45),pol(.46,22+i*45),(255,255,255),7);u,v=P(*p)
+    o=Image.new("RGBA",s.im.size,(0,0,0,0));d=ImageDraw.Draw(o);d.ellipse([u-42,v-42,u+42,v+42],fill=(190,150,255,110));d.ellipse([u-24,v-24,u+24,v+24],fill=(245,235,255,255));s.im=Image.alpha_composite(s.im,o)
+s.icon(VG,0,0,170);u,v=P(0,0);d=ImageDraw.Draw(s.im)
+d.rounded_rectangle([u-190,v+110,u+190,v+152],10,fill=(10,20,25),outline=(255,255,255),width=5);d.rectangle([u-181,v+119,u+110,v+143],fill=(40,205,215))
+signal(s,"signal-tempete-magique.jpg",(360,190,1560,890))
+# Dalle allumée : une dalle sur trois
+s=vue("v");s.icon(VG,*pol(.72,-42),130)
+signal(s,"signal-dalle-allumee.jpg",(260,170,1660,990))
+# Séparation : un gardien et sa zone
+s=vue();s.circ(0,-.52,.42,(235,50,50),110);s.icon(R,0,-.52,170,COL['r'])
+for x,y in((-.62,-.42),(.62,-.42)): s.disc("",*pol(math.hypot(x,y),math.degrees(math.atan2(y,x))),34,(150,220,255))
+u,v=P(0,-.52);s.lab("Dégâts dans toute la zone rouge",u,v+165,38,(255,170,170))
+signal(s,"signal-separation.jpg",(360,380,1560,1080))

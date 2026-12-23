@@ -331,23 +331,58 @@ def cote_a_cote(sources, nom):
 cote_a_cote((("Kernan.jpg", "Kernan (75 %)"), ("Knuckles.jpg", "Mornifle (50 %)"), ("Karde.jpg", "Karde (25 %)")), "trois-lieutenants.jpg")
 cote_a_cote((("Bandit_Sapper.jpg", "Sapeur"), ("Bandit_Thug.jpg", "Larron"), ("Bandit_Arsonist.jpg", "Pyromane")), "trois-bandits.jpg")
 
-# Emplacements des captures à fournir (jamais écrasés)
-for nom, t in (
-        ("a-fournir-tempete-de-flammes.png", "Tempête de flammes :\nla flèche rouge au sol,\npuis le mur"),
-        ("a-fournir-tir-antiaerien.png", "Tir antiaérien :\nles flaques de feu au sol"),
-        ("a-fournir-bombe-a-retardement.png", "Bombe à retardement :\nle grand cercle orange\nautour du joueur"),
-        ("a-fournir-bombe-de-sapeur.png", "Bombe de sapeur :\ncercle vert et bord\nde l'écran coloré")):
-    chemin = args.sortie / nom
-    if chemin.exists():
-        continue
-    im = Image.new("RGB", (800, 450), (238, 238, 240))
+# Signaux visuels des attaques, dessinés d'après leur description en attendant de vraies captures.
+# Ils s'affichent en petit dans les tableaux : formes simples, presque sans texte.
+def joueur(q, p, couleur=BLEU, k=1.0):
+    u, v = q.pos(p)
+    d = ImageDraw.Draw(q.im)
+    d.pieslice([u - 27 * k, v - 2 * k, u + 27 * k, v + 58 * k], 180, 360, fill=couleur, outline=(0, 0, 0), width=4)
+    d.ellipse([u - 15 * k, v - 28 * k, u + 15 * k, v + 2 * k], fill=couleur, outline=(0, 0, 0), width=4)
+
+
+def signal(q, nom, boite=(50, 175, 850, 775)):
+    im = q.im.convert("RGB").crop(boite).resize((800, 600), Image.LANCZOS)
     d = ImageDraw.Draw(im)
-    for x in range(12, 788, 24):
-        for y in (12, 437):
-            d.line([x, y, x + 12, y], fill=(150, 150, 155), width=3)
-    for y in range(12, 437, 24):
-        for x in (12, 787):
-            d.line([x, y, x, y + 12], fill=(150, 150, 155), width=3)
-    d.text((400, 130), "CAPTURE À FOURNIR", font=police(40), fill=(190, 60, 40), anchor="mm")
-    d.multiline_text((400, 265), t, font=police(28), fill=(60, 60, 66), anchor="mm", align="center", spacing=10)
-    im.save(chemin)
+    d.rounded_rectangle([590, 546, 794, 594], 10, fill=(0, 0, 0))
+    d.text((692, 570), "SCHÉMA", font=police(38), fill=(255, 220, 90), anchor="mm")
+    im.save(args.sortie / nom, quality=88)
+
+
+# Tempête de flammes : la flèche au sol, puis le mur qui tourne dans le sens anti-horaire
+p = Panneau("")
+p.secteur((0, 0), 1, -52, -40, (255, 100, 10, 225), JAUNE)
+p.arc(1.08, -36, 28, ROUGE, 15)
+p.fleche((0, -.2), (0, -1.02), ROUGE, 24)
+p.boss(taille=140)
+signal(p, "signal-tempete-de-flammes.jpg")
+
+# Bombe à retardement : grand cercle orange qui se remplit autour du joueur marqué
+p = Panneau("")
+p.cercle((0, 0), .92, (255, 140, 20, 80), (255, 170, 50), 12)
+p.cercle((0, 0), .58, (255, 120, 10, 120))
+joueur(p, (0, 0), OR, 2)
+p.icone(ICONES / "divers/time-bomb-spirit-vale.png", (0, .36), 84, OR)
+for x, y in ((-1.2, .5), (-1.3, .05), (-1.2, -.45)):
+    joueur(p, (x, y), BLEU, 1.3)
+signal(p, "signal-bombe-a-retardement.jpg")
+
+# Tir antiaérien : flaques de feu au bord, sous le joueur le plus éloigné
+p = Panneau("")
+for x, y, r in ((-.68, .36, .19), (-.76, 0, .2), (-.66, -.36, .19)):
+    p.cercle((x, y), r, (225, 60, 10, 190), (255, 150, 40), 6)
+    p.cercle((x, y), r * .55, (255, 190, 50, 200))
+p.fleche((-.24, -.11), (-.47, -.25), JAUNE, 12)
+joueur(p, (-.66, -.36), OR, 1.2)
+p.boss(taille=140)
+for x, y in ((.52, .12), (.55, -.25), (.2, -.55)):
+    joueur(p, (x, y), BLEU, 1.2)
+signal(p, "signal-tir-antiaerien.jpg")
+
+# Bombe de sapeur : cercle vert sous le joueur, bord de l'écran orange
+p = Panneau("")
+p.cercle((0, -.05), .56, (60, 230, 90, 120), VERT, 12)
+joueur(p, (0, -.1), BLEU, 2)
+p.icone(BOMBE, (0, .27), 84, VERT)
+for i in range(60):
+    p.calque(lambda d: d.rectangle([50 + i, 175 + i, 849 - i, 774 - i], outline=(255, 130, 20, 235 - 4 * i)))
+signal(p, "signal-bombe-de-sapeur.jpg")
