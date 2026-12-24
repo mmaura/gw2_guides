@@ -20,9 +20,9 @@ SKOR = (C / "Skorvald.jpg", (.56, .16, .12))
 FINAL = (C / "Skorvald_phase_finale.jpg", (.57, .12, .12))
 ANOMALIE = (C / "Anomalie_marteau.jpg", (.64, .13, .12))
 FLEUR = (C / "Floraison.jpg", (.5, .5, .4))
-# Carte : pixel du centre de la plateforme et unités du jeu par pixel, calées sur les îles
-CENTRE, UNITES = (156, 173), 22.5
-ILES = {"1": (-1530, -1600), "2": (1620, -1720), "3": (1760, 1580), "4": (-1830, 1800)}
+# Carte : pixel du centre de la plateforme et unités du jeu par pixel, échelle commune à toute la carte (calage d'Artsariiv)
+CENTRE, UNITES = (156, 173), 24.07
+ILES = {"1": (-1640, -1710), "2": (1730, -1840), "3": (1880, 1690), "4": (-1960, 1930)}
 UNI = Image.new("RGBA", (COTE, COTE), (46, 48, 58, 255))
 ZONE, BORD = (255, 120, 30, 120), (255, 150, 60)
 COUP = (225, 50, 40, 190)
@@ -56,11 +56,11 @@ bande([p], S / "schema-arene.jpg", "Skorvald au centre. Places approchées.", 90
 # 2. Îles
 p = carte(125, "66 % et 33 % : quatre îles, dans cet ordre")
 p.tete(*SKOR, (0, 0), 90)
-p.fleche((-560, -560), (-1130, -1160), JAUNE, 11)
-p.fleche((-1130, -1760), (1080, -1820), JAUNE, 11)
-p.fleche((1720, -1230), (1790, 1080), JAUNE, 11)
-p.fleche((1330, 1720), (-1330, 1820), JAUNE, 11)
-p.fleche((-1430, 1400), (-600, 600), VERT, 11)
+p.fleche((-600, -600), (-1210, -1240), JAUNE, 11)
+p.fleche((-1210, -1880), (1160, -1950), JAUNE, 11)
+p.fleche((1840, -1320), (1910, 1160), JAUNE, 11)
+p.fleche((1420, 1840), (-1420, 1950), JAUNE, 11)
+p.fleche((-1530, 1500), (-640, 640), VERT, 11)
 for n, pos in ILES.items():
     p.jeton(n, pos, 44, OR)
 p.texte("Retour", 300, 285, 24, VERT)
