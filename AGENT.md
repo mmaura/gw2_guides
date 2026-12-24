@@ -12,6 +12,25 @@ Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec
 2. Avant toute fiche de boss, lire le [modèle des fiches de boss de raid](memoire/fiches-boss-de-raid.md) ; pour une fractale, lire en plus [ce qui change](memoire/fiches-boss-de-fractale.md).
 3. Regarder la fiche de référence : [Gardien de la Vallée](fiches/raids/aile1/gardien-de-la-vallee/gardien-de-la-vallee.md) et sa [page de statut](fiches/raids/aile1/gardien-de-la-vallee/statut.md).
 
+### Quoi lire, selon la tâche
+
+Ne lire que le nécessaire : tout ce qui est affiché est relu à chaque étape suivante.
+
+| Tâche | À lire, en plus de ce fichier et de l'avancement |
+|---|---|
+| Fiche de raid | modèle des raids, fiche de référence et son statut, extrait du boss |
+| Fiche de fractale CM | modèles des raids et des fractales, extrait du boss, et comme exemple la fiche de MAMA (tant qu'elle n'existe pas : le Gardien de la Vallée et son statut) |
+| Page d'aile ou de fractale | `memoire/pages-d-aile.md` |
+| Reprise d'un raid | `memoire/questions-raids.md`, seulement la partie de l'aile concernée |
+
+Au besoin seulement : les `LISEZMOI.md` (commandes utiles plus bas), `memoire/outils.md` (y chercher la source ou l'outil avec `grep`), et le code des outils.
+
+### Économiser le contexte
+
+- **Sorties longues** (page web, réponse d'API, journal, fichier de plus de 200 lignes environ) : les écrire dans un fichier temporaire hors du dépôt, puis n'afficher que les passages utiles (`grep`, `sed -n`). Exception : l'extrait du boss se lit en entier, et se relit avant de rendre la fiche.
+- **Images** : les contrôler ensemble sur une planche-contact, puis n'ouvrir en grand que les douteuses. Garder le contrôle des schémas à 170 px.
+- **Une session par tâche** : à la fin, noter l'état dans `memoire/avancement.md` et proposer d'ouvrir une nouvelle session.
+
 ## Organisation du dépôt
 
 | Chemin | Contenu |
@@ -21,6 +40,7 @@ Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec
 | `LICENSES/` | textes des licences : MIT (scripts), CC BY-NC-SA 4.0 (textes et dessins) |
 | `memoire/` | décisions, modèles et constats, un document par sujet |
 | `memoire/avancement.md` | ce qui est fait, ce qui reste, questions ouvertes |
+| `memoire/questions-raids.md` | questions ouvertes et historique des raids |
 | `memoire/fiches-boss-de-raid.md` | modèle et règles des fiches de boss |
 | `memoire/fiches-boss-de-fractale.md` | ce qui change pour les fiches de fractale CM |
 | `memoire/pages-d-aile.md` | modèle et méthode des pages de présentation des ailes |
