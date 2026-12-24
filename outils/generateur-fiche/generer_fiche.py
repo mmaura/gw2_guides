@@ -679,7 +679,8 @@ def finir(fr, fiche, extrait, voc, images, a_verifier, autres_succes, portraits,
                     "Choisir d'après le skill en jeu") for n, formes in voc.ambigus.items() if n in fiche]
     a_verifier += [(f"Succès « {s['nom']} »", "Non attribué à une rencontre", s["condition"] or "Voir l'API")
                    for s in autres_succes]
-    manquantes = [("Schéma de l'arène", "Placement, marqueurs, zones dangereuses", "Boss > Description")]
+    manquantes = [("Schéma de l'arène", "Placement, zones dangereuses" if jargon is JARGON_FRACTALE
+                   else "Placement, marqueurs, zones dangereuses", "Boss > Description")]
     manquantes += [] if portraits else [("Portrait", fr, "Fiche rapide")]
     if sans_capture:
         manquantes.append(("Captures", "Attaques à repérer visuellement, parmi : " + ", ".join(sans_capture),

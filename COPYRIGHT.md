@@ -26,6 +26,6 @@ Ce projet est réalisé par des fans. Il n'est ni affilié à ArenaNet ou à NCS
 ## Autres sources
 
 - **Guild Wars 2 Wiki** : les textes originaux des contributeurs sont sous [licence GNU de documentation libre 1.3 (GFDL)](https://www.gnu.org/licenses/fdl-1.3.html). Les contenus du jeu qui y figurent n'en font pas partie ([détails](https://wiki.guildwars2.com/wiki/Guild_Wars_2_Wiki:Copyrights)).
-- **GuildJen, Snow Crows, Hardstuck, MetaBattle et les autres guides cités** : leurs contenus restent la propriété de leurs auteurs.
+- **GuildJen, Snow Crows, Hardstuck, MetaBattle, Discretize et les autres guides et sites cités (gw2wingman, Elite Insights)** : leurs contenus restent la propriété de leurs auteurs.
 
 Les sources précises sont indiquées à la fin de chaque fiche, et l'origine de chaque icône dans [`icones/sources.json`](icones/sources.json).

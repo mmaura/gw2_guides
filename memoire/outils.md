@@ -26,6 +26,12 @@ Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaq
 
 - Instabilités : elles changent chaque jour depuis le 26 juin 2018 ; GuildJen dit encore « chaque semaine ». Noms français sur le wiki français seulement.
 
+## Lecteur de source (outil 8)
+
+- Pour les sites autres que ceux de l'extrait. Une icône remplacée par du JavaScript disparaît d'une simple conversion en texte, avec le nom de l'effet : l'outil la rend par son identifiant, ou le signale.
+- Les tuiles officielles de carte n'existent pas pour les fractales (étage 16 vide) : utiliser l'image de carte du wiki.
+- Snow Crows n'a pas de guide de fractale, seulement des builds.
+
 ## Icônes (outil 2)
 
 - Demander une icône déjà présente la retélécharge, parfois avec un contenu différent, et `skill:<id>` crée un doublon si elle existe sous un autre nom. Regarder d'abord dans `icones/`, puis contrôler `git status`.

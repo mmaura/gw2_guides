@@ -2,12 +2,12 @@
 
 Modèle v1, 24 décembre 2026. Il ne décrit que ce qui diffère du [modèle des raids](fiches-boss-de-raid.md) : reformulation des sources, images, captures introuvables, relecture et page de statut suivent les mêmes règles.
 
-Aucune fiche n'existe encore. La première sera MAMA (Cauchemars) ; une fois relue par le responsable du projet, elle servira de référence.
+Première fiche : [MAMA](../fiches/fractales/cauchemars/mama/mama.md), rédigée et relue par le responsable du projet le 24 décembre 2026. Elle sert de référence.
 
 ## Principes
 
 - **La fiche décrit le mode défi (CM).** Le mode normal n'apparaît que dans « Ce qui change par rapport au mode normal ». Il n'y a donc pas de partie « Mode défi ».
-- **Groupe de 5** : pas de sous-groupes, et des builds de fractale, pas de raid.
+- **Groupe de 5** : pas de sous-groupes, et des builds de fractale, pas de raid. **Jamais de marqueurs** : on ne peut en poser qu'en escouade. Situer les emplacements par un point cardinal ou un repère du décor, et par le schéma.
 - **Une fiche par boss**, dans `fiches/fractales/<fractale>/<boss>/`, avec les mêmes fichiers que pour un raid. Ce qui précède un boss (autels, îles, plateformes) va dans la fiche du boss qui suit.
 - **Une page par fractale**, `fiches/fractales/<fractale>/index.md`, sur le modèle des [pages d'aile](pages-d-aile.md) : accès au CM, parcours, succès et récompenses de toute la fractale.
 
@@ -44,11 +44,13 @@ Avant d'écrire une interaction, vérifier dans le tableau de la page dédiée q
 
 Dossier, niveau du CM et boss : [page des fractales](../fiches/fractales/index.md) et `FRACTALES` dans l'extracteur.
 
-- **PV** : le wiki ne les donne en CM que pour Kanaxai. Pour les autres, il faut un journal de combat ; ne rien estimer.
+- **PV et barres de défiance** : le wiki ne donne les PV en CM que pour Kanaxai. Discretize les donne pour les anciennes fractales (`discretize.eu/fractals/nightmare`, archive d'août 2023) et gw2wingman pour tous les boss (`gw2wingman.nevermindcreations.de/api/bosses`, champs `health` et `defiance`, parfois arrondis). Toujours dater ; ne rien estimer.
+- **Rayons et durées des attaques** : code d'Elite Insights (GitHub `baaron4/GW2-Elite-Insights-Parser`, un fichier `.cs` par boss sous `LogLogic/Fractals/`). Il relie aussi les noms de skills aux mécaniques.
+- **Guides CM de Hardstuck** : `hardstuck.gg/gw2/guides/fractal-cms/<fractale>-cm/`, lisibles sans JavaScript.
 - **Artsariiv** remplace Viirastra en CM : l'extrait donne Viirastra comme mode normal.
 - **Ai** reprend les mécaniques des trois boss du mode normal, que le CM saute : l'extrait les contient tous.
 - **Eparch** : sa page du wiki décrit aussi d'autres combats. L'extracteur ne garde que la fractale.
 - **Tyran éternel** : la page du boss ne donne aucun skill, et le guide GuildJen n'a pas de partie CM (24 décembre 2026). À rédiger en dernier, en regardant si les sources se sont complétées.
-- **Builds** : `snowcrows.com/builds/fractals`. Autre source sur les anciennes fractales : `discretize.eu/fractals`, peut-être ancienne, à dater avant usage.
+- **Builds** : `snowcrows.com/builds/fractals`, sans aucun soigneur. Leurs pages citent parfois une instabilité : chercher « instability ».
 - **Résistance à l'agonie** : valeurs du wiki, à un point près selon le personnage.
 - **Succès** : le générateur attribue ceux qui nomment le boss ou « le dernier boss ». Ceux de toute la fractale sont listés dans la page de statut et vont dans la page de la fractale.

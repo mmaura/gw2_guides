@@ -818,6 +818,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/mistlock-singularity.png": {
+  "type": "fichier",
+  "en": "Mistlock Singularity",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mistlock_Singularity.png",
+  "demandes": [
+   "fichier:mistlock singularity.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/nauseated.png": {
   "type": "fichier",
   "en": "Nauseated",
@@ -2448,6 +2461,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/feedback-10302.png": {
+  "type": "skill",
+  "en": "Feedback",
+  "fr": "Rétroaction",
+  "id": 10302,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/A5720B5C9ED8CB02A3272944C50DF8426E22C5A0/103773.png",
+  "demandes": [
+   "skill:10302"
+  ],
+  "date": "2026-12-24"
+ },
  "skills/feedback.png": {
   "type": "skill",
   "en": "Feedback",
@@ -2538,6 +2564,19 @@
    "skill:9253"
   ],
   "date": "2026-12-23"
+ },
+ "skills/inspiring-reinforcement-28516.png": {
+  "type": "skill",
+  "en": "Inspiring Reinforcement",
+  "fr": "Renforcement mobilisateur",
+  "id": 28516,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/6405B93907AE1B1EEBB752AE52BE4280246ED3C4/961457.png",
+  "demandes": [
+   "skill:28516"
+  ],
+  "date": "2026-12-24"
  },
  "skills/inspiring-reinforcement.png": {
   "type": "skill",
@@ -2863,6 +2902,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/shield-of-courage-30029.png": {
+  "type": "skill",
+  "en": "Shield of Courage",
+  "fr": "Bouclier de courage",
+  "id": 30029,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/09DE3F47930AFF2B2B3F4C20A401DCA9DC7344CC/1012865.png",
+  "demandes": [
+   "skill:30029"
+  ],
+  "date": "2026-12-24"
+ },
  "skills/shield-of-courage.png": {
   "type": "skill",
   "en": "Shield of Courage",
@@ -2927,6 +2979,19 @@
    "*:esprit de la nature"
   ],
   "date": "2026-12-23"
+ },
+ "skills/stand-your-ground-9153.png": {
+  "type": "skill",
+  "en": "\"Stand Your Ground!\"",
+  "fr": "\"Tenez bon !\"",
+  "id": 9153,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/7B3B7DFE6C2422C74891CE17E0A3EF15722805F8/103664.png",
+  "demandes": [
+   "skill:9153"
+  ],
+  "date": "2026-12-24"
  },
  "skills/stand-your-ground.png": {
   "type": "skill",

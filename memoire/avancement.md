@@ -5,15 +5,12 @@ Mis à jour le 24 décembre 2026.
 ## Fait
 
 - Raids : les huit ailes et la [page des raids](../fiches/raids/index.md) sont rédigées, en relecture. Détail et questions ouvertes : [questions-raids.md](questions-raids.md).
-- Outils 1 à 5 : extracteur, icônes, glossaire, générateur, vérificateur.
-- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Aucune fiche rédigée.
+- Outils 1 à 5 : extracteur, icônes, glossaire, générateur, vérificateur. Outil 8 : [lecteur de source](../outils/lecteur-source/LISEZMOI.md).
+- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Fiche de [MAMA](../fiches/fractales/cauchemars/mama/mama.md) rédigée et relue : elle sert de référence.
 
 ## À faire, dans l'ordre
 
-**Prochaine tâche : la fiche de MAMA**, première fiche de fractale CM et future référence. La rédiger dans la session principale, puis :
-
-- **outil 8, `lire_source.py`, à faire dès que MAMA est rédigée, sans attendre qu'on le redemande.** Il lit une page des wikis (en, fr, de, es) ou d'un guide, écrit le texte complet hors du dépôt et n'affiche que l'utile. Options prévues : `--section`, `--chercher`, `--max` ; les ajuster d'après les recherches faites pour MAMA. But : 10 à 20k tokens de moins par fiche (supposé). L'outil doit dire ce qu'il a coupé, pour ne pas cacher une mécanique ;
-- faire relire MAMA par le responsable du projet avant les dix autres fiches, puis un thread par fiche, un seul à la fois.
+**Prochaine tâche : fiche de Siax (Cauchemars, CM)**, d'après le [modèle](fiches-boss-de-fractale.md) et la [fiche de MAMA](../fiches/fractales/cauchemars/mama/mama.md). Puis les neuf autres : un thread par fiche, un seul à la fois.
 
 Le reste :
 
@@ -22,7 +19,7 @@ Le reste :
 3. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir [questions-raids.md](questions-raids.md)).
 
 4. Fiches des strikes : aucune n'est commencée. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
-5. Fractales CM : 11 fiches et 7 pages de fractale. Commencer par MAMA, la faire relire, puis suivre l'ordre Cauchemars, Observatoire détruit, Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
+5. Fractales CM : 10 fiches et 7 pages de fractale, dans l'ordre Cauchemars (Siax, Ensolyss, puis la page), Observatoire détruit, Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
 6. Convergences : contenu à ajouter plus tard (voir « Page des raids » dans [questions-raids.md](questions-raids.md)).
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
@@ -44,5 +41,5 @@ Un changement touche le générateur de fiche, le récupérateur d'icônes et le
 
 ## Questions ouvertes sur les fractales CM
 
-- PV en CM : connus pour Kanaxai seulement. L'outil 7 (journaux dps.report) aiderait pour les dix autres boss.
-- Noms français à lire en jeu : Siax the Corrupted, The Eternal Tyrant (traduits par nous), titres complets d'Ensolyss et d'Ai.
+- PV en CM : le wiki ne les donne que pour Kanaxai ; ceux de MAMA viennent d'un relevé de 2023. L'outil 7 (journaux dps.report) aiderait à les confirmer.
+- Noms français à lire en jeu : MAMA (peut-être « AMAM »), Siax the Corrupted, The Eternal Tyrant (traduits par nous), titres complets d'Ensolyss et d'Ai.

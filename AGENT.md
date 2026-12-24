@@ -19,9 +19,11 @@ Ne lire que le nécessaire : tout ce qui est affiché est relu à chaque étape 
 | Tâche | À lire, en plus de ce fichier et de l'avancement |
 |---|---|
 | Fiche de raid | modèle des raids, fiche de référence et son statut, extrait du boss |
-| Fiche de fractale CM | modèles des raids et des fractales, extrait du boss, et comme exemple la fiche de MAMA (tant qu'elle n'existe pas : le Gardien de la Vallée et son statut) |
+| Fiche de fractale CM | modèles des raids et des fractales, extrait du boss, et comme exemple la [fiche de MAMA](fiches/fractales/cauchemars/mama/mama.md) et son statut |
 | Page d'aile ou de fractale | `memoire/pages-d-aile.md` |
 | Reprise d'un raid | `memoire/questions-raids.md`, seulement la partie de l'aile concernée |
+
+Pour une recherche hors de l'extrait (page de wiki ou guide) : `outils/lecteur-source/lire_source.py`, qui n'affiche que l'utile et dit ce qu'il a coupé.
 
 Au besoin seulement : les `LISEZMOI.md` (commandes utiles plus bas), `memoire/outils.md` (y chercher la source ou l'outil avec `grep`), et le code des outils.
 
@@ -110,11 +112,15 @@ python3 outils/generateur-fiche/generer_fiche.py "Gorseval"
 # 5. Vérifier une fiche et sa page de statut (toutes les fiches si aucun chemin)
 python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gardien-de-la-vallee --detail
 
+# 8. Lire une page de wiki ou de guide sans tout afficher
+python3 outils/lecteur-source/lire_source.py "Nightmare Fractal" --section MAMA
+python3 outils/lecteur-source/lire_source.py "fr:Singularité de Gardebrume" https://… --chercher "terme|autre terme"
+
 # Redessiner les schémas du Gardien de la Vallée
 python3 fiches/raids/aile1/gardien-de-la-vallee/schemas-source/dessiner_schemas.py --sortie /tmp/essai
 ```
 
-Détails : [extracteur](outils/extracteur-wiki/LISEZMOI.md), [icônes](outils/recuperateur-icones/LISEZMOI.md), [glossaire](outils/glossaire/LISEZMOI.md), [générateur de fiche](outils/generateur-fiche/LISEZMOI.md), [vérificateur](outils/verificateur-fiche/LISEZMOI.md).
+Détails : [extracteur](outils/extracteur-wiki/LISEZMOI.md), [icônes](outils/recuperateur-icones/LISEZMOI.md), [glossaire](outils/glossaire/LISEZMOI.md), [générateur de fiche](outils/generateur-fiche/LISEZMOI.md), [vérificateur](outils/verificateur-fiche/LISEZMOI.md), [lecteur de source](outils/lecteur-source/LISEZMOI.md).
 
 Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et `render.guildwars2.com`. Le glossaire et le vérificateur marchent sans réseau. L'extracteur écrit dans `outils/extracteur-wiki/extraits/`, que git ignore : sur une nouvelle copie, relancer la commande.
 
