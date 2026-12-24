@@ -43,7 +43,7 @@ Un écho de l'Impur n'a aucune image sur le wiki : une capture serait utile.
 | Succès Champion d'esquive volatil | Le texte nomme le boss du mode normal ; obtention en mode défi inconnue | Essai en jeu |
 | Composition | Proposition de la fiche, commune à MAMA. Snow Crows et GuildJen jugent un soigneur utile en fractale, sans parler de ce boss ; variante sans soigneur non sourcée | Essai en jeu |
 
-Les succès de toute la fractale sont listés dans le [statut de MAMA](../mama/statut.md).
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Points où les sources divergent
 

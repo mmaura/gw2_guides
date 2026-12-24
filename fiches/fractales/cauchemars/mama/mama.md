@@ -234,7 +234,7 @@ Récompenses du mode défi, une fois par jour et par compte :
 | <img src="images/objet-eclat-de-lame.png" alt="Éclat de lame" width="32"> <img src="images/objet-ectoplasme.png" alt="Boule d'ectoplasme" width="32"> <img src="images/objet-pignon-mecanique.png" alt="Pignon mécanique" width="32"> | 57 à 150 Éclats de lame, 1 à 5 Boules d'ectoplasme ou 1 ou 2 Pignons mécaniques |
 | | Équipement rare ou exotique de niveau 80, ou coffre élevé |
 
-<img src="images/succes-cauchemars.png" alt="Succès de la fractale des Cauchemars" width="32"> Aucun succès ne porte sur MAMA. Ceux de la fractale, dont le titre du mode défi obtenu contre Ensolyss, seront dans la page de la fractale. Les titres sont déjà dans la [page des fractales](../../index.md).
+<img src="images/succes-cauchemars.png" alt="Succès de la fractale des Cauchemars" width="32"> Aucun succès ne porte sur MAMA. Ceux de la fractale, dont le titre du mode défi obtenu contre Ensolyss, sont dans la [page de la fractale](../index.md#succès-de-la-fractale). Les titres sont déjà dans la [page des fractales](../../index.md).
 
 ## Sources, crédits des images et date de mise à jour
 

@@ -45,7 +45,7 @@ Souhaitables aussi : les autels en action et l'abri de la phase finale.
 | Instabilités | Conseils déduits de leur effet, sans source | Avis du groupe |
 | Composition | Proposition de la fiche, commune à la fractale ; variante sans soigneur non sourcée | Essai en jeu |
 
-Les succès de toute la fractale sont listés dans le [statut de MAMA](../mama/statut.md).
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Points où les sources divergent
 

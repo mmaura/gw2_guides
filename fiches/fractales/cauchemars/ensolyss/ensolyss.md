@@ -241,7 +241,7 @@ Vaincre Ensolyss en mode défi ajoute :
 | <img src="images/succes-cauchemars.png" alt="Succès de la fractale des Cauchemars" width="32"> | **Saisie de 30 secondes** | Prendre les cinq autels d'Ensolyss en moins de 30 secondes. Donne l'Apparence d'anelace des Cauchemars. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 | <img src="images/succes-cauchemars.png" alt="Succès de la fractale des Cauchemars" width="32"> | **Une autre flaque de gelée** | Se faire écraser par Ensolyss : rester sous son cocon au début du combat. | 1 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 
-Les succès de toute la fractale seront dans sa page.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Sources, crédits des images et date de mise à jour
 

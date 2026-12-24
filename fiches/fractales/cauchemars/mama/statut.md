@@ -33,7 +33,7 @@ Aucun emplacement vide. Les schémas `signal-…` suivent la description des att
 | Points de vie | Relevé d'août 2023 (Discretize), sans confirmation récente | Journal de combat en CM |
 | Limite de temps | Aucune source n'en parle | Combat long, ou journal |
 | Cible du boss | Aucune source ne dit qui MAMA suit | Observer en jeu |
-| Nom français de MAMA | gw2wingman liste « AMAM » parmi les noms traduits, sans préciser la langue ; ce serait le sigle français | Client du jeu en français |
+| Nom français de MAMA | gw2wingman liste « AMAM » parmi les noms traduits, sans préciser la langue ; ce serait le sigle français. Le wiki français appelle la version normale « Artillerie mobile ambulatoire multiforme », ce qui donne bien ce sigle | Client du jeu en français |
 | Bulle d'Arkk | Lien avec Nightmare Devastation tiré d'Elite Insights ; lieu exact de la bulle inconnu | Regarder un combat |
 | Nightmare Discharge | Cité par le wiki sans description : absent de la fiche | Journal de combat ou combat |
 | Salve rebondissante | Attaque décrite par le wiki sans nom | Journal de combat |
@@ -42,7 +42,7 @@ Aucun emplacement vide. Les schémas `signal-…` suivent la description des att
 | Instabilités | Conseils déduits de leur effet ; Snow Crows confirme seulement le rôle du Renégat pour deux d'entre elles | Avis du groupe |
 | Composition | Proposition de la fiche, Égide et Stabilité par ces builds à confirmer. Snow Crows et GuildJen jugent un soigneur utile en fractale, sans parler de ce boss ; variante sans soigneur non sourcée | Essai en jeu |
 
-Succès de toute la fractale, à placer dans sa page : Escouade de récupération, Cauchemar brisé, Fractale des Cauchemars, Bassin à requins, Responsable en second de labyrinthe, Relever le défi.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Points où les sources divergent
 

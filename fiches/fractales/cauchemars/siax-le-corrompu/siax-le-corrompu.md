@@ -232,7 +232,7 @@ Récompenses du mode défi, une fois par jour et par compte :
 |---|---|---|---|---|
 | <img src="images/succes-cauchemars.png" alt="Succès de la fractale des Cauchemars" width="32"> | **Champion d'esquive volatil** (Volatile Evader) | Vaincre Siax l'Impur sans subir l'explosion d'une hallucination volatile. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 
-Ce succès nomme le boss du mode normal et donne aussi l'Apparence de corsage des Cauchemars. Les succès de toute la fractale seront dans sa page.
+Ce succès nomme le boss du mode normal et donne aussi l'Apparence de corsage des Cauchemars. Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Sources, crédits des images et date de mise à jour
 

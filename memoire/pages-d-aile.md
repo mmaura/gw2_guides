@@ -42,3 +42,14 @@ Le détail des combats reste dans les fiches de boss : la page d'aile y renvoie.
 - Succès : catégorie de l'aile dans l'API (tableau ci-dessus) ; titres dans `/v2/titles`. Comparer la catégorie entière aux succès cités dans les fiches et la page d'aile : le vérificateur ne signale pas un oubli. Normaliser d'abord les espaces insécables, que l'API met avant certains « : ».
 - « Mentor de raid : … » (5 points) est l'oubli le plus fréquent. L'API ne liste pas ceux de l'Horreur sans âme (9133), de Dhuum (9167) et de Sabir (9165) : les prendre sur le wiki. Paressor et le trio n'en ont pas. Ceux de l'aile 8 rapportent 0 point, et non 5 (API).
 - Le vérificateur (outil 5) ne contrôle pas ces pages : vérifier à part les liens, les images et les ancres.
+
+## Pages de fractale CM
+
+Exemple à imiter : [Cauchemars](../fiches/fractales/cauchemars/index.md). Différences avec une page d'aile :
+
+- tableau des boss : barre de défiance à la place du tank ; pas d'enrage si aucune source n'en donne ;
+- « Avant de partir » : accès au mode défi, agonie, composition et consommables, à la place de l'entrée et des maîtrises ;
+- partie « Récompenses » : seulement le total garanti par jour, avec un lien vers la fiche du dernier boss pour le reste ;
+- succès : ceux qui ouvrent le mode défi, puis ceux du mode défi. Pour un succès propre à un boss, renvoyer à sa fiche ;
+- fond du plan : `File:<nom anglais> map.jpg` sur le wiki. Partir de `schemas-source/dessiner_images.py` des Cauchemars ;
+- une fois la page écrite, y relier la page des fractales, les fiches (« Récompenses et succès ») et leurs statuts.
