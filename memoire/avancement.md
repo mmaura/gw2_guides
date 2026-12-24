@@ -6,11 +6,11 @@ Mis à jour le 24 décembre 2026.
 
 - Raids : les huit ailes et la [page des raids](../fiches/raids/index.md) sont rédigées, en relecture. Détail et questions ouvertes : [questions-raids.md](questions-raids.md).
 - Outils 1 à 5 : extracteur, icônes, glossaire, générateur, vérificateur. Outil 8 : [lecteur de source](../outils/lecteur-source/LISEZMOI.md).
-- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Fiche de [MAMA](../fiches/fractales/cauchemars/mama/mama.md) rédigée et relue : elle sert de référence. Fiches de [Siax](../fiches/fractales/cauchemars/siax-le-corrompu/siax-le-corrompu.md) et d'[Ensolyss](../fiches/fractales/cauchemars/ensolyss/ensolyss.md) et [page de la fractale des Cauchemars](../fiches/fractales/cauchemars/index.md) rédigées, à relire par le responsable du projet. Fiche de [Skorvald](../fiches/fractales/observatoire-detruit/skorvald-le-brise/skorvald-le-brise.md) (Observatoire détruit) rédigée, à relire aussi.
+- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Fiche de [MAMA](../fiches/fractales/cauchemars/mama/mama.md) rédigée et relue : elle sert de référence. Fiches de [Siax](../fiches/fractales/cauchemars/siax-le-corrompu/siax-le-corrompu.md) et d'[Ensolyss](../fiches/fractales/cauchemars/ensolyss/ensolyss.md) et [page de la fractale des Cauchemars](../fiches/fractales/cauchemars/index.md) rédigées, à relire par le responsable du projet. Fiches de [Skorvald](../fiches/fractales/observatoire-detruit/skorvald-le-brise/skorvald-le-brise.md) et d'[Artsariiv](../fiches/fractales/observatoire-detruit/artsariiv/artsariiv.md) (Observatoire détruit) rédigées, à relire aussi.
 
 ## À faire, dans l'ordre
 
-**Prochaine tâche : fiche d'Artsariiv** (Observatoire détruit), puis les six autres fiches restantes : un thread par fiche, un seul à la fois. La page d'une fractale se fait après ses fiches.
+**Prochaine tâche : fiche d'Arkk** (Observatoire détruit), puis la page de cette fractale et les cinq autres fiches : un thread par fiche, un seul à la fois, un commit après chacune. La page d'une fractale se fait après ses fiches.
 
 Consommation, au même barème (entrée 1, cache écrit 2, cache relu 0,1, sortie 5) : Siax 701k, Ensolyss 706k. Les règles écrites le 24 décembre 2026 n'ont donc rien fait gagner : 19 commandes ont dépassé 6 000 caractères et deux fiches d'exemple ont été lues. À remesurer : la fiche de Skorvald a été faite avec une seule fiche d'exemple, mais sa consommation n'a pas été relevée.
 
@@ -21,7 +21,7 @@ Le reste :
 3. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir [questions-raids.md](questions-raids.md)).
 
 4. Fiches des strikes : aucune n'est commencée. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
-5. Fractales CM : 7 fiches et 6 pages de fractale, dans l'ordre Observatoire détruit, Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
+5. Fractales CM : 6 fiches et 6 pages de fractale, dans l'ordre Observatoire détruit, Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
 6. Convergences : contenu à ajouter plus tard (voir « Page des raids » dans [questions-raids.md](questions-raids.md)).
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
@@ -43,5 +43,6 @@ Un changement touche le générateur de fiche, le récupérateur d'icônes et le
 
 ## Questions ouvertes sur les fractales CM
 
-- PV en CM : le wiki ne les donne que pour Kanaxai ; ceux de MAMA, de Siax, d'Ensolyss et de Skorvald viennent d'un relevé de 2023. L'outil 7 (journaux dps.report) aiderait à les confirmer.
+- PV en CM : le wiki ne les donne que pour Kanaxai ; ceux de MAMA, de Siax, d'Ensolyss, de Skorvald et d'Artsariiv viennent d'un relevé de 2023. L'outil 7 (journaux dps.report) aiderait à les confirmer.
 - Noms français à lire en jeu : MAMA (peut-être « AMAM » : le wiki français nomme la version normale « Artillerie mobile ambulatoire multiforme »), Siax the Corrupted (peut-être « Oratuss des Cauchemars »), The Eternal Tyrant (traduits par nous), titres complets d'Ensolyss et d'Ai.
+- Skorvald : ses schémas supposent 22,5 unités par pixel sur la carte de l'Observatoire ; le calage fait pour Artsariiv donne 24,07. À recaler (`UNITES` dans son script).

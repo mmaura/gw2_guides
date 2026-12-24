@@ -961,6 +961,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/redirect-anomaly.png": {
+  "type": "fichier",
+  "en": "Redirect Anomaly",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Redirect_Anomaly.png",
+  "demandes": [
+   "fichier:redirect anomaly.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/sapper-bomb.png": {
   "type": "fichier",
   "en": "Sapper Bomb",
@@ -2240,6 +2253,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/banish-enchantment.png": {
+  "type": "skill",
+  "en": "Banish Enchantment",
+  "fr": "Bannissement d'enchantement",
+  "id": 27505,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/D327055AA824ABDDAD70E2606E1C9AF018FF9902/961449.png",
+  "demandes": [
+   "*:banish enchantment"
+  ],
+  "date": "2026-12-24"
+ },
  "skills/battle-standard.png": {
   "type": "skill",
   "en": "Battle Standard",
@@ -2720,6 +2746,19 @@
   "demandes": [],
   "date": "2026-12-22"
  },
+ "skills/pain-absorption.png": {
+  "type": "skill",
+  "en": "Pain Absorption",
+  "fr": "Absorption de douleur",
+  "id": 27322,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/F055F7F66C3C5B9D99D0DD7AF20745A6350EA9DB/961447.png",
+  "demandes": [
+   "*:pain absorption"
+  ],
+  "date": "2026-12-24"
+ },
  "skills/photon-blitz.png": {
   "type": "skill",
   "en": "Photon Blitz",
@@ -3161,6 +3200,19 @@
    "skill:29526"
   ],
   "date": "2026-12-23"
+ },
+ "skills/whirling-defense.png": {
+  "type": "skill",
+  "en": "Whirling Defense",
+  "fr": "Tourbillon défensif",
+  "id": 12639,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/3D24774AAFBEFF40016ED8B451A245D95A2D08E3/103147.png",
+  "demandes": [
+   "*:whirling defense"
+  ],
+  "date": "2026-12-24"
  },
  "skills/winds-of-disenchantment.png": {
   "type": "skill",
