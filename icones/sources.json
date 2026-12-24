@@ -259,6 +259,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/despair-attunement.png": {
+  "type": "fichier",
+  "en": "Despair Attunement",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Despair_Attunement.png",
+  "demandes": [
+   "fichier:despair attunement.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/downpour.png": {
   "type": "fichier",
   "en": "Downpour",
@@ -271,6 +284,19 @@
    "fichier:downpour.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/envy-attunement.png": {
+  "type": "fichier",
+  "en": "Envy Attunement",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Envy_Attunement.png",
+  "demandes": [
+   "fichier:envy attunement.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/explosive-launch.png": {
   "type": "fichier",
@@ -428,6 +454,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/gluttony-attunement.png": {
+  "type": "fichier",
+  "en": "Gluttony Attunement",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Gluttony_Attunement.png",
+  "demandes": [
+   "fichier:gluttony attunement.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/grasp-of-joko-effect.png": {
   "type": "fichier",
   "en": "Grasp of Joko (effect)",
@@ -503,6 +542,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Ice_Spike_to_the_Back.png",
   "demandes": [
    "fichier:ice spike to the back.png"
+  ],
+  "date": "2026-12-24"
+ },
+ "divers/icy-echoes.png": {
+  "type": "fichier",
+  "en": "Icy Echoes",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Icy_Echoes.png",
+  "demandes": [
+   "fichier:icy echoes.png"
   ],
   "date": "2026-12-24"
  },
@@ -635,6 +687,19 @@
    "fichier:magic transformation.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/malice-attunement.png": {
+  "type": "fichier",
+  "en": "Malice Attunement",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Malice_Attunement.png",
+  "demandes": [
+   "fichier:malice attunement.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/mantra-of-lightning.png": {
   "type": "fichier",
@@ -1039,6 +1104,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/rage-attunement.png": {
+  "type": "fichier",
+  "en": "Rage Attunement",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Rage_Attunement.png",
+  "demandes": [
+   "fichier:rage attunement.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/reaper-of-grenth.png": {
   "type": "fichier",
   "en": "Reaper of Grenth",
@@ -1091,6 +1169,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/regret-attunement.png": {
+  "type": "fichier",
+  "en": "Regret Attunement",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Regret_Attunement.png",
+  "demandes": [
+   "fichier:regret attunement.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/rush.png": {
   "type": "fichier",
   "en": "Rush",
@@ -1116,6 +1207,19 @@
    "fichier:sapper bomb.png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/scions-absorption.png": {
+  "type": "fichier",
+  "en": "Scion's Absorption",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Scion%27s_Absorption.png",
+  "demandes": [
+   "fichier:scion's absorption.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/scorpion-wire.png": {
   "type": "fichier",
