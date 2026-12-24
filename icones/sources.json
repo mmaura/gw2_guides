@@ -207,6 +207,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/crowd-favor.png": {
+  "type": "fichier",
+  "en": "Crowd Favor",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Crowd_Favor.png",
+  "demandes": [
+   "fichier:crowd favor.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/derangement.png": {
   "type": "fichier",
   "en": "Derangement",
@@ -402,6 +415,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/guilt-exploitation.png": {
+  "type": "fichier",
+  "en": "Guilt Exploitation",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Guilt_Exploitation.png",
+  "demandes": [
+   "fichier:guilt exploitation.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/heat-wave-matthias-gabrel-effect.png": {
   "type": "fichier",
   "en": "Heat Wave (Matthias Gabrel effect)",
@@ -438,6 +464,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Ice_Spike_to_the_Back.png",
   "demandes": [
    "fichier:ice spike to the back.png"
+  ],
+  "date": "2026-12-24"
+ },
+ "divers/ignite-arrows-dominion.png": {
+  "type": "fichier",
+  "en": "Ignite Arrows (Dominion)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ignite_Arrows_(Dominion).png",
+  "demandes": [
+   "fichier:ignite arrows (dominion).png"
   ],
   "date": "2026-12-24"
  },
@@ -479,6 +518,19 @@
    "fichier:ley line gliding.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/mace-smash.png": {
+  "type": "fichier",
+  "en": "Mace Smash",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mace_Smash.png",
+  "demandes": [
+   "fichier:mace smash.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/madness.png": {
   "type": "fichier",
@@ -987,6 +1039,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/rush.png": {
+  "type": "fichier",
+  "en": "Rush",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Rush.png",
+  "demandes": [
+   "fichier:rush.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/sapper-bomb.png": {
   "type": "fichier",
   "en": "Sapper Bomb",
@@ -1273,6 +1338,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/twisted-earth-active-effect.png": {
+  "type": "fichier",
+  "en": "Twisted Earth (active effect)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Twisted_Earth_(active_effect).png",
+  "demandes": [
+   "fichier:twisted earth (active effect).png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/unbalanced.png": {
   "type": "fichier",
   "en": "Unbalanced",
@@ -1454,6 +1532,19 @@
    "fichier:water attunement.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/waterlogged.png": {
+  "type": "fichier",
+  "en": "Waterlogged",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Waterlogged.png",
+  "demandes": [
+   "fichier:waterlogged.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/wrath.png": {
   "type": "fichier",
