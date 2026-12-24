@@ -4,12 +4,12 @@ Ce fichier s'adresse à toute personne ou tout agent qui reprend le projet. Avec
 
 ## But
 
-Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec les images et icônes officielles. Le premier type de fiche couvre les boss de raid (ailes 1 à 8). Le site sera ensuite publié en version statique avec GitHub Pages.
+Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec les images et icônes officielles. Elles couvrent les boss de raid (ailes 1 à 8) et, depuis décembre 2026, les fractales en mode défi (CM). Le site sera ensuite publié en version statique avec GitHub Pages.
 
 ## Par où commencer
 
 1. Lire ce fichier, puis [l'avancement](memoire/avancement.md) pour savoir quoi faire ensuite.
-2. Avant toute fiche de boss, lire le [modèle des fiches de boss de raid](memoire/fiches-boss-de-raid.md).
+2. Avant toute fiche de boss, lire le [modèle des fiches de boss de raid](memoire/fiches-boss-de-raid.md) ; pour une fractale, lire en plus [ce qui change](memoire/fiches-boss-de-fractale.md).
 3. Regarder la fiche de référence : [Gardien de la Vallée](fiches/raids/aile1/gardien-de-la-vallee/gardien-de-la-vallee.md) et sa [page de statut](fiches/raids/aile1/gardien-de-la-vallee/statut.md).
 
 ## Organisation du dépôt
@@ -22,12 +22,16 @@ Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec
 | `memoire/` | décisions, modèles et constats, un document par sujet |
 | `memoire/avancement.md` | ce qui est fait, ce qui reste, questions ouvertes |
 | `memoire/fiches-boss-de-raid.md` | modèle et règles des fiches de boss |
+| `memoire/fiches-boss-de-fractale.md` | ce qui change pour les fiches de fractale CM |
 | `memoire/pages-d-aile.md` | modèle et méthode des pages de présentation des ailes |
 | `memoire/outils.md` | constats sur les outils et leurs sources |
 | `outils/` | scripts ; chaque outil a son `LISEZMOI.md` |
 | `icones/` | icônes partagées par toutes les fiches ; `sources.json` garde l'origine de chacune |
 | `fiches/raids/aileN/<boss>/` | une fiche, rangée dans le dossier de son aile (`aile1/`, `aile2/`…) : `<boss>.md`, `statut.md`, `images/`, `schemas-source/` |
 | `fiches/raids/aileN/index.md` | présentation de l'aile, avec ses propres `images/` et `schemas-source/` |
+| `fiches/fractales/<fractale>/<boss>/` | une fiche de fractale CM, avec les mêmes fichiers |
+| `fiches/fractales/index.md` | page d'accueil des fractales CM |
+| `fiches/fractales/instabilites.md` | liste et effets des instabilités, communs à toutes les fractales |
 
 Les noms de dossiers et de fichiers sont en minuscules, sans accent ni espace, avec des tirets.
 
@@ -68,6 +72,7 @@ Il faut Python 3.9 ou plus, sans rien installer, sauf pour les schémas (`python
 # 1. Extraire l'essentiel d'un boss (wiki anglais et GuildJen)
 python3 outils/extracteur-wiki/extraire_boss.py --liste
 python3 outils/extracteur-wiki/extraire_boss.py "Gorseval"
+python3 outils/extracteur-wiki/extraire_boss.py MAMA                 # boss de fractale CM
 python3 outils/extracteur-wiki/extraire_boss.py "Gorseval" --sections prelim,guildjen
 
 # 2. Récupérer des icônes et la ligne à coller dans la fiche
@@ -95,7 +100,7 @@ Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et
 
 ## Rédiger une nouvelle fiche de boss
 
-1. Lancer le générateur : il crée `fiches/raids/aileN/<boss>/`, la fiche préremplie, `statut.md` et l'extrait à lire. Passer ensuite le glossaire avec `--extrait` sur cet extrait.
+1. Lancer le générateur : il crée `fiches/raids/aileN/<boss>/` ou `fiches/fractales/<fractale>/<boss>/`, la fiche préremplie, `statut.md` et l'extrait à lire. Passer ensuite le glossaire avec `--extrait` sur cet extrait.
 2. Remplacer chaque marque `[À RÉDIGER]`, `[À VÉRIFIER]` ou `[À FOURNIR]` en suivant le modèle, et retirer les skills sans intérêt.
 3. Récupérer les autres icônes, puis placer les images propres à la fiche dans son dossier `images/`.
 4. Dessiner les schémas de placement en partant du script de la fiche de référence. Si la capture d'une attaque est introuvable, suivre « Captures d'attaques introuvables » dans le [modèle](memoire/fiches-boss-de-raid.md).

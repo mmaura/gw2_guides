@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 mmaura
 # SPDX-License-Identifier: MIT
-"""Vérifie une fiche de boss de raid et sa page de statut, sans rien modifier (sauf --maj).
+"""Vérifie une fiche de boss de raid ou de fractale CM et sa page de statut, sans rien modifier (sauf --maj).
 
-    python3 outils/verificateur-fiche/verifier_fiche.py                      # toutes les fiches de fiches/raids
+    python3 outils/verificateur-fiche/verifier_fiche.py                      # toutes les fiches
     python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gardien-de-la-vallee
     python3 outils/verificateur-fiche/verifier_fiche.py <fiche.md> --detail --maj
 
@@ -19,7 +19,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 RACINE = Path(__file__).resolve().parents[2]
-FICHES = RACINE / "fiches" / "raids"
+FICHES = RACINE / "fiches"
 
 ERREUR, ALERTE = "ERREUR", "ALERTE"
 MARQUE = re.compile(r"\[À (RÉDIGER|VÉRIFIER|FOURNIR)\b[^\]]*\]")
@@ -64,6 +64,18 @@ IMAGES_OBLIGATOIRES = [
     (("Annexes", "Sous-groupes et builds conseillés"), "icônes des spécialisations"),
     (("Annexes", "Récompenses et succès"), "icônes des récompenses et du succès"),
 ]
+# Fractales (memoire/fiches-boss-de-fractale.md) : fiche écrite pour le mode défi, donc sans partie « Mode défi ».
+_BUILDS = ("Annexes", "Sous-groupes et builds conseillés")
+PLAN_FRACTALE = []
+for _chemin, _obligatoire in PLAN:
+    if _chemin[0] == "Mode défi":
+        continue
+    if _chemin == ("Trash / préliminaires",):
+        PLAN_FRACTALE.append((("Présentation", "Préparation"), True))
+    PLAN_FRACTALE.append((("Annexes", "Builds conseillés") if _chemin == _BUILDS else _chemin, _obligatoire))
+    if _chemin == ("Boss", "Erreurs fréquentes"):
+        PLAN_FRACTALE.append((("Boss", "Ce qui change par rapport au mode normal"), True))
+IMAGES_FRACTALE = [(("Annexes", "Builds conseillés") if c == _BUILDS else c, a) for c, a in IMAGES_OBLIGATOIRES]
 SECTIONS_STATUT = ["Images manquantes", "Références manquantes ou à vérifier",
                    "Points où les sources divergent", "Vocabulaire non officiel"]
 # Termes à ne pas employer : (motif, correction). Voir memoire/outils.md et le glossaire.
@@ -239,12 +251,12 @@ def abreger(n):
     return texte.replace(".", ",") + unite
 
 
-def controler_plan(r, lignes, heads, fichier):
+def controler_plan(r, lignes, heads, fichier, plan):
     if not lignes or not lignes[0].startswith("# "):
         r.ajouter(ERREUR, "la fiche doit commencer par « # Nom français (nom anglais) »", 1, fichier)
     presents = {c: i for i, _, c in heads}
-    attendus = [c for c, _ in PLAN]
-    for chemin, obligatoire in PLAN:
+    attendus = [c for c, _ in plan]
+    for chemin, obligatoire in plan:
         if chemin not in presents and obligatoire:
             r.ajouter(ERREUR, "section absente : " + " > ".join(chemin), None, fichier)
     # Ordre des sections connues.
@@ -268,8 +280,8 @@ def controler_plan(r, lignes, heads, fichier):
         vus.setdefault(c, i)
 
 
-def controler_contenu(r, lignes, heads, fichier):
-    for chemin, attendu in IMAGES_OBLIGATOIRES:
+def controler_contenu(r, lignes, heads, fichier, obligatoires):
+    for chemin, attendu in obligatoires:
         b = bloc(lignes, heads, chemin)
         if b is not None and not any(images(t) or MARQUE.search(t) for _, t in b):
             r.ajouter(ALERTE, f"aucune image dans {' > '.join(chemin)} : {attendu}", heads_ligne(heads, chemin), fichier)
@@ -367,8 +379,9 @@ def verifier(fiche, maj=False):
         for m in MARQUE.finditer(l):
             marques[m.group(1)].append((n, m.group(0)))
     a_fournir = [(n, c) for n, l in enumerate(lignes, 1) for c, _ in images(l) if Path(c).name.startswith("a-fournir")]
-    controler_plan(r, lignes, heads, fiche.name)
-    controler_contenu(r, lignes, heads, fiche.name)
+    fractale = est_fractale(fiche.resolve().parent)
+    controler_plan(r, lignes, heads, fiche.name, PLAN_FRACTALE if fractale else PLAN)
+    controler_contenu(r, lignes, heads, fiche.name, IMAGES_FRACTALE if fractale else IMAGES_OBLIGATOIRES)
     controler_cibles(r, lignes, fiche.parent, fiche.name)
     controler_texte(r, lignes, fiche.name)
     controler_nombres(r, lignes, fiche.name)
@@ -378,21 +391,24 @@ def verifier(fiche, maj=False):
 
 # ---------------------------------------------------------------- entrée
 
+def est_fractale(dossier):
+    """Dossier d'un boss de fractale : …/fractales/<fractale>/<boss>."""
+    return dossier.parent.parent.name == "fractales"
+
+
+def est_boss(dossier):
+    return re.fullmatch(r"aile\d+", dossier.parent.name) is not None or est_fractale(dossier)
+
+
 def fiches_de(chemin):
-    """Fiche(s) désignée(s) par un fichier .md ou un dossier : celui d'un boss (aileN/<boss>), d'une aile ou un dossier parent."""
+    """Fiche(s) désignée(s) par un fichier .md ou un dossier : celui d'un boss, d'une aile, d'une fractale ou un parent."""
     if chemin.is_file():
         return [chemin]
     if not chemin.is_dir():
         raise SystemExit(f"Erreur : {chemin} n'existe pas")
-    aile = re.compile(r"aile\d+")
     absolu = chemin.resolve()
-    if aile.fullmatch(absolu.parent.name):
-        dossiers = [chemin]
-    elif aile.fullmatch(absolu.name):
-        dossiers = sorted(chemin.iterdir())
-    else:
-        dossiers = [d for d in sorted(chemin.rglob("aile*/*")) if aile.fullmatch(d.parent.name)]
-    return [f for d in dossiers if d.is_dir() for f in sorted(d.glob("*.md")) if f.name != "statut.md"]
+    dossiers = [absolu] if est_boss(absolu) else [d for d in sorted(absolu.rglob("*")) if d.is_dir() and est_boss(d)]
+    return [f for d in dossiers for f in sorted(d.glob("*.md")) if f.name != "statut.md"]
 
 
 def afficher(r, marques, a_fournir, detail):
@@ -418,8 +434,8 @@ def afficher(r, marques, a_fournir, detail):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Vérifie des fiches de boss de raid et leur page de statut.")
-    p.add_argument("chemins", nargs="*", type=Path, help="fiche .md ou dossier (défaut : fiches/raids)")
+    p = argparse.ArgumentParser(description="Vérifie des fiches de boss de raid ou de fractale CM et leur page de statut.")
+    p.add_argument("chemins", nargs="*", type=Path, help="fiche .md ou dossier (défaut : toutes les fiches)")
     p.add_argument("--detail", action="store_true", help="liste aussi chaque marque et chaque image à fournir")
     p.add_argument("--maj", action="store_true", help="corrige le compteur de marques de la page de statut")
     a = p.parse_args()

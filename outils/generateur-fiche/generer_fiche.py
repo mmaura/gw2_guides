@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 mmaura
 # SPDX-License-Identifier: MIT
-"""Crée le dossier d'un boss de raid : fiche préremplie, page de statut et premières images.
+"""Crée le dossier d'un boss de raid ou de fractale CM : fiche préremplie, page de statut et premières images.
 
     python3 outils/generateur-fiche/generer_fiche.py "Gorseval"
+    python3 outils/generateur-fiche/generer_fiche.py MAMA
     python3 outils/generateur-fiche/generer_fiche.py "Gorseval" --essai
     python3 outils/generateur-fiche/generer_fiche.py "Gorseval" --extrait <fichier> --sans-images
 
@@ -28,21 +29,36 @@ import extraire_boss as extracteur  # noqa: E402  (outil 1)
 import glossaire  # noqa: E402  (outil 3)
 import recuperer_icones as icones  # noqa: E402  (outil 2)
 
-FICHES = RACINE / "fiches" / "raids"
+FICHES = RACINE / "fiches"
 GENERIQUE = "skills/monster-skill.png"
+SANS_INTERET = "Skill.png"  # autre icône commune du wiki, fréquente sur les pages de fractales
 LARGEUR = 480  # largeur maximale des portraits et captures pris sur le wiki
 MOIS = ("janvier février mars avril mai juin juillet août septembre octobre novembre décembre").split()
 # Texte qui désigne la rencontre dans les succès, quand ce n'est pas son nom.
 INDICES = {"Bandit Trio": ["prison camp"], "Matthias Gabrel": ["Matthias"],
            "Twin Largos": ["largos"], "Dhuum": ["Voice in the Void"],
+           "Siax the Corrupted": ["Siax"], "Ensolyss of the Endless Torment": ["Ensolyss"],
+           "Skorvald the Shattered": ["Skorvald"], "Arkk": ["the mastermind"],
+           "Legendary Whispering Shadow": ["whispering shadow", "final boss"],
+           "The Eternal Tyrant": ["final boss"], "Ai, Keeper of the Peak": ["final boss"],
+           "Kanaxai, Scythe of House Aurkus": ["Kanaxai", "final boss"], "Eparch": ["final boss"],
            "Deimos": ["the demon"], "Statues of Grenth": ["Statue of", "statue events"]}
 SUCCES_GENERAUX = re.compile(r"Raid Mentor|Down and Out|Undefeated|raid wing|all other achievements|every encounter")
+# Noms officiels des fractales (catégories de succès de l'API) et résistance à l'agonie qui réduit ses dégâts
+# au minimum, par niveau (wiki, page « Agony », lue le 24 décembre 2026 ; à un point près selon le personnage).
+NOMS_GROUPE = {"trone-solitaire": "Fractale du trône solitaire", "deuil-du-foyer": "Fractale du deuil du foyer",
+               "cauchemars": "Fractale des Cauchemars", "observatoire-detruit": "Fractale de l'observatoire détruit",
+               "pic-de-sunqua": "Fractale du Pic de Sunqua", "ressac-silencieux": "Fractale du Ressac silencieux",
+               "tour-solitaire": "Fractale de la Tour solitaire"}
+AGONIE = {94: 139, 95: 141, 96: 143, 97: 145, 98: 147, 99: 148, 100: 150}
 REGIONS = {"Maguuma": "Heart of Thorns", "Desert": "Path of Fire", "Wild": "Janthir Wilds"}
 JARGON = (("Tank", "joueur que le boss suit", "jargon courant"),
           ("Heal, soigneur", "joueur chargé des soins", "« healer »"),
           ("DPS", "dégâts par seconde, ou joueur chargé des dégâts", "jargon courant"),
           ("Enrage", "limite de temps après laquelle le boss devient bien plus dangereux", "jargon courant"),
           ("Aile", "partie d'un raid", "Chemin de raid"))
+JARGON_FRACTALE = JARGON[1:4] + (
+    ("CM", "« challenge mode », la version difficile de la fractale", "Mode défi"),)
 
 
 class Erreur(Exception):
@@ -108,6 +124,8 @@ def lire_tableau(texte):
     lignes = [l for l in lignes if any(l) and not all(re.fullmatch(r"-+|", c) for c in l)]
     if not lignes:
         return []
+    if lignes[0][0].lower() == "scale":  # fractales : la case du niveau couvre plusieurs lignes du tableau
+        lignes = [l[1:] if not l[0] or l[0].isdigit() or l[0].lower() == "scale" else l for l in lignes]
     titres = [t.lower() for t in lignes[0]]
     pv = next((i for i, t in enumerate(titres) if t.startswith("health")), None)
     defiance = next((i for i, t in enumerate(titres) if "defiance" in t), None)
@@ -251,9 +269,30 @@ def nom_court(nom):
     return re.sub(r"^Cardinal ", "", re.split(r",| the ", nom)[0])
 
 
+# Boss de fractale que l'API ne nomme pas à part : (nom, remarque pour la page de statut ou None).
+NOMS_FRACTALE = {
+    "MAMA": ("MAMA", None),
+    "Siax the Corrupted": ("Siax le Corrompu", "Traduction du projet ; l'API nomme « Siax l'Impur » la version "
+                                               "normale, Siax the Unclean (succès 3218)"),
+    "Ensolyss of the Endless Torment": ("Ensolyss", "Nom court de l'API (succès 6747) ; titre complet non trouvé"),
+    "Skorvald the Shattered": ("Skorvald le brisé", None),  # succès 3540
+    "Artsariiv": ("Artsariiv", None),
+    "Arkk": ("Arkk", None),
+    "Ai, Keeper of the Peak": ("Ai", "Titre complet « Keeper of the Peak » : nom français non trouvé"),
+    "Kanaxai, Scythe of House Aurkus": ("Kanaxai", None),  # miniature 890
+    "Eparch": ("Eparch", None),  # miniature 922
+    "Legendary Whispering Shadow": ("Ombre murmurante", None),  # succès 8711
+    "The Eternal Tyrant": ("Tyran éternel", "Traduction du projet, aucun nom officiel trouvé"),
+}
+
+
 def nom_boss(boss, extrait, voc):
     """(nom français, remarque pour la page de statut ou None)."""
     nom = boss[1]
+    if boss[0] in extracteur.FRACTALES:
+        connu = NOMS_FRACTALE.get(nom)
+        if connu:
+            return connu
     for variante in (nom, *boss[5]):  # aile 8 : le nom complet n'existe que dans un succès « Raid : ... »
         succes = voc.g.noms_api(f"Raid: {variante}")
         if succes:
@@ -388,8 +427,9 @@ def lire_succes(boss):
 # ---------------------------------------------------------------- images
 
 def place_normale(dossier):
-    """Place du dossier d'un boss dans le dépôt : fiches/raids/aileN/<boss>."""
-    return FICHES / dossier.parent.name / dossier.name
+    """Place du dossier d'un boss dans le dépôt : fiches/raids/aileN/<boss> ou fiches/fractales/<fractale>/<boss>."""
+    famille = "raids" if re.fullmatch(r"aile\d+", dossier.parent.name) else "fractales"
+    return FICHES / famille / dossier.parent.name / dossier.name
 
 
 class Images:
@@ -401,7 +441,7 @@ class Images:
         self.recup = icones.Recuperateur()
 
     def balise(self, chemin, alt, largeur):
-        # Hors du dépôt (--sortie ailleurs), le lien part de la place normale du dossier, fiches/raids/aileN/<boss>,
+        # Hors du dépôt (--sortie ailleurs), le lien part de la place normale du dossier (voir place_normale),
         # pour rester relatif et valable une fois le dossier déplacé.
         depart = self.dossier if RACINE in self.dossier.parents else place_normale(self.dossier)
         lien = Path(os.path.relpath(icones.ICONES / chemin, depart)).as_posix()
@@ -482,7 +522,7 @@ def lignes_skills(extrait, voc, images):
     """(lignes du tableau, skills sans capture)."""
     noms = list(dict.fromkeys(n for _, n, _ in extrait.skills))
     captures = images.wiki({f"{n}.jpg": "capture-" + slug(n) for n in noms})
-    prises = images.icones([i for _, _, i in extrait.skills if i])
+    prises = images.icones([i for _, _, i in extrait.skills if i and i != SANS_INTERET])
     lignes, sans_capture, groupe_courant = [], [], ""
     for groupe, nom, icone in extrait.skills:
         if groupe != groupe_courant:
@@ -519,8 +559,23 @@ def lignes_succes(siens, icone, images):
     return lignes
 
 
+def lignes_sources(extrait, images, jour):
+    guide = [s for s in extrait.sources if "guildjen.com" in s[0]]
+    wiki = [s for s in extrait.sources if s not in guide]
+    o = ["**Sources**", "", "- Guild Wars 2 Wiki : " + ", ".join(f"{lien} ({info})" for lien, info in wiki)]
+    o += [f"- GuildJen : {lien}, {info.split(', ')[-1]} (reformulé, aucune image reprise)" for lien, info in guide]
+    o += ["- API officielle de Guild Wars 2 : noms français des skills et succès", "",
+          "**Images** : Guild Wars 2, © ArenaNet, LLC. Tous droits réservés. Icônes issues de "
+          f"l'{icones.LIENS['api']} et du {icones.LIENS['wiki']}."
+          + (" Images issues du wiki : " + ", ".join(images.credits) + "." if images.credits else ""), "",
+          f"**Dernière mise à jour** : {date_fr(jour)}. Suivi de la fiche : [page de statut](statut.md).", ""]
+    return o
+
+
 def generer(boss, extrait, dossier, avec_images, jour):
     """{nom de fichier: contenu}, objet Images et bilan."""
+    if boss[0] in extracteur.FRACTALES:
+        return generer_fractale(boss, extrait, dossier, avec_images, jour)
     aile, nom, pages, _, _, _ = boss
     voc, images = Vocabulaire(), Images(dossier, avec_images)
     a_verifier, autres_succes = [], []
@@ -608,18 +663,15 @@ def generer(boss, extrait, dossier, avec_images, jour):
           f"| {r('1 ou 2')} | {r('rôle')} | {r('spécialisation et lien')} | {r('date affichée par le site')} |", "",
           "## Récompenses et succès", "", "| | Récompense |", "|---|---|",
           f"| {f('icône')} | {r('récompense et quantité')} |", "", *succes, "",
-          "## Sources, crédits des images et date de mise à jour", "", "**Sources**", ""]
-    guide = [s for s in extrait.sources if "guildjen.com" in s[0]]
-    wiki = [s for s in extrait.sources if s not in guide]
-    o += ["- Guild Wars 2 Wiki : " + ", ".join(f"{lien} ({info})" for lien, info in wiki)]
-    o += [f"- GuildJen : {lien}, {info.split(', ')[-1]} (reformulé, aucune image reprise)" for lien, info in guide]
-    o += ["- API officielle de Guild Wars 2 : noms français des skills et succès", "",
-          "**Images** : Guild Wars 2, © ArenaNet, LLC. Tous droits réservés. Icônes issues de "
-          f"l'{icones.LIENS['api']} et du {icones.LIENS['wiki']}."
-          + (" Images issues du wiki : " + ", ".join(images.credits) + "." if images.credits else ""), "",
-          f"**Dernière mise à jour** : {date_fr(jour)}. Suivi de la fiche : [page de statut](statut.md).", ""]
+          "## Sources, crédits des images et date de mise à jour", "", *lignes_sources(extrait, images, jour)]
     fiche = "\n".join(o)
 
+    return finir(fr, fiche, extrait, voc, images, a_verifier, autres_succes, portraits, sans_capture, siens, jour, JARGON)
+
+
+def finir(fr, fiche, extrait, voc, images, a_verifier, autres_succes, portraits, sans_capture, siens, jour, jargon):
+    """Page de statut, puis ({nom de fichier: contenu}, images, bilan)."""
+    r = lambda t: marque("RÉDIGER", t)  # noqa: E731
     a_verifier += [("Alerte de l'extracteur", a, "Lire l'extrait et la page du wiki") for a in extrait.alertes]
     a_verifier += [("Image ou donnée non récupérée", a, "Relancer l'outil 2 ou chercher sur le wiki")
                    for a in dict.fromkeys(images.alertes)]
@@ -636,7 +688,7 @@ def generer(boss, extrait, dossier, avec_images, jour):
                    ("Icônes", "Récompenses", "Annexes > Récompenses")]
     vocabulaire = [(a, "à expliquer", b) for a, b in voc.non_officiels.items()]
     vocabulaire += [(n, "à traduire ou à expliquer", "aucun nom français connu") for n in voc.sans_nom]
-    vocabulaire += JARGON + ((("Trash", "ennemis à vaincre avant le boss", "jargon courant"),) if extrait.prelim else ())
+    vocabulaire += jargon + ((("Trash", "ennemis à vaincre avant le boss", "jargon courant"),) if extrait.prelim else ())
     candidates = [f"{n}" + (f" : {l}" if l else "") for n, l in extrait.images if n not in portraits]
 
     def table(titres, rangs):
@@ -662,8 +714,90 @@ def generer(boss, extrait, dossier, avec_images, jour):
     return {f"{slug(fr)}.md": fiche, "statut.md": "\n".join(s)}, images, bilan
 
 
+def generer_fractale(boss, extrait, dossier, avec_images, jour):
+    """Comme generer(), avec le modèle des fractales : fiche écrite pour le mode défi, groupe de 5."""
+    cle, nom, *_ = boss
+    voc, images = Vocabulaire(), Images(dossier, avec_images)
+    a_verifier, autres_succes = [], []
+    page_en, niveau, _ = extracteur.FRACTALES[cle]
+    fr, remarque = nom_boss(boss, extrait, voc)
+    if remarque:
+        a_verifier.append((f"Nom français : {fr}", remarque, "Client du jeu en français"))
+    freres = [b[1] for b in extracteur.BOSS if b[0] == cle]
+    fractale = NOMS_GROUPE[cle]
+    en_cm = [(e.replace(" (CM)", ""), p) for e, p, _ in extrait.ennemis if "(CM)" in e and abreger_cellule(p)]
+    if not en_cm:
+        a_verifier.append(("PV en mode défi", "Le wiki ne les donne pas", "Journal de combat en CM"))
+    barres = barre(extrait, voc, a_verifier)
+    portraits = images.wiki({f: "portrait-" + slug(re.sub(r"\.\w+$", "", f)) for f, legende in extrait.images
+                             if re.search(rf"infobox de {re.escape(boss[2][0])}$", legende)})
+    tableau, sans_capture = lignes_skills(extrait, voc, images)
+    try:
+        siens, autres_succes, url = lire_succes(boss) if avec_images else ([], [], None)
+        icone_succes = images.adresse(url, "succes-" + cle) if url else None
+    except icones.Erreur as e:
+        siens, icone_succes = [], None
+        images.alertes.append(f"succès non lus : {e}")
+    succes = lignes_succes(siens, icone_succes, images)
+
+    r, v, f = (lambda t: marque("RÉDIGER", t)), (lambda t: marque("VÉRIFIER", t)), (lambda t: marque("FOURNIR", t))
+    portrait = " ".join(images.locale(p, fr, 180) for p in portraits.values()) or f("portrait du boss")
+    etoile = "\\*" if remarque and "Traduction du projet" in remarque else ""
+    if etoile:
+        voc.non_officiels[fr] = nom
+    o = [f"# {fr}{etoile}" + (f" ({nom})" if fr != nom else ""), "",
+         f"{fractale} ({page_en}), niveau {niveau}. Fiche écrite pour le mode défi (CM), à jour au {date_fr(jour)}. "
+         "Les mots suivis d'un astérisque (\\*) sont des traductions non officielles, expliquées dans la "
+         "[page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.", "",
+         "# Présentation", "", "## Fiche rapide", "", portrait, "", "| | |", "|---|---|",
+         f"| **Fractale et position** | {fractale}, niveau {niveau}, boss {freres.index(nom) + 1} sur {len(freres)} |",
+         "| **Points de vie** | " + cellule(" ; ".join(f"{abreger_cellule(p)} ({voc.ennemi(e)})" for e, p in en_cm)
+                                          or v("PV en mode défi")) + " |",
+         f"| **Limite de temps** | {v('enrage ou limite de temps')} |",
+         f"| **Barre de défiance** | {cellule(barres)} |",
+         f"| **Cible du boss** | {v('qui le boss suit')} |",
+         f"| **Phases** | {r('nombre et seuils de PV')} |",
+         f"| **Résistance à l'agonie conseillée** | {AGONIE[niveau]} |", ""]
+    if extrait.prelim:
+        o += ["## Résumé des trash / préliminaires", "", r("deux ou trois phrases"), ""]
+    o += ["## Mécaniques clés à retenir", ""] + [f"{i}. {r('mécanique et réaction, une phrase')}" for i in (1, 2, 3)]
+    o += ["", "## Composition du groupe", "", "### Rôles de base", "",
+          f"**{r('par exemple « 1 heal, 4 DPS »')}**", "", "### Rôles spécifiques", "",
+          "| Rôle | Nombre | Tâche |", "|---|---|---|", f"| {r('rôle')} | {r('nombre')} | {r('tâche')} |", "",
+          "Skills utiles :", "", f"- {r('rôle, puis icône et nom de chaque skill')}", "",
+          "## Préparation", "", f"- **Consommables** : {r('potions de fractale, potion contre ce type d’ennemi')}",
+          f"- **[Instabilités](../../instabilites.md)** : {r('seulement celles qui changent ce combat, et la réponse')}",
+          f"- **Avant le combat** : {r('singularité, avantages à préparer, point de départ')}", ""]
+    if extrait.prelim:
+        o += ["# Trash / préliminaires", "", "## Description", "", r("lieu et but"), ""]
+        o += [f"- **{e}** : {r('résumé et nom français')}" for e in extrait.etapes]
+        o += [""] * bool(extrait.etapes)
+        o += ["## Skills", "", "| Ennemi | Mécanique | Réaction |", "|---|---|---|",
+              f"| {r('ennemi')} | {r('mécanique')} | {r('réaction')} |", "",
+              "## Stratégie", "", f"1. {r('étapes')}", ""]
+    o += ["# Boss", "", "## Description", "", f("schéma de l'arène : placement, zones dangereuses"), "",
+          r("forme de l'arène, début du combat, orientation"), "",
+          "## Skills", "", "| Icône | Skill | Effet | Signal visuel | Réaction |", "|---|---|---|---|---|", *tableau, "",
+          "## Déroulé par phase", "",
+          "### Phase 1 " + v("découpage en phases du mode défi"), "",
+          f("schéma de placement, si le groupe bouge"), "", f"- {r('déroulé')}", "",
+          "## Stratégie", "", "### Consignes communes", "", f"- {r('consignes')}", "", "### Consignes par rôle", "",
+          "| Rôle | Consignes |", "|---|---|", f"| **Soigneur** | {r('consignes')} |", f"| **DPS** | {r('consignes')} |", "",
+          "## Erreurs fréquentes", "", f"- {r('erreur et conséquence')}", "",
+          "## Ce qui change par rapport au mode normal", "", f"- {r('différences, pour qui connaît le palier 4')}", "",
+          "# Annexes", "", "## Builds conseillés", "", "| Rôle | Build | Mis à jour le |", "|---|---|---|",
+          f"| {r('rôle')} | {r('spécialisation et lien')} | {r('date affichée par le site')} |", "",
+          "## Récompenses et succès", "", "| | Récompense |", "|---|---|",
+          f"| {f('icône')} | {r('récompense et quantité')} |", "", *succes, "",
+          "## Sources, crédits des images et date de mise à jour", "", *lignes_sources(extrait, images, jour)]
+    return finir(fr, "\n".join(o), extrait, voc, images, a_verifier, autres_succes, portraits, sans_capture, siens, jour,
+                 JARGON_FRACTALE)
+
+
 def dossier_de(boss, extrait, base):
-    return base / f"aile{boss[0]}" / slug(nom_boss(boss, extrait, Vocabulaire())[0])
+    """base : dossier fiches/ du dépôt par défaut, ou celui de --sortie (aileN/<boss> ou <fractale>/<boss> dedans)."""
+    base = base or FICHES / extracteur.famille(boss[0])
+    return base.resolve() / extracteur.groupe(boss[0]) / slug(nom_boss(boss, extrait, Vocabulaire())[0])
 
 
 def lire_extrait(boss, chemin):
@@ -671,22 +805,23 @@ def lire_extrait(boss, chemin):
     if chemin:
         return Extrait(chemin.read_text(encoding="utf-8"), boss[1]), chemin
     texte = extracteur.extraire(boss, extracteur.SECTIONS)[0]
-    chemin = extracteur.SORTIE / f"aile{boss[0]}-{extracteur.cle(boss[1]).replace(' ', '-')}-complet.md"
+    chemin = extracteur.SORTIE / f"{extracteur.nom_extrait(boss)}-complet.md"
     icones.ecrire(chemin, texte.encode())
     return Extrait(texte, boss[1]), chemin
 
 
 def main():
-    p = argparse.ArgumentParser(description="Crée la fiche préremplie et la page de statut d'un boss de raid.")
+    p = argparse.ArgumentParser(description="Crée la fiche préremplie et la page de statut d'un boss de raid ou de fractale CM.")
     p.add_argument("boss", help="nom français ou anglais, même partiel (voir extraire_boss.py --liste)")
     p.add_argument("--extrait", type=Path, metavar="FICHIER", help="extrait de l'outil 1 à réutiliser")
-    p.add_argument("--sortie", type=Path, default=FICHES, help="dossier où créer aileN/<boss>/ (défaut : fiches/raids)")
+    p.add_argument("--sortie", type=Path, 
+                   help="dossier où créer aileN/<boss>/ ou <fractale>/<boss>/ (défaut : fiches/raids ou fiches/fractales)")
     p.add_argument("--sans-images", action="store_true", help="sans images, icônes ni succès : aucun accès à l'API")
     p.add_argument("--essai", action="store_true", help="affiche le bilan sans créer la fiche ; implique --sans-images")
     a = p.parse_args()
     boss = extracteur.trouver(a.boss)
     extrait, source = lire_extrait(boss, a.extrait)
-    dossier = dossier_de(boss, extrait, a.sortie.resolve())
+    dossier = dossier_de(boss, extrait, a.sortie)
     if dossier.exists() and not a.essai:
         raise Erreur(f"{dossier} existe déjà : rien n'a été modifié")
     fichiers, images, bilan = generer(boss, extrait, dossier, not (a.sans_images or a.essai), date.today())

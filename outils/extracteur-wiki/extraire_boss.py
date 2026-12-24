@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 mmaura
 # SPDX-License-Identifier: MIT
-"""Extrait du wiki anglais de Guild Wars 2 et de guildjen.com l'essentiel d'un boss de raid.
+"""Extrait du wiki anglais de Guild Wars 2 et de guildjen.com l'essentiel d'un boss de raid ou de fractale CM.
 
     python3 outils/extracteur-wiki/extraire_boss.py "Gardien de la Vallée"
+    python3 outils/extracteur-wiki/extraire_boss.py MAMA
     python3 outils/extracteur-wiki/extraire_boss.py --liste
     python3 outils/extracteur-wiki/extraire_boss.py Gorseval --sections fiche,skills
     python3 outils/extracteur-wiki/extraire_boss.py --tous
@@ -78,6 +79,59 @@ GUIDE_TITRES = {"Greer, the Blightbringer": "Greer", "Decima, the Stormsinger": 
 GUIDE_PRELIM = {"Vale Guardian": "Getting Started", "Gorseval the Multifarious": "Spirit Woods",
                 "Keep Construct": "Siege the Stronghold", "Xera": "Twisted Castle",
                 "Statues of Grenth": "River of Souls", "Cardinal Adina": "Gate", "Cardinal Sabir": "Gate"}
+# Fractales avec un mode défi (CM). La clé, qui remplace le numéro d'aile, est aussi le nom du dossier
+# dans fiches/fractales/ : (page du wiki et catégorie de succès de l'API, niveau du CM, guide GuildJen).
+FRACTALES = {
+    "trone-solitaire": ("Solitary Throne Fractal", 94, "solitary-throne-fractal-guide"),
+    "deuil-du-foyer": ("Kinfall Fractal", 95, "kinfall-fractal-guide"),
+    "cauchemars": ("Nightmare Fractal", 96, "nightmare-fractal-guide"),
+    "observatoire-detruit": ("Shattered Observatory Fractal", 97, "shattered-observatory-fractal-guide"),
+    "pic-de-sunqua": ("Sunqua Peak Fractal", 98, "sunqua-peak-fractal-guide"),
+    "ressac-silencieux": ("Silent Surf Fractal", 99, "silent-surf-fractal-guide"),
+    "tour-solitaire": ("Lonely Tower Fractal", 100, "the-lonely-tower-fractal-guide"),
+}
+AILES.update({cle: f[0] for cle, f in FRACTALES.items()})
+GUIDES.update({cle: f[2] for cle, f in FRACTALES.items()})
+BOSS += [
+    ("trone-solitaire", "The Eternal Tyrant", ["The Eternal Tyrant"], None, None, ["Tyran éternel"]),
+    ("deuil-du-foyer", "Legendary Whispering Shadow", ["Legendary Whispering Shadow"], None, None, ["Ombre murmurante", "Whispering Shadow"]),
+    ("cauchemars", "MAMA", ["MAMA", "Green Synergetic Assault Knight"], None, None, []),
+    ("cauchemars", "Siax the Corrupted", ["Siax the Corrupted"], None, None, ["Siax"]),
+    ("cauchemars", "Ensolyss of the Endless Torment", ["Ensolyss of the Endless Torment"], None, None, ["Ensolyss"]),
+    ("observatoire-detruit", "Skorvald the Shattered", ["Skorvald the Shattered"], None, None, ["Skorvald le brisé"]),
+    ("observatoire-detruit", "Artsariiv", ["Artsariiv"], None, None, []),
+    ("observatoire-detruit", "Arkk", ["Arkk"], None, None, []),
+    ("pic-de-sunqua", "Ai, Keeper of the Peak", ["Ai, Keeper of the Peak"], None, None, []),
+    ("ressac-silencieux", "Kanaxai, Scythe of House Aurkus", ["Kanaxai, Scythe of House Aurkus"], None, None, ["Kanaxai"]),
+    ("tour-solitaire", "Eparch", ["Eparch"], None, None, []),
+]
+# Début des titres à lire pour chaque boss de fractale. « normal » : même combat hors CM, pour les mécaniques
+# de base ; « defi » : sous-section du CM (absent : tout le CM) ; « prelim » : ce qui précède. gj_* : GuildJen.
+PLAN_FRACTALE = {
+    "The Eternal Tyrant": {"normal": ["The Eternal Tyrant"], "prelim": ["Fire Dais", "Ice Dais", "Earth Dais", "Air Dais"],
+                           "gj_normal": ["The Eternal Tyrant", "Eternal Tyrant", "Isgarren"], "gj_prelim": ["Fire", "Ice", "Earth", "Air"]},
+    "Legendary Whispering Shadow": {"normal": ["Legendary Whispering Shadow"], "prelim": ["Overview"],
+                                    "gj_normal": ["Whispering Shadow"], "gj_prelim": ["Fractal Guide"]},
+    "MAMA": {"normal": ["Rooms 1-2"], "defi": ["MAMA"], "gj_normal": ["Multiform"], "gj_defi": ["MAMA"]},
+    "Siax the Corrupted": {"normal": ["Rooms 4-5"], "defi": ["Siax"], "prelim": ["Room 3", "Altars"],
+                           "gj_normal": ["Siax"], "gj_defi": ["Siax"], "gj_prelim": ["Capture Points"]},
+    "Ensolyss of the Endless Torment": {"normal": ["Room 6"], "defi": ["Ensolyss"],
+                                        "gj_normal": ["Ensolyss"], "gj_defi": ["Ensolyss"]},
+    "Skorvald the Shattered": {"normal": ["Skorvald"], "defi": ["Skorvald"],
+                               "gj_normal": ["Skorvald"], "gj_defi": ["Skorvald"]},
+    # Artsariiv remplace Viirastra en CM.
+    "Artsariiv": {"normal": ["Viirastra"], "defi": ["Artsariiv"], "prelim": ["Galaxy islands"],
+                  "gj_normal": ["Viirastra"], "gj_defi": ["Artsariiv"], "gj_prelim": ["Marbles"]},
+    "Arkk": {"normal": ["Arkk"], "defi": ["Arkk"], "gj_normal": ["Arkk"], "gj_defi": ["Arkk"]},
+    # Ai reprend les mécaniques des trois boss du mode normal, que le CM saute.
+    "Ai, Keeper of the Peak": {
+        "normal": ["Voice of the Mountain", "Free the water", "Fury of the Mountain", "Sorrowful Spellcaster"],
+        "gj_normal": ["First Boss", "Second Boss", "Final Boss"]},
+    "Kanaxai, Scythe of House Aurkus": {"normal": ["Kanaxai"], "prelim": ["Spelunking"],
+                                        "gj_normal": ["Kanaxai"], "gj_prelim": ["Jumping Puzzle"]},
+    "Eparch": {"normal": ["Eparch"], "prelim": ["Astral Purifier", "Cerus"],
+               "gj_normal": ["Eparch"], "gj_prelim": ["Purifying"]},
+}
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
 CHAMPS = {"health": "PV", "enrage timer": "Enrage", "enrage effect": "Effet de l'enrage",
@@ -86,6 +140,20 @@ CHAMPS = {"health": "PV", "enrage timer": "Enrage", "enrage effect": "Effet de l
 
 class Erreur(Exception):
     pass
+
+
+def groupe(cle):
+    """Dossier du groupe de boss : « aile3 » pour un raid, « cauchemars » pour une fractale."""
+    return f"aile{cle}" if isinstance(cle, int) else cle
+
+
+def famille(cle):
+    return "raids" if isinstance(cle, int) else "fractales"
+
+
+def nom_extrait(boss):
+    prefixe = groupe(boss[0]) if isinstance(boss[0], int) else f"fractale-{boss[0]}"
+    return f"{prefixe}-{cle(boss[1]).replace(' ', '-')}"
 
 
 # ---------------------------------------------------------------- API du wiki
@@ -229,6 +297,20 @@ def infobox(t):
     return {c.split("=", 1)[0].strip().lower(): c.split("=", 1)[1].strip() for c in champs if "=" in c}
 
 
+def commence(debuts):
+    """Test de titre : commence par l'un des débuts donnés, sans tenir compte de la casse ni de l'article."""
+    debuts = [cle(d) for d in debuts]
+    return lambda titre: any(cle(titre).startswith(d) for d in debuts)
+
+
+def branches(secs, debuts):
+    """Sections dont le titre commence par l'un des débuts, dans l'ordre donné ; sans doublon."""
+    res = []
+    for d in debuts:
+        res += [s for s in branche(secs, commence([d])) if s not in res]
+    return res
+
+
 def sans_images(t):
     """(texte sans [[File:...]], [(fichier, légende)])."""
     images, res, i = [], "", 0
@@ -330,8 +412,9 @@ def markdown(t):
 class Guide(HTMLParser):
     """Article -> [(niveau, titre, texte Markdown)] et liste des images."""
 
-    def __init__(self):
+    def __init__(self, titres="h[2-5]"):
         super().__init__(convert_charrefs=True)
+        self.motif = titres  # les guides de fractales séparent mode normal et mode défi par des « h1 »
         self.secs, self.titre, self.texte = [[1, "", ""]], None, ""
         self.listes, self.muet, self.images, self.ids, self.serie = [], 0, {}, set(), []
 
@@ -361,9 +444,9 @@ class Guide(HTMLParser):
                 if nom not in self.serie:
                     self.serie.append(nom)
             return
-        if tag in ("p", "ul", "ol", "li", "h2", "h3", "h4", "h5"):
+        if tag in ("p", "ul", "ol", "li") or re.fullmatch(self.motif, tag):
             self._images()
-        if re.fullmatch("h[2-5]", tag):
+        if re.fullmatch(self.motif, tag):
             self.titre = ""
         elif tag in ("ul", "ol"):
             self.listes.append(tag)
@@ -387,7 +470,7 @@ class Guide(HTMLParser):
             self.muet = max(0, self.muet - 1)
         elif self.muet:
             return
-        elif re.fullmatch("h[2-5]", tag) and self.titre is not None:
+        elif re.fullmatch(self.motif, tag) and self.titre is not None:
             titre = re.sub(r"[\x01\x02]", "", self.titre).strip()
             self.titre = None
             self.secs.append([int(tag[1]), titre, ""])
@@ -437,6 +520,30 @@ def finir_guide(t, noms):
     return re.sub(r"\n{3,}", "\n\n", t).strip()
 
 
+def choisir_fractale(secs, nom, avec_prelim, alertes):
+    """Sections du guide GuildJen d'une fractale : préliminaires, mode normal, puis mode défi."""
+    plan = PLAN_FRACTALE[nom]
+    defi = branche(secs, lambda x: x.lower().startswith("challenge mode"), 1)
+    normal = [s for s in secs if s not in defi]
+    parties = [("Mode normal", branches(normal, plan["gj_normal"]))]
+    if avec_prelim and plan.get("gj_prelim"):
+        parties.insert(0, ("Avant le boss", branches(normal, plan["gj_prelim"])))
+    if defi and plan.get("gj_defi"):
+        choisis = branches(defi[1:], plan["gj_defi"])
+        defi = [defi[0]] + choisis if choisis else []
+    parties.append(("Mode défi", defi))
+    res = []
+    for titre, choix in parties:
+        if not choix:
+            alertes.append(f"guildjen.com : partie « {titre} » introuvable pour {nom}")
+            continue
+        haut = min(n for n, _, _ in choix)
+        res += [(2, titre, "")] + [(min(5, n - haut + 3), t, c) for n, t, c in choix]
+    if not res:
+        raise Erreur(f"rencontre « {nom} » introuvable dans le guide")
+    return res
+
+
 def lire_guide(aile, nom, avec_prelim, alertes):
     """(Markdown, images, source) du guide GuildJen, ou None s'il est indisponible."""
     slug = GUIDES[aile]
@@ -445,17 +552,20 @@ def lire_guide(aile, nom, avec_prelim, alertes):
         if not articles:
             raise Erreur(f"guide « {slug} » introuvable")
         article = articles[0]
-        g = Guide()
+        g = Guide("h[1-5]") if aile in FRACTALES else Guide()
         g.feed(article["content"]["rendered"])
         g.close()
         g._images()
-        titre = GUIDE_TITRES.get(nom, nom).lower()
-        choix = [branche(g.secs, lambda x: x.lower().startswith(titre), 2)]
-        if not choix[0]:
-            raise Erreur(f"rencontre « {nom} » introuvable dans {article['link']}")
-        if avec_prelim and nom in GUIDE_PRELIM:
-            choix.insert(0, branche(g.secs, lambda x: x.lower().startswith(GUIDE_PRELIM[nom].lower()), 2))
-        secs = [s for c in choix for s in c]
+        if aile in FRACTALES:
+            secs = choisir_fractale(g.secs, nom, avec_prelim, alertes)
+        else:
+            titre = GUIDE_TITRES.get(nom, nom).lower()
+            choix = [branche(g.secs, lambda x: x.lower().startswith(titre), 2)]
+            if not choix[0]:
+                raise Erreur(f"rencontre « {nom} » introuvable dans {article['link']}")
+            if avec_prelim and nom in GUIDE_PRELIM:
+                choix.insert(0, branche(g.secs, lambda x: x.lower().startswith(GUIDE_PRELIM[nom].lower()), 2))
+            secs = [s for c in choix for s in c]
         texte = "\n\n".join(f"{'#' * (n + 1)} {t}\n\n{c}" for n, t, c in secs)
         noms = noms_du_jeu({(a, int(b)) for a, b in re.findall(r"@@(\w+):(\d+)@@", texte)})
     except (Erreur, KeyError, TypeError) as e:
@@ -492,19 +602,26 @@ def trouver(nom):
     raise Erreur(f"boss inconnu : « {nom} ». Voir --liste.")
 
 
-def section_combat(texte, alertes):
-    """Partie « Combat abilities », limitée aux variantes de raid."""
+def section_combat(texte, alertes, fractale=None):
+    """Partie « Combat abilities », limitée aux variantes de raid ou, si elle est donnée, de la fractale."""
     t = re.sub(r"(?im)^\{\{collapsible section\|\s*(?:<h\d>)?(.*?)(?:</h\d>)?\s*\|(?:style=[^\n]*)?$",
                r"=== \1 ===", texte)
     if t != texte:
         t = re.sub(r"(?m)^(?:<br\s*/?>)?\}\}\s*$", "", t)
     secs = branche(decouper(t), lambda x: x.lower() == "combat abilities", 2)
     garde, saute = [], None
+    if fractale:
+        siennes = [i for i, (_, titre, _) in enumerate(secs) if fractale.lower() in titre.lower()]
+        if siennes:  # page partagée avec d'autres contenus : ne garder que les variantes de cette fractale
+            haut = min(secs[i][0] for i in siennes)
+            gardees = [s for i in siennes for s in branche(secs[i:], lambda _: True)]
+            alertes += [f"variante hors fractale ignorée : {s[1]}" for s in secs[1:] if s[0] == haut and s not in gardees]
+            secs = secs[:1] + [s for s in secs[1:] if s in gardees]
     for n, titre, corps in secs:
         if saute and n > saute:
             continue
         saute = None
-        if HORS_RAID.search(titre):
+        if not fractale and HORS_RAID.search(titre):
             alertes.append(f"variante hors raid ignorée : {titre}")
             saute = n
             continue
@@ -617,6 +734,27 @@ def fermer(texte_md):
                                (i + 1 == len(lignes) or 0 < niveau(lignes[i + 1]) <= niveau(l))))
 
 
+def parties_fractale(walk, nom, alertes):
+    """(mode normal, mode défi, préliminaires) d'un boss dans le « Walkthrough » d'une fractale."""
+    plan = PLAN_FRACTALE[nom]
+    est_defi = lambda x: re.search(r"challenge\b.*\bmo[dt]e\b(?!.*achievements)", x, re.I)
+    defi = branche(walk, est_defi)
+    normal = [s for s in walk[1:] if s not in defi]
+    if defi and plan.get("defi"):
+        # L'introduction vaut pour toute la fractale : on la garde pour chaque boss.
+        choisis = branches(defi[1:], plan["defi"])
+        if not choisis:
+            alertes.append(f"sous-section du mode défi introuvable pour {nom}")
+        defi = defi[:1] + choisis
+    elif not defi:
+        alertes.append("section du mode défi introuvable sur la page de la fractale")
+    prelim = branches(normal, plan.get("prelim", []))
+    prelim += [s for s in branches(branche(walk, est_defi)[1:], plan.get("prelim", [])) if s not in prelim]
+    # Un titre vide au-dessus : plusieurs parties de même rang gardent ainsi chacune leur titre.
+    coiffer = lambda secs: [(min(n for n, _, _ in secs) - 1, "", "")] + secs if secs else []
+    return coiffer(branches(normal, plan["normal"])), defi, coiffer(prelim)
+
+
 def extraire(boss, sections):
     aile, nom, titres, titre_aile, titre_prelim, _ = boss
     alertes = []
@@ -628,13 +766,20 @@ def extraire(boss, sections):
     page_aile = pages[AILES[aile]]
 
     walk = branche(decouper(sans_bruit(page_aile["texte"])), lambda x: x == "Walkthrough", 2)
-    guide = (branche(walk, lambda x: x.lower() == titre_aile.lower(), 3)
-             or branche(walk, lambda x: titre_aile.lower() in x.lower(), 3))
-    if not guide:
-        alertes.append(f"section « {titre_aile} » introuvable dans « {AILES[aile]} » : enrage et phases absents")
-    guide, defi = separer_defi(guide)
+    fractale = AILES[aile].removesuffix(" Fractal") if aile in FRACTALES else None
+    if fractale:
+        guide, defi, prelim = parties_fractale(walk, nom, alertes)
+        if not guide:
+            alertes.append(f"mode normal de « {nom} » introuvable dans « {AILES[aile]} »")
+    else:
+        guide = (branche(walk, lambda x: x.lower() == titre_aile.lower(), 3)
+                 or branche(walk, lambda x: titre_aile.lower() in x.lower(), 3))
+        if not guide:
+            alertes.append(f"section « {titre_aile} » introuvable dans « {AILES[aile]} » : enrage et phases absents")
+        guide, defi = separer_defi(guide)
+        prelim = branche(walk, lambda x: x.lower().startswith(titre_prelim.lower()), 3) if titre_prelim else []
     images = []
-    for _, _, corps in guide:
+    for _, _, corps in guide + (defi if fractale else []):
         images += sans_images(corps)[1]
 
     # Le bloc d'en-tête précède la première sous-section (ou se trouve dans l'une d'elles).
@@ -655,7 +800,7 @@ def extraire(boss, sections):
     combats, stats, defiance = [], [], []
     for t in titres:
         texte = sans_bruit(pages[t]["texte"])
-        combat = section_combat(texte, alertes)
+        combat = section_combat(texte, alertes, fractale)
         if not combat:
             alertes.append(f"section « Combat abilities » absente de « {t} »")
         combats.append((t, combat))
@@ -688,6 +833,8 @@ def extraire(boss, sections):
     blocs = {}
     if "fiche" in sections:
         blocs["fiche"] = "\n".join(f"* '''{l}''' : {v}" for l, v in dict.fromkeys(champs)) + "\n\n" + "\n\n".join(dict.fromkeys(stats))
+        if fractale and not blocs["fiche"].strip():
+            blocs["fiche"] = "Le wiki ne donne ni PV ni enrage pour ce boss."
     if "skills" in sections:
         parts = []
         for t, secs in combats:
@@ -699,7 +846,6 @@ def extraire(boss, sections):
     if "defi" in sections and defi:
         blocs["defi"] = "\n".join(c if i == 0 else f"\n@@T3@@{t}\n{c}" for i, (_, t, c) in enumerate(defi))
     if "prelim" in sections:
-        prelim = branche(walk, lambda x: x.lower().startswith(titre_prelim.lower()), 3) if titre_prelim else []
         if prelim:
             blocs["prelim"] = en_blocs(prelim, 2)
             for _, _, corps in prelim:
@@ -734,13 +880,17 @@ def extraire(boss, sections):
            + ", texte d'origine non traduit. "
            "Un skill sans icône indiquée n'a que l'icône générique « " + GENERIQUE + " ».", "",
            "- Nom français : " + ", ".join(f or f"{t} (pas de lien vers le wiki français)" for t, f in zip(titres, francais)),
-           f"- Aile {aile} : {AILES[aile]}"]
+           f"- Fractale : {AILES[aile]}, mode défi au niveau {FRACTALES[aile][1]}" if fractale
+           else f"- Aile {aile} : {AILES[aile]}"]
     if defiance:
         out.append("- Barre de défi : signalée par le wiki pour " + ", ".join(defiance))
     out.append("- Mode défi : " + ("section dédiée sur le wiki" if defi else "pas de section dédiée sur le wiki"))
     noms = {"fiche": "PV et enrage", "skills": "Skills et effets", "phases": "Déroulé et phases",
             "defi": "Mode défi", "prelim": "Préliminaires", "images": "Images disponibles sur le wiki",
             "guildjen": "Guide GuildJen", "images_gj": "Images de GuildJen"}
+    if fractale:
+        if rendu.get("phases"):
+            rendu["phases"] = "Mode normal, dont le mode défi reprend les bases.\n\n" + rendu["phases"]
     for k in (*SECTIONS, "images_gj"):
         if rendu.get(k):
             out += ["", f"## {noms[k]}", "", rendu[k]]
@@ -755,17 +905,18 @@ def extraire(boss, sections):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Extrait du wiki GW2 et de guildjen.com l'essentiel d'un boss de raid.")
+    p = argparse.ArgumentParser(description="Extrait du wiki GW2 et de guildjen.com l'essentiel d'un boss de raid ou de fractale CM.")
     p.add_argument("boss", nargs="?", help="nom français ou anglais, même partiel")
     p.add_argument("--liste", action="store_true", help="affiche les boss connus")
-    p.add_argument("--tous", action="store_true", help="extrait tous les boss")
+    p.add_argument("--tous", action="store_true", help="extrait tous les boss, raids et fractales")
     p.add_argument("--sections", default=",".join(DEFAUT),
                    help="parmi : " + ",".join(SECTIONS) + " (défaut : tout sauf prelim)")
     p.add_argument("--sortie", type=Path, default=SORTIE, help="dossier de sortie")
     a = p.parse_args()
     if a.liste:
         for b in BOSS:
-            print(f"Aile {b[0]}  {b[1]}" + (f"  ({', '.join(b[5])})" if b[5] else ""))
+            lieu = f"Aile {b[0]}" if isinstance(b[0], int) else f"{AILES[b[0]]} (niveau {FRACTALES[b[0]][1]})"
+            print(f"{lieu}  {b[1]}" + (f"  ({', '.join(b[5])})" if b[5] else ""))
         return 0
     if not a.boss and not a.tous:
         p.error("donner un boss, --liste ou --tous")
@@ -786,7 +937,7 @@ def main():
             print(f"ERREUR {b[1]} : {e}", file=sys.stderr)
             code = 1
             continue
-        nom = f"aile{b[0]}-{cle(b[1]).replace(' ', '-')}"
+        nom = nom_extrait(b)
         if set(sections) != set(DEFAUT):
             nom += "-" + "-".join(s for s in SECTIONS if s in sections)
         f = a.sortie / f"{nom}.md"

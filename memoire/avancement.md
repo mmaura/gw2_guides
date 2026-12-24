@@ -1,6 +1,6 @@
 # Avancement
 
-Mis à jour le 23 décembre 2026.
+Mis à jour le 24 décembre 2026.
 
 ## Fait
 
@@ -24,6 +24,7 @@ Mis à jour le 23 décembre 2026.
 - [Page des raids](../fiches/raids/index.md) (23 décembre 2026) : raids, strikes et convergences séparés.
 - Fiches de raid rangées par aile : `fiches/raids/aileN/<boss>/` (22 décembre 2026). Outils 4 et 5 adaptés.
 - Onze captures manquantes de l'aile 1 remplacées par des schémas `signal-*.jpg` (23 décembre 2026).
+- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Aucune fiche rédigée.
 - Projet réuni dans ce dépôt, qui est désormais le lieu de travail.
 
 ## À faire, dans l'ordre
@@ -33,7 +34,8 @@ Mis à jour le 23 décembre 2026.
 3. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir plus bas).
 
 4. Fiches des strikes : aucune n'est commencée. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
-5. Convergences : contenu à ajouter plus tard (voir « Page des raids »).
+5. Fractales CM : 11 fiches et 7 pages de fractale. Commencer par MAMA, la faire relire, puis suivre l'ordre Cauchemars, Observatoire détruit, Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
+6. Convergences : contenu à ajouter plus tard (voir « Page des raids »).
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
 
@@ -58,6 +60,11 @@ Balises `<img>` ou Markdown : le responsable du projet tranchera une fois le mot
 - une syntaxe de taille propre au moteur choisi, s'il en a une.
 
 Un changement touche le générateur de fiche, le récupérateur d'icônes et les fiches déjà rédigées. Vérifier aussi que le vérificateur de fiche lit le nouveau format.
+
+## Questions ouvertes sur les fractales CM
+
+- PV en CM : connus pour Kanaxai seulement. L'outil 7 (journaux dps.report) aiderait pour les dix autres boss.
+- Noms français à lire en jeu : Siax the Corrupted, The Eternal Tyrant (traduits par nous), titres complets d'Ensolyss et d'Ai.
 
 ## Questions ouvertes sur le Gardien de la Vallée
 
