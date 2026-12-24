@@ -8,6 +8,7 @@ Première fiche : [MAMA](../fiches/fractales/cauchemars/mama/mama.md), rédigée
 
 - **La fiche décrit le mode défi (CM).** Le mode normal n'apparaît que dans « Ce qui change par rapport au mode normal ». Il n'y a donc pas de partie « Mode défi ».
 - **Groupe de 5** : pas de sous-groupes, et des builds de fractale, pas de raid. **Jamais de marqueurs** : on ne peut en poser qu'en escouade. Situer les emplacements par un point cardinal ou un repère du décor, et par le schéma.
+- **Composition par défaut : 1 heal, 4 DPS** (décision du responsable du projet, 24 décembre 2026). Le heal donne la célérité ou l'alacrité, un DPS donne l'autre. Le groupe de 5 DPS sans heal n'est qu'une variante, toujours annoncée « pour un groupe expérimenté ». L'absence de soigneur chez Snow Crows, site d'optimisation, ne prouve pas qu'on peut s'en passer. Plus largement, ne pas présenter comme conseil une déduction tirée d'un silence des sources.
 - **Une fiche par boss**, dans `fiches/fractales/<fractale>/<boss>/`, avec les mêmes fichiers que pour un raid. Ce qui précède un boss (autels, îles, plateformes) va dans la fiche du boss qui suit.
 - **Une page par fractale**, `fiches/fractales/<fractale>/index.md`, sur le modèle des [pages d'aile](pages-d-aile.md) : accès au CM, parcours, succès et récompenses de toute la fractale.
 
@@ -51,6 +52,6 @@ Dossier, niveau du CM et boss : [page des fractales](../fiches/fractales/index.m
 - **Ai** reprend les mécaniques des trois boss du mode normal, que le CM saute : l'extrait les contient tous.
 - **Eparch** : sa page du wiki décrit aussi d'autres combats. L'extracteur ne garde que la fractale.
 - **Tyran éternel** : la page du boss ne donne aucun skill, et le guide GuildJen n'a pas de partie CM (24 décembre 2026). À rédiger en dernier, en regardant si les sources se sont complétées.
-- **Builds** : `snowcrows.com/builds/fractals`, sans aucun soigneur. Leurs pages citent parfois une instabilité : chercher « instability ».
+- **Builds** : `snowcrows.com/builds/fractals`, sans aucun soigneur : prendre un build de raid et le signaler. Leurs pages citent parfois une instabilité : chercher « instability ».
 - **Résistance à l'agonie** : valeurs du wiki, à un point près selon le personnage.
 - **Succès** : le générateur attribue ceux qui nomment le boss ou « le dernier boss ». Ceux de toute la fractale sont listés dans la page de statut et vont dans la page de la fractale.

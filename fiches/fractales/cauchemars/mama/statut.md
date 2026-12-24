@@ -40,7 +40,7 @@ Aucun emplacement vide. Les schémas `signal-…` suivent la description des att
 | Schémas de la salle | Carte calée à l'œil ; place de MAMA et des chevaliers approchée. Directions données par le wiki | Capture de la mini-carte |
 | Courroux | Angles des quatre coups supposés ; seuls l'ordre et le sens sont sourcés | Capture en combat |
 | Instabilités | Conseils déduits de leur effet ; Snow Crows confirme seulement le rôle du Renégat pour deux d'entre elles | Avis du groupe |
-| Composition | Proposition de la fiche ; Égide et Stabilité par ces builds à confirmer | Essai en jeu |
+| Composition | Proposition de la fiche, Égide et Stabilité par ces builds à confirmer. Snow Crows et GuildJen jugent un soigneur utile en fractale, sans parler de ce boss ; variante sans soigneur non sourcée | Essai en jeu |
 
 Succès de toute la fractale, à placer dans sa page : Escouade de récupération, Cauchemar brisé, Fractale des Cauchemars, Bassin à requins, Responsable en second de labyrinthe, Relever le défi.
 

@@ -33,7 +33,9 @@ Deux autels à capturer, puis trois autres dans la salle suivante, sous des plui
 
 ### Rôles de base
 
-**5 DPS, dont 2 qui donnent les avantages.** Pour découvrir le combat, remplacer l'un des deux par un heal.
+**1 heal, 4 DPS.** Le heal et l'un des DPS se partagent célérité et alacrité.
+
+**Variante pour un groupe expérimenté** : 5 DPS, dont 2 qui donnent les avantages, sans heal. Il faut alors tuer vite les échos et éviter seul presque tous les orbes.
 
 ### Rôles spécifiques
 
@@ -192,11 +194,11 @@ L'API ne donne pas d'icône propre à ces skills : l'icône générique des mons
 
 ## Builds conseillés
 
-Composition proposée pour cette fiche. Les builds viennent de la partie fractales de Snow Crows, avec la date affichée par le site au 24 décembre 2026.
+Composition proposée pour cette fiche. Les builds viennent de Snow Crows (partie fractales, sauf celui du soigneur), avec la date affichée par le site au 24 décembre 2026.
 
 | Rôle | Build | Mis à jour le |
 |---|---|---|
-| DPS célérité, contrôle | <img src="../../../../icones/specialisations/ritualist.png" alt="Ritualiste" width="24"> Ritualiste : [Power Quickness Ritualist](https://snowcrows.com/builds/fractals/necromancer/power-quickness-ritualist) | 21/10/2026 |
+| Soigneur célérité ; Égide et Stabilité | <img src="../../../../icones/specialisations/firebrand.png" alt="Incendiaire" width="24"> Incendiaire : [Heal Quickness Firebrand](https://snowcrows.com/builds/raids/guardian/heal-quickness-firebrand-staff-axe-shield) (build de raid) | 11/12/2026 |
 | DPS alacrité, contrôle ; Stabilité en option | <img src="../../../../icones/specialisations/renegade.png" alt="Renégat" width="24"> Renégat : [Power Alacrity Renegade](https://snowcrows.com/builds/fractals/revenant/power-alacrity-renegade) | 09/10/2026 |
 | DPS power, Égide | <img src="../../../../icones/specialisations/dragonhunter.png" alt="Draconnier" width="24"> Draconnier : [Power Dragonhunter](https://snowcrows.com/builds/fractals/guardian/power-dragonhunter) | 09/10/2026 |
 | DPS power, contrôle | <img src="../../../../icones/specialisations/reaper.png" alt="Faucheur" width="24"> Faucheur : [Power Reaper](https://snowcrows.com/builds/fractals/necromancer/power-reaper) | 13/12/2026 |
@@ -204,11 +206,12 @@ Composition proposée pour cette fiche. Les builds viennent de la partie fractal
 
 **À savoir sur ces builds**
 
-- Le dernier grand équilibrage date du 10 novembre 2026. Les trois premiers builds sont antérieurs : vérifier s'ils ont changé.
+- Le dernier grand équilibrage date du 10 novembre 2026. Les builds du Renégat, du Draconnier et du Ritualiste sont antérieurs : vérifier s'ils ont changé.
 - C'est le même groupe que pour MAMA : on ne change pas de build entre les boss.
 - Contre la barre de 2k, le Ritualiste et le Faucheur peuvent prendre <img src="../../../../icones/skills/spectral-grasp-10620.png" alt="Étreinte spectrale" width="24"> Étreinte spectrale : jusqu'à 750 de défiance selon Snow Crows.
 - Autre choix pour l'alacrité : <img src="../../../../icones/specialisations/specter.png" alt="Spectre" width="24"> Spectre, [Condition Alacrity Specter](https://snowcrows.com/builds/fractals/thief/condition-alacrity-specter) (18/11/2026), qui peut donner Égide et Stabilité au groupe.
-- Snow Crows ne propose aucun soigneur pour les fractales. Pour apprendre, un build de raid peut servir, comme <img src="../../../../icones/specialisations/firebrand.png" alt="Incendiaire" width="24"> Incendiaire, [Heal Quickness Firebrand](https://snowcrows.com/builds/raids/guardian/heal-quickness-firebrand-staff-axe-shield), qui apporte Égide et Stabilité.
+- Snow Crows ne publie aucun soigneur pour les fractales : celui du tableau est un build de raid, à adapter à la résistance à l'agonie.
+- **Variante sans soigneur** : remplacer l'Incendiaire par un DPS célérité avec du contrôle, le <img src="../../../../icones/specialisations/ritualist.png" alt="Ritualiste" width="24"> Ritualiste, [Power Quickness Ritualist](https://snowcrows.com/builds/fractals/necromancer/power-quickness-ritualist) (21/10/2026).
 
 ## Récompenses et succès
 
@@ -242,6 +245,7 @@ Ce succès nomme le boss du mode normal et donne aussi l'Apparence de corsage de
 - Elite Insights : [code du combat](https://github.com/baaron4/GW2-Elite-Insights-Parser), consulté le 24 décembre 2026 (rayons, durées, places des échos)
 - gw2wingman : [données des boss](https://gw2wingman.nevermindcreations.de/api/bosses) (barre de défiance)
 - Snow Crows : [builds de fractale](https://snowcrows.com/builds/fractals)
+- Snow Crows : [getting into fractals](https://snowcrows.com/news/game/getting-into-fractals-in-guild-wars-2-in-2025), mis à jour le 13 novembre 2026, et GuildJen : [guide des fractales](https://guildjen.com/fractals-of-the-mists-the-complete-guide/), mis à jour le 21 août 2026 (place du soigneur, en général)
 - API officielle de Guild Wars 2 : noms français des skills, objets et succès
 
 **Images** : Guild Wars 2, © ArenaNet, LLC. Tous droits réservés. Icônes issues de l'[API officielle](https://wiki.guildwars2.com/wiki/API:Main) et du [Guild Wars 2 Wiki](https://wiki.guildwars2.com). Images issues du wiki : [Siax](https://wiki.guildwars2.com/wiki/File:Siax_the_Corrupted.jpg), [hallucination volatile](https://wiki.guildwars2.com/wiki/File:Volatile_Hallucination_body.jpg), [hallucination des Cauchemars](https://wiki.guildwars2.com/wiki/File:Nightmare_Hallucination.jpg), [autel](https://wiki.guildwars2.com/wiki/File:Nightmare_Altar.jpg), [Hypnoss](https://wiki.guildwars2.com/wiki/File:Toxic_Hypnoss.jpg), [Nimross](https://wiki.guildwars2.com/wiki/File:Toxic_Nimross.jpg), [carte de la fractale](https://wiki.guildwars2.com/wiki/File:Nightmare_Fractal_map.jpg). Les schémas sont des dessins ajoutés, dont certains sur cette carte ; ils ne sont pas officiels.

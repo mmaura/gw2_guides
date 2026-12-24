@@ -41,7 +41,7 @@ Un écho de l'Impur n'a aucune image sur le wiki : une capture serait utile.
 | Schémas de la salle | Échos placés d'après Elite Insights ; Siax supposé au centre du sol clair ; arrivée et sortie lues sur la carte | Capture de la mini-carte |
 | Instabilités | Seule Piste toxique est sourcée ; autres conseils déduits de leur effet | Avis du groupe |
 | Succès Champion d'esquive volatil | Le texte nomme le boss du mode normal ; obtention en mode défi inconnue | Essai en jeu |
-| Composition | Proposition de la fiche, commune à MAMA | Essai en jeu |
+| Composition | Proposition de la fiche, commune à MAMA. Snow Crows et GuildJen jugent un soigneur utile en fractale, sans parler de ce boss ; variante sans soigneur non sourcée | Essai en jeu |
 
 Les succès de toute la fractale sont listés dans le [statut de MAMA](../mama/statut.md).
 
