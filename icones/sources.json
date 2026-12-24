@@ -441,6 +441,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/frozen-burst.png": {
+  "type": "fichier",
+  "en": "Frozen Burst",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Frozen_Burst.png",
+  "demandes": [
+   "fichier:frozen burst.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/ghastly-prison.png": {
   "type": "fichier",
   "en": "Ghastly Prison",
@@ -622,6 +635,19 @@
    "fichier:ley line gliding.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/light-aura.png": {
+  "type": "fichier",
+  "en": "Light Aura",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Light_Aura.png",
+  "demandes": [
+   "fichier:light aura.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/mace-smash.png": {
   "type": "fichier",
@@ -1441,6 +1467,19 @@
    "fichier:target!.png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/targeted-vishen-steelshot.png": {
+  "type": "fichier",
+  "en": "Targeted (Vishen Steelshot)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Targeted_(Vishen_Steelshot).png",
+  "demandes": [
+   "fichier:targeted (vishen steelshot).png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/tear-instability.png": {
   "type": "fichier",
@@ -3512,6 +3551,19 @@
    "*:vents de desenchantement"
   ],
   "date": "2026-12-23"
+ },
+ "skills/wintry-orb-76482.png": {
+  "type": "skill",
+  "en": "Wintry Orb",
+  "fr": "Orbe hivernal",
+  "id": 76482,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/9D661C490109C13717F95520EF6ED7BB16BE99E3/103986.png",
+  "demandes": [
+   "skill:76482"
+  ],
+  "date": "2026-12-24"
  },
  "specialisations/amalgam.png": {
   "type": "specialisation",
