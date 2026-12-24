@@ -33,13 +33,13 @@ Au besoin seulement : les `LISEZMOI.md` (commandes utiles plus bas), `memoire/ou
 - **Démarrage** : ce fichier et l'avancement suffisent. Ne pas afficher la liste des fichiers du dépôt : l'organisation est décrite plus bas.
 - **Ne pas chercher deux fois** : builds, récompenses et sources communes des fractales sont dans le [modèle des fractales](memoire/fiches-boss-de-fractale.md).
 - **Images** : les contrôler ensemble sur une planche-contact, puis n'ouvrir en grand que les douteuses. Garder le contrôle des schémas à 170 px.
-- **Une session par tâche** : à la fin, noter l'état dans `memoire/avancement.md` et proposer d'ouvrir une nouvelle session.
+- **Un contexte neuf par tâche** : une session, ou un sous-agent neuf lancé par un coordinateur, ne fait qu'une fiche ou qu'une page. À la fin, noter l'état dans `memoire/avancement.md`. Le coordinateur ne rédige rien et ne lance qu'un sous-agent à la fois.
 
 ## Organisation du dépôt
 
 | Chemin | Contenu |
 |---|---|
-| `AGENT.md` | ce fichier : but, règles, commandes |
+| `AGENTS.md` | ce fichier : but, règles, commandes |
 | `COPYRIGHT.md` | droits et licences sur le contenu du projet et crédits des tiers |
 | `LICENSES/` | textes des licences : MIT (scripts), CC BY-NC-SA 4.0 (textes et dessins) |
 | `memoire/` | décisions, modèles et constats, un document par sujet |

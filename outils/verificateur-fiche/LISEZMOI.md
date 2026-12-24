@@ -1,6 +1,6 @@
 # Vérificateur de fiche : boss de raid et de fractale CM
 
-Contrôle une fiche de boss et sa page de statut d'après le [modèle](../../memoire/fiches-boss-de-raid.md) et les règles d'[AGENT.md](../../AGENT.md). Il ne modifie rien, sauf avec `--maj`. Sans réseau, sans dépendance.
+Contrôle une fiche de boss et sa page de statut d'après le [modèle](../../memoire/fiches-boss-de-raid.md) et les règles d'[AGENTS.md](../../AGENTS.md). Il ne modifie rien, sauf avec `--maj`. Sans réseau, sans dépendance.
 
 ## Utilisation
 

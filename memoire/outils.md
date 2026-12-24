@@ -1,6 +1,6 @@
 # Constats sur les outils et les sources
 
-Les commandes sont dans [AGENT.md](../AGENT.md) et dans le `LISEZMOI.md` de chaque outil. Ce document garde ce que l'usage a appris.
+Les commandes sont dans [AGENTS.md](../AGENTS.md) et dans le `LISEZMOI.md` de chaque outil. Ce document garde ce que l'usage a appris.
 
 ## Extracteur (outil 1)
 

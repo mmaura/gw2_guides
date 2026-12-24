@@ -142,7 +142,7 @@ Constat du 23 décembre 2026, sur les ailes 4 à 7. Relire la fiche à côté de
 
 Demande du responsable du projet, 23 décembre 2026 : un thread dédié par aile, un seul à la fois. Consignes à donner au thread :
 
-- lire `AGENT.md` et ce modèle, ne toucher qu'à son aile et à `icones/`, ne lancer aucun autre agent ;
+- lire `AGENTS.md` et ce modèle, ne toucher qu'à son aile et à `icones/`, ne lancer aucun autre agent ;
 - ne rien commiter, et ne pas écraser sans les lire des fichiers que git ne suit pas encore ;
 - écrire les fichiers temporaires hors du dépôt ;
 - laisser `memoire/` et `outils/` au coordinateur, et lui rapporter les constats et questions ouvertes ;
