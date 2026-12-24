@@ -45,7 +45,7 @@ Aucun emplacement vide. Les schémas `signal-…` suivent la description des att
 | Instabilités | Conseils déduits de leur effet | Avis du groupe |
 | Composition | Proposition de la fiche, reprise de Siax ; skills utiles choisis d'après leur description dans l'API | Essai en jeu |
 
-Succès de toute la fractale, à placer dans sa page : Fractale du deuil du foyer, Froid agonisant, Lumière éternelle, Tout ce qui demeure, Murmures incessants, Envol gelé.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Points où les sources divergent
 

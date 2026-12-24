@@ -52,4 +52,5 @@ Exemple à imiter : [Cauchemars](../fiches/fractales/cauchemars/index.md). Diff�
 - partie « Récompenses » : seulement le total garanti par jour, avec un lien vers la fiche du dernier boss pour le reste ;
 - succès : ceux qui ouvrent le mode défi, puis ceux du mode défi. Pour un succès propre à un boss, renvoyer à sa fiche ;
 - fond du plan : `File:<nom anglais> map.jpg` sur le wiki. Partir de `schemas-source/dessiner_images.py` des Cauchemars, ou de celui de l'[Observatoire détruit](../fiches/fractales/observatoire-detruit/index.md) si les lieux sont éloignés sur la carte (un panneau par lieu). Si la carte ne montre pas l'intérieur, comme à la [Tour solitaire](../fiches/fractales/tour-solitaire/index.md), dessiner un plan de principe « sans échelle » et le dire sous l'image ;
+- trajet et objets à trouver : lire aussi le wiki allemand (`de:<nom allemand>`, donné en bas de la page de succès anglaise), qui décrit parfois le parcours porte par porte quand le wiki anglais ne le fait pas ;
 - une fois la page écrite, y relier la page des fractales, les fiches (« Récompenses et succès ») et leurs statuts.

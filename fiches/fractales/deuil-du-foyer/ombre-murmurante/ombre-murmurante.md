@@ -71,7 +71,7 @@ Skills utiles :
 
 Les joueurs incarnent des Kodans des basses terres, dans la caverne où parle le dragon Jormag. L'apparence d'ours est facultative : le panneau d'interface\* (Fractal Interface Panel), au départ, rend son apparence normale.
 
-Le mode défi s'active au début, avant d'ouvrir la première porte. Il faut avoir terminé les succès du mode normal ; voir « Avant de partir » dans la [page des fractales](../../index.md).
+Le mode défi s'active au début, avant d'ouvrir la première porte. Il faut avoir terminé les succès du mode normal ; voir [« Avant de partir »](../index.md#avant-de-partir) dans la page de la fractale.
 
 ## Skills
 
@@ -238,7 +238,7 @@ Le wiki cite aussi une Infusion de la Légion du Givre et la Lance de choc, avec
 
 **Éclate-pas** est plus simple au palier 1 : selon le wiki, seul le flash aérien y existe, et il suffit de rester au sol.
 
-Les autres succès portent sur toute la fractale : ils seront dans sa page. Le titre du mode défi est déjà dans la [page des fractales](../../index.md).
+Les autres succès, dont celui du groupe sans aucune mort et son titre, sont dans la [page de la fractale](../index.md#succès-de-la-fractale).
 
 ## Sources, crédits des images et date de mise à jour
 
