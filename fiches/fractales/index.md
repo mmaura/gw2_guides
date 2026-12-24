@@ -6,7 +6,7 @@ Les Fractales des Brumes (Fractals of the Mists) sont de courtes instances à **
 
 ## Les sept fractales
 
-*Disponibles : les pages des Cauchemars et de l'Observatoire détruit, avec les trois fiches de chacune, et celle du Pic de Sunqua, avec la fiche d'Ai. Les autres boss suivront.*
+*Disponibles : les pages des Cauchemars et de l'Observatoire détruit, avec les trois fiches de chacune, celle du Pic de Sunqua, avec la fiche d'Ai, et celle du Ressac silencieux, avec la fiche de Kanaxai. Les autres boss suivront.*
 
 | Niveau | Fractale | Boss en mode défi | Résistance à l'agonie | Mode défi depuis |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Les Fractales des Brumes (Fractals of the Mists) sont de courtes instances à **
 | **96** | **[Cauchemars](cauchemars/index.md)**<br>Nightmare | [MAMA](cauchemars/mama/mama.md)<br>[Siax le Corrompu](cauchemars/siax-le-corrompu/siax-le-corrompu.md)\* (Siax the Corrupted)<br>[Ensolyss](cauchemars/ensolyss/ensolyss.md) | 143 | 21 novembre 2016 |
 | **97** | **[Observatoire détruit](observatoire-detruit/index.md)**<br>Shattered Observatory | [Skorvald le brisé](observatoire-detruit/skorvald-le-brise/skorvald-le-brise.md) (Skorvald the Shattered)<br>[Artsariiv](observatoire-detruit/artsariiv/artsariiv.md)<br>[Arkk](observatoire-detruit/arkk/arkk.md) | 145 | 25 juillet 2017 |
 | **98** | **[Pic de Sunqua](pic-de-sunqua/index.md)**<br>Sunqua Peak | [Ai](pic-de-sunqua/ai/ai.md), en deux combats | 147 | 15 septembre 2020 |
-| **99** | **Ressac silencieux**<br>Silent Surf | Kanaxai | 148 | 18 juillet 2023 |
+| **99** | **[Ressac silencieux](ressac-silencieux/index.md)**<br>Silent Surf | [Kanaxai](ressac-silencieux/kanaxai/kanaxai.md) | 148 | 18 juillet 2023 |
 | **100** | **Tour solitaire**<br>Lonely Tower | Eparch | 150 | 4 juin 2024 |
 
 \* Traduction de ce site : aucun nom officiel trouvé.

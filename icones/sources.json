@@ -1,4 +1,17 @@
 {
+ "divers/agony.png": {
+  "type": "fichier",
+  "en": "Agony",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Agony.png",
+  "demandes": [
+   "fichier:agony.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/ap.png": {
   "type": "fichier",
   "en": "AP",
@@ -142,6 +155,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/captains-inspiration.png": {
+  "type": "fichier",
+  "en": "Captain's Inspiration",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Captain%27s_Inspiration.png",
+  "demandes": [
+   "fichier:captain's inspiration.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/celestial-dash.png": {
   "type": "fichier",
   "en": "Celestial Dash",
@@ -271,6 +297,19 @@
    "fichier:exposed (statue of darkness).png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/extreme-vulnerability.png": {
+  "type": "fichier",
+  "en": "Extreme Vulnerability",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Extreme_Vulnerability.png",
+  "demandes": [
+   "fichier:extreme vulnerability.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/feeding-frenzy-gw1.png": {
   "type": "fichier",
@@ -492,6 +531,19 @@
    "fichier:intervention.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/ion-shield.png": {
+  "type": "fichier",
+  "en": "Ion Shield",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ion_Shield.png",
+  "demandes": [
+   "fichier:ion shield.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/itzel-spirit-poison.png": {
   "type": "fichier",
@@ -1065,6 +1117,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/scorpion-wire.png": {
+  "type": "fichier",
+  "en": "Scorpion Wire",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Scorpion_Wire.png",
+  "demandes": [
+   "fichier:scorpion wire.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/seeker-portrait.png": {
   "type": "fichier",
   "en": "Seeker portrait",
@@ -1493,6 +1558,19 @@
    "fichier:vivid echo.png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/void-affliction.png": {
+  "type": "fichier",
+  "en": "Void Affliction",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Void_Affliction.png",
+  "demandes": [
+   "fichier:void affliction.png"
+  ],
+  "date": "2026-12-24"
  },
  "divers/void-zone.png": {
   "type": "fichier",
