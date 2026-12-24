@@ -3136,6 +3136,19 @@
   ],
   "date": "2026-12-23"
  },
+ "skills/purging-flames-9187.png": {
+  "type": "skill",
+  "en": "Purging Flames",
+  "fr": "Flammes purificatrices",
+  "id": 9187,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/646CD9EA044A959A0A0D6143B29707EADB31B2B9/103675.png",
+  "demandes": [
+   "skill:9187"
+  ],
+  "date": "2026-12-24"
+ },
  "skills/rebound-29968.png": {
   "type": "skill",
   "en": "\"Rebound!\"",
