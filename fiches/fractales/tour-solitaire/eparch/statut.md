@@ -47,7 +47,7 @@ Images souhaitées en plus : un globule de chaque couleur, une faille avec son c
 
 Sources inaccessibles le 24 décembre 2026 : MetaBattle, le sujet du forum officiel sur ce mode défi (erreur 403) et le site actuel de Discretize (remplacé par son archive).
 
-Succès de toute la fractale, à placer dans sa page : Solitude perpétuelle, Fractale de la Tour solitaire, Guide infaillible, Garde résiliente. **Fraternité solidaire** (vaincre Cérus et Deimos à moins de 5 secondes l'un de l'autre) aussi : il porte sur le combat précédent.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale), avec Fraternité solidaire, qui porte sur le combat précédent.
 
 ## Points où les sources divergent
 

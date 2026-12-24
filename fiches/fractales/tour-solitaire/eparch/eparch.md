@@ -275,7 +275,7 @@ Récompenses du mode défi, une fois par jour et par compte. Le wiki signale que
 | <img src="images/succes-tour-solitaire.png" alt="Succès de la fractale de la Tour solitaire" width="32"> | **Arpenteur de fissure** | Vaincre Eparch sans être blessé par ses Fissures de rage. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 | <img src="images/succes-tour-solitaire.png" alt="Succès de la fractale de la Tour solitaire" width="32"> | **La Tour est à nous, Eparch !** | Terminer la fractale, à n'importe quel niveau. | 2 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 
-Les titres sont dans la [page des fractales](../../index.md).
+Les autres succès, dont celui du groupe sans aucune mort et son titre, sont dans la [page de la fractale](../index.md#succès-de-la-fractale).
 
 ## Sources, crédits des images et date de mise à jour
 
