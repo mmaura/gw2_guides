@@ -145,7 +145,7 @@ L'API ne donne pas d'icône propre à ces skills. Chaque attaque porte ici l'ic�
 | <img src="../../../../icones/divers/gluttony-attunement.png" alt="Affinité de gloutonnerie" width="32"> | **Aspiration\*** (Inhale) | Attire tout le monde pendant environ 5 s et blesse dans un rayon de 400. **Globules orange**. | <img src="images/signal-aspiration.jpg" alt="Schéma : Aspiration, rayon 400" width="170"><br>Il tourne avec son arme dans un cercle rouge. | Tourner le dos au boss et courir, avec un skill de déplacement. Autre choix : rester au centre exact, où l'on n'est pas blessé, si aucune zone ne s'y trouve. |
 | <img src="../../../../icones/divers/malice-attunement.png" alt="Affinité de malice" width="32"> | **Pointes de malice\*** (Spike of Malice) | Neuf coups successifs sous chaque joueur (rayon 100), même pendant l'attaque suivante. **Globules violets**. | <img src="images/signal-pointes.jpg" alt="Schéma : pointes qui suivent un joueur" width="170"><br>Poing au sol, puis petit cercle sous chacun ; environ 1 s pour en sortir. | Bouger sans arrêt, sans croiser ses alliés. |
 | <img src="../../../../icones/divers/regret-attunement.png" alt="Affinité de regret" width="32"> | **Invocation** (Summon) | Renforts kryptis. **Globules jaunes**. Attaque très rare. | Il fait tourner son arme. | Tuer les renforts avec des attaques de zone. |
-| <img src="../../../../icones/divers/scions-absorption.png" alt="Consommation" width="32"> | **Consommation** (Consume) | Barrière permanente tant que la barre tient. Eparch mange les globules restés au sol, sauf ceux de moins de 5 s. Il vide un joueur de ses charges, à raison d'une gagnée pour trois perdues, puis lui pose **Consumé\*** (Consumed) : par charge, -3 % de PV et de dégâts infligés, sans moyen de l'enlever en mode défi. | <img src="images/signal-consommation.jpg" alt="Schéma : Consommation, barre ouverte et joueur lié" width="170"><br>Barre de défiance ouverte. | **Briser la barre au plus vite.** Le joueur visé n'a aucune affinité. |
+| <img src="../../../../icones/divers/scions-absorption.png" alt="Consommation" width="32"> | **Consommation** (Consume) | Barrière permanente tant que la barre tient. Eparch mange les globules restés au sol, sauf ceux de moins de 5 s. Il vide un joueur de ses charges, à raison d'une gagnée pour trois perdues, puis inflige **Consumé\*** (Consumed) : par charge, -3 % de PV et de dégâts infligés, sans moyen de l'enlever en mode défi. | <img src="images/signal-consommation.jpg" alt="Schéma : Consommation, barre ouverte et joueur lié" width="170"><br>Barre de défiance ouverte. | **Briser la barre au plus vite.** Le joueur visé n'a aucune affinité. |
 | <img src="../../../../icones/divers/ion-shield.png" alt="Détermination" width="32"> | **Détermination** (Determination) | Une charge de plus à chaque barre brisée : la suivante résiste davantage. | Charges sur Eparch. | Garder plus de contrôle pour les dernières barres. |
 | | **Phases de failles** | | | |
 | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Explosion cruelle\*** (Cruel Detonation) et **Mur de serres\*** (Wall of Talons) | Attaques de l'Incarnation de cruauté\*. Les murs durent 22 s au plus et repoussent qui les touche. | Murs dressés au sol. | Ne pas les toucher, ou <img src="../../../../icones/effets/stability.png" alt="Stabilité" width="24"> Stabilité. |
@@ -161,7 +161,7 @@ L'API ne donne pas d'icône propre à ces skills. Chaque attaque porte ici l'ic�
 
 <img src="images/schema-barre.jpg" alt="Schéma de la Consommation : le heal au loin, le groupe plus près" width="520">
 
-- Le heal s'éloigne plus que les autres, en vue du boss. Les coups ne servent à rien contre la barrière ; seuls le contrôle et les altérations comptent.
+- Le heal s'éloigne plus que les autres, en vue du boss. Selon le wiki, avoir la Robustesse la plus haute attire aussi la Consommation : les autres joueurs évitent donc d'en porter. Les coups ne servent à rien contre la barrière ; seuls le contrôle et les altérations comptent.
 - **Vers 70 %, regarder les charges de gloutonnerie.** S'il en manque, arrêter de frapper le temps d'une seconde Aspiration : 12 charges correspondent à deux séries.
 
 ### Failles à 65 %
@@ -173,7 +173,7 @@ L'API ne donne pas d'icône propre à ces skills. Chaque attaque porte ici l'ic�
 Eparch s'envole au centre, invulnérable. Deux failles s'ouvrent, en général au nord et au sud, avec chacune un champion et des avatars de rancune qui avancent vers le centre. Chaque avatar arrivé lui donne des charges.
 
 1. Tous vers le nord. Briser aussitôt la barre du champion, puis dépenser tous ses gros skills : c'est le moment du joueur gloutonnerie.
-2. Surveiller l'autre faille. Si ses avatars approchent du centre, un joueur part les tuer ou les ralentir : attraction, repoussement, <img src="../../../../icones/effets/immobile.png" alt="Immobilisation" width="24"> Immobilisation, <img src="../../../../icones/effets/chilled.png" alt="Transi" width="24"> Transi.
+2. Surveiller l'autre faille. Si ses avatars approchent du centre, un joueur part les tuer ou les ralentir : attraction, repoussement, <img src="../../../../icones/effets/immobile.png" alt="Immobilisation" width="24"> Immobilisation, <img src="../../../../icones/effets/chilled.png" alt="Givré" width="24"> Givre.
 3. Champion mort : le joueur rage ferme la faille en l'utilisant, dans le cercle blanc. Il cible la faille pour ne pas interrompre son action. Les autres partent déjà vers le second champion.
 4. **Avant de fermer la dernière faille, tuer les avatars proches du centre** : ils mettent quelques secondes à disparaître et peuvent encore nourrir Eparch.
 
@@ -186,7 +186,7 @@ Eparch s'envole au centre, invulnérable. Deux failles s'ouvrent, en général a
 
 - Même méthode avec **trois** failles : nord d'abord, puis une à la fois. Aucune source ne donne la place de la troisième.
 - Un champion laissé seul peut venir au groupe. Finir d'abord celui en cours, sans oublier les avatars de sa faille.
-- Un ou deux avatars absorbés ne perdent pas le combat. Beaucoup, si : Eparch corrompt et empoisonne alors tout le groupe.
+- Un ou deux avatars absorbés ne perdent pas le combat. Beaucoup, si : les avantages du groupe disparaissent et les altérations s'accumulent.
 
 ### Phase 3 : de 35 % à 0 %
 
@@ -271,7 +271,7 @@ Récompenses du mode défi, une fois par jour et par compte. Le wiki signale que
 | | Succès | Condition | Points | Point de maîtrise |
 |---|---|---|---|---|
 | <img src="images/succes-tour-solitaire.png" alt="Succès de la fractale de la Tour solitaire" width="32"> | **Secrets de la Tour** (mode défi) | Vaincre Eparch après avoir accepté le défi du présage. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
-| <img src="images/succes-tour-solitaire.png" alt="Succès de la fractale de la Tour solitaire" width="32"> | **Impassible** | Vaincre Eparch sans qu'aucune affinité émotionnelle atteigne 20 charges. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
+| <img src="images/succes-tour-solitaire.png" alt="Succès de la fractale de la Tour solitaire" width="32"> | **Impassible** | Vaincre Eparch sans qu'il atteigne 20 charges d'une même émotion. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 | <img src="images/succes-tour-solitaire.png" alt="Succès de la fractale de la Tour solitaire" width="32"> | **Arpenteur de fissure** | Vaincre Eparch sans être blessé par ses Fissures de rage. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 | <img src="images/succes-tour-solitaire.png" alt="Succès de la fractale de la Tour solitaire" width="32"> | **La Tour est à nous, Eparch !** | Terminer la fractale, à n'importe quel niveau. | 2 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 

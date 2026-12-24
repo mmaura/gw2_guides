@@ -16,7 +16,7 @@ Les Fractales des Brumes (Fractals of the Mists) sont de courtes instances à **
 | **97** | **[Observatoire détruit](observatoire-detruit/index.md)**<br>Shattered Observatory | [Skorvald le brisé](observatoire-detruit/skorvald-le-brise/skorvald-le-brise.md) (Skorvald the Shattered)<br>[Artsariiv](observatoire-detruit/artsariiv/artsariiv.md)<br>[Arkk](observatoire-detruit/arkk/arkk.md) | 145 | 25 juillet 2017 |
 | **98** | **[Pic de Sunqua](pic-de-sunqua/index.md)**<br>Sunqua Peak | [Ai](pic-de-sunqua/ai/ai.md), en deux combats | 147 | 15 septembre 2020 |
 | **99** | **[Ressac silencieux](ressac-silencieux/index.md)**<br>Silent Surf | [Kanaxai](ressac-silencieux/kanaxai/kanaxai.md) | 148 | 18 juillet 2023 |
-| **100** | **Tour solitaire**<br>Lonely Tower | Eparch | 150 | 4 juin 2024 |
+| **100** | **Tour solitaire**<br>Lonely Tower | [Eparch](tour-solitaire/eparch/eparch.md) | 150 | 4 juin 2024 |
 
 \* Traduction de ce site : aucun nom officiel trouvé.
 
