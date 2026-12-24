@@ -428,6 +428,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/ice-spike-to-the-back.png": {
+  "type": "fichier",
+  "en": "Ice Spike to the Back",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ice_Spike_to_the_Back.png",
+  "demandes": [
+   "fichier:ice spike to the back.png"
+  ],
+  "date": "2026-12-24"
+ },
  "divers/intervention.png": {
   "type": "fichier",
   "en": "Intervention",

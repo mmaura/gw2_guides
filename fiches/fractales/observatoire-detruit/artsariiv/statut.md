@@ -54,7 +54,7 @@ Les succès de toute la fractale (Fil sous tension, Études extrascolaires du ge
 | Portée de l'Oblitération | 1,3k (Elite Insights) ; 500 ou 3k selon l'identifiant (wiki) | 1,3k, compatible avec l'abri des coins cité par le wiki |
 | Durée de l'Oblitération | 3,16 s (Elite Insights) ; 2,25 s (wiki, Viirastra) | 3,2 s |
 | Rebonds de l'agathe | neuf (Discretize) ; huit suffisent pour le succès (API) | Neuf |
-| Sortie après le combat | portail au nord (Discretize) ; portail qui ramène à la plateforme aux trois portails (wiki) | Absent de la fiche : à trancher pour celle d'Arkk |
+| Sortie après le combat | portail au nord (Discretize) ; portail qui ramène à la plateforme aux trois portails (wiki) | Absent de la fiche ; la fiche d'Arkk suit le wiki |
 
 ## Vocabulaire non officiel
 
