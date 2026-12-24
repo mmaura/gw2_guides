@@ -44,7 +44,7 @@ Le portrait est celui d'Arkk hors combat (wiki). Son apparence pendant le combat
 | Rage concentrée et Frappe par-dessus tête sous 40 % | Le wiki les réserve au-dessus de 40 % en mode normal ; rien pour le CM | Vidéo ou combat |
 | Composition et instabilités | Propositions de la fiche ; un heal, de la Stabilité et le retrait d'avantages sont conseillés par le wiki | Essai en jeu |
 
-Les succès de toute la fractale (Fil sous tension, Études extrascolaires du genre astral, Dynamisme, Boucler la boucle, succès général) iront dans sa page. Fil sous tension se fait sur la plateforme d'Arkk.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale). Fil sous tension se fait sur la plateforme d'Arkk.
 
 ## Points où les sources divergent
 

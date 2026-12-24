@@ -40,7 +40,7 @@ Aucun emplacement vide. Les schémas `signal-…` suivent la description des att
 | Golems | Attaques non décrites par les sources | Parcours en jeu |
 | Composition et instabilités | Propositions de la fiche ; un heal, de la Stabilité et le retrait d'avantages sont conseillés par le wiki ; variante sans soigneur non sourcée | Essai en jeu |
 
-Les succès de toute la fractale (Fil sous tension, Études extrascolaires du genre astral, Dynamisme, Boucler la boucle, succès général) iront dans sa page.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Points où les sources divergent
 

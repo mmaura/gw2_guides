@@ -6,11 +6,11 @@ Mis à jour le 24 décembre 2026.
 
 - Raids : les huit ailes et la [page des raids](../fiches/raids/index.md) sont rédigées, en relecture. Détail et questions ouvertes : [questions-raids.md](questions-raids.md).
 - Outils 1 à 5 : extracteur, icônes, glossaire, générateur, vérificateur. Outil 8 : [lecteur de source](../outils/lecteur-source/LISEZMOI.md).
-- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Fiche de [MAMA](../fiches/fractales/cauchemars/mama/mama.md) rédigée et relue : elle sert de référence. Fiches de [Siax](../fiches/fractales/cauchemars/siax-le-corrompu/siax-le-corrompu.md) et d'[Ensolyss](../fiches/fractales/cauchemars/ensolyss/ensolyss.md) et [page de la fractale des Cauchemars](../fiches/fractales/cauchemars/index.md) rédigées, à relire par le responsable du projet. Fiches de [Skorvald](../fiches/fractales/observatoire-detruit/skorvald-le-brise/skorvald-le-brise.md), d'[Artsariiv](../fiches/fractales/observatoire-detruit/artsariiv/artsariiv.md) et d'[Arkk](../fiches/fractales/observatoire-detruit/arkk/arkk.md) (Observatoire détruit) rédigées, à relire aussi.
+- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Fiche de [MAMA](../fiches/fractales/cauchemars/mama/mama.md) rédigée et relue : elle sert de référence. Fiches de [Siax](../fiches/fractales/cauchemars/siax-le-corrompu/siax-le-corrompu.md) et d'[Ensolyss](../fiches/fractales/cauchemars/ensolyss/ensolyss.md) et [page de la fractale des Cauchemars](../fiches/fractales/cauchemars/index.md) rédigées, à relire par le responsable du projet. Fiches de [Skorvald](../fiches/fractales/observatoire-detruit/skorvald-le-brise/skorvald-le-brise.md), d'[Artsariiv](../fiches/fractales/observatoire-detruit/artsariiv/artsariiv.md) et d'[Arkk](../fiches/fractales/observatoire-detruit/arkk/arkk.md) et [page de la fractale de l'Observatoire détruit](../fiches/fractales/observatoire-detruit/index.md) rédigées, à relire aussi.
 
 ## À faire, dans l'ordre
 
-**Prochaine tâche : page de la fractale de l'Observatoire détruit**, puis les cinq autres fiches : un thread par fiche, un seul à la fois, un commit après chacune. La page d'une fractale se fait après ses fiches.
+**Prochaine tâche : fiche d'Ai (Pic de Sunqua)**, puis les quatre autres fiches : un thread par fiche, un seul à la fois, un commit après chacune. La page d'une fractale se fait après ses fiches.
 
 Consommation, au même barème (entrée 1, cache écrit 2, cache relu 0,1, sortie 5) : Siax 701k, Ensolyss 706k. Les règles écrites le 24 décembre 2026 n'ont donc rien fait gagner : 19 commandes ont dépassé 6 000 caractères et deux fiches d'exemple ont été lues. À remesurer : la fiche de Skorvald a été faite avec une seule fiche d'exemple, mais sa consommation n'a pas été relevée.
 
@@ -21,7 +21,7 @@ Le reste :
 3. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir [questions-raids.md](questions-raids.md)).
 
 4. Fiches des strikes : aucune n'est commencée. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
-5. Fractales CM : 5 fiches et 6 pages de fractale, dans l'ordre Observatoire détruit (page seule), Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
+5. Fractales CM : 5 fiches et 5 pages de fractale, dans l'ordre Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
 6. Convergences : contenu à ajouter plus tard (voir « Page des raids » dans [questions-raids.md](questions-raids.md)).
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).

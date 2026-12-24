@@ -47,7 +47,7 @@ Les photos d'anomalies du wiki montrent la version vétéran ; celle du mode dé
 | Instabilités | Seul « On n'a rien sans mal » est sourcé ; les autres conseils sont déduits de leur effet | Avis du groupe |
 | Composition | Proposition de la fiche. Le wiki recommande un joueur capable de soigner et une source de Stabilité ; variante sans soigneur non sourcée | Essai en jeu |
 
-Succès de toute la fractale, à placer dans sa page : Études extrascolaires du genre astral, Jouer pour de vrai, Fil sous tension, Fractale de l'observatoire détruit, Boucler la boucle, Dynamisme.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Points où les sources divergent
 

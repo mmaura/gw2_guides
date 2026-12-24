@@ -268,7 +268,7 @@ Vaincre Arkk en mode défi ajoute :
 | <img src="images/succes-observatoire-detruit.png" alt="Succès de la fractale de l'Observatoire détruit" width="32"> | **Temps de réaction** (Be Reactive) | Vaincre Arkk pendant que les quatre réacteurs sont actifs. Il a alors tous ses bonus. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 | <img src="images/succes-observatoire-detruit.png" alt="Succès de la fractale de l'Observatoire détruit" width="32"> | **Aveuglement scientifique** (Blinded with Science, mode normal) | Avant le combat, se placer dans la zone rouge du grand rayon. Il n'est tiré qu'une fois, même si le groupe échoue ensuite. | 1 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 
-Les succès de toute la fractale seront dans sa page.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Sources, crédits des images et date de mise à jour
 

@@ -219,7 +219,7 @@ Récompenses du mode défi, une fois par jour et par compte. Le wiki signale que
 |---|---|---|---|---|
 | <img src="images/succes-observatoire-detruit.png" alt="Succès de la fractale de l'Observatoire détruit" width="32"> | **En pleine floraison** (In Bloom) | Vaincre Skorvald sans être touché par l'explosion d'une floraison solaire. Tant que la réussite reste possible, un effet peut l'indiquer sur la barre du personnage. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | — |
 
-Les succès de toute la fractale seront dans sa page.
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Sources, crédits des images et date de mise à jour
 
