@@ -34,7 +34,6 @@ Interactions déjà relevées dans les sources, à placer lors de la rédaction 
 
 | Fiche | Instabilité | Interaction |
 |---|---|---|
-| Siax | Piste toxique | le centre du boss, abri habituel pendant sa barre de défiance, n'est plus sûr |
 | Eparch | Piste toxique, Bombe à flux | se placer au centre du boss pour éviter les dégâts de l'aspiration ne suffit plus |
 | Observatoire détruit (toute la fractale) | On n'a rien sans mal | prévoir de quoi retirer régulièrement les avantages |
 
@@ -46,6 +45,7 @@ Dossier, niveau du CM et boss : [page des fractales](../fiches/fractales/index.m
 
 - **PV et barres de défiance** : le wiki ne donne les PV en CM que pour Kanaxai. Discretize les donne pour les anciennes fractales (`discretize.eu/fractals/nightmare`, archive d'août 2023) et gw2wingman pour tous les boss (`gw2wingman.nevermindcreations.de/api/bosses`, champs `health` et `defiance`, parfois arrondis). Toujours dater ; ne rien estimer.
 - **Rayons et durées des attaques** : code d'Elite Insights (GitHub `baaron4/GW2-Elite-Insights-Parser`, un fichier `.cs` par boss sous `LogLogic/Fractals/`). Il relie aussi les noms de skills aux mécaniques.
+- **Schémas à l'échelle** : Elite Insights donne aussi des positions (échos de Siax) et gw2wingman une carte par boss (`map`). Les comparer au dessin du sol sur la carte du wiki pour la caler. Exemple : script de la fiche de Siax.
 - **Guides CM de Hardstuck** : `hardstuck.gg/gw2/guides/fractal-cms/<fractale>-cm/`, lisibles sans JavaScript.
 - **Artsariiv** remplace Viirastra en CM : l'extrait donne Viirastra comme mode normal.
 - **Ai** reprend les mécaniques des trois boss du mode normal, que le CM saute : l'extrait les contient tous.

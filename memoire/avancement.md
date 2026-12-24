@@ -6,11 +6,11 @@ Mis à jour le 24 décembre 2026.
 
 - Raids : les huit ailes et la [page des raids](../fiches/raids/index.md) sont rédigées, en relecture. Détail et questions ouvertes : [questions-raids.md](questions-raids.md).
 - Outils 1 à 5 : extracteur, icônes, glossaire, générateur, vérificateur. Outil 8 : [lecteur de source](../outils/lecteur-source/LISEZMOI.md).
-- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Fiche de [MAMA](../fiches/fractales/cauchemars/mama/mama.md) rédigée et relue : elle sert de référence.
+- Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Fiche de [MAMA](../fiches/fractales/cauchemars/mama/mama.md) rédigée et relue : elle sert de référence. Fiche de [Siax](../fiches/fractales/cauchemars/siax-le-corrompu/siax-le-corrompu.md) rédigée, à relire par le responsable du projet.
 
 ## À faire, dans l'ordre
 
-**Prochaine tâche : fiche de Siax (Cauchemars, CM)**, d'après le [modèle](fiches-boss-de-fractale.md) et la [fiche de MAMA](../fiches/fractales/cauchemars/mama/mama.md). Puis les neuf autres : un thread par fiche, un seul à la fois.
+**Prochaine tâche : fiche d'Ensolyss (Cauchemars, CM)**, d'après le [modèle](fiches-boss-de-fractale.md) et la [fiche de MAMA](../fiches/fractales/cauchemars/mama/mama.md). Puis les huit autres : un thread par fiche, un seul à la fois.
 
 Le reste :
 
@@ -19,7 +19,7 @@ Le reste :
 3. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir [questions-raids.md](questions-raids.md)).
 
 4. Fiches des strikes : aucune n'est commencée. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
-5. Fractales CM : 10 fiches et 7 pages de fractale, dans l'ordre Cauchemars (Siax, Ensolyss, puis la page), Observatoire détruit, Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
+5. Fractales CM : 9 fiches et 7 pages de fractale, dans l'ordre Cauchemars (Ensolyss, puis la page), Observatoire détruit, Pic de Sunqua, Ressac silencieux, Tour solitaire, Deuil du foyer, Trône solitaire.
 6. Convergences : contenu à ajouter plus tard (voir « Page des raids » dans [questions-raids.md](questions-raids.md)).
 
 Ensuite : publication statique avec GitHub Pages. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
@@ -41,5 +41,5 @@ Un changement touche le générateur de fiche, le récupérateur d'icônes et le
 
 ## Questions ouvertes sur les fractales CM
 
-- PV en CM : le wiki ne les donne que pour Kanaxai ; ceux de MAMA viennent d'un relevé de 2023. L'outil 7 (journaux dps.report) aiderait à les confirmer.
-- Noms français à lire en jeu : MAMA (peut-être « AMAM »), Siax the Corrupted, The Eternal Tyrant (traduits par nous), titres complets d'Ensolyss et d'Ai.
+- PV en CM : le wiki ne les donne que pour Kanaxai ; ceux de MAMA et de Siax viennent d'un relevé de 2023. L'outil 7 (journaux dps.report) aiderait à les confirmer.
+- Noms français à lire en jeu : MAMA (peut-être « AMAM »), Siax the Corrupted (peut-être « Oratuss des Cauchemars »), The Eternal Tyrant (traduits par nous), titres complets d'Ensolyss et d'Ai.
