@@ -19,7 +19,7 @@ Ne lire que le nécessaire : tout ce qui est affiché est relu à chaque étape 
 | Tâche | À lire, en plus de ce fichier et de l'avancement |
 |---|---|
 | Fiche de raid | modèle des raids, fiche de référence et son statut, extrait du boss |
-| Fiche de fractale CM | modèles des raids et des fractales, extrait du boss, et comme exemple la [fiche de MAMA](fiches/fractales/cauchemars/mama/mama.md) et son statut |
+| Fiche de fractale CM | modèles des raids et des fractales, extrait du boss, et **une seule** fiche d'exemple, [celle de MAMA](fiches/fractales/cauchemars/mama/mama.md), avec son statut. Ne pas ouvrir les autres fiches en entier ; dans le modèle des raids, sauter « Confier une aile à un thread » |
 | Page d'aile ou de fractale | `memoire/pages-d-aile.md` |
 | Reprise d'un raid | `memoire/questions-raids.md`, seulement la partie de l'aile concernée |
 
@@ -29,7 +29,9 @@ Au besoin seulement : les `LISEZMOI.md` (commandes utiles plus bas), `memoire/ou
 
 ### Économiser le contexte
 
-- **Sorties longues** (page web, réponse d'API, journal, fichier de plus de 200 lignes environ) : les écrire dans un fichier temporaire hors du dépôt, puis n'afficher que les passages utiles (`grep`, `sed -n`). Exception : l'extrait du boss se lit en entier, et se relit avant de rendre la fiche.
+- **6 000 caractères affichés au plus par commande.** Au-delà (page web, réponse d'API, journal, code, comparaison avant et après) : écrire dans un fichier temporaire hors du dépôt, mesurer avec `wc -c`, puis n'afficher que les passages utiles (`grep`, `sed -n`, `cut -c`). Ne pas grouper plusieurs fichiers entiers dans une commande. Exceptions, à lire en entier : ce fichier, les modèles, la fiche d'exemple, et l'extrait du boss, qui se relit avant de rendre la fiche.
+- **Démarrage** : ce fichier et l'avancement suffisent. Ne pas afficher la liste des fichiers du dépôt : l'organisation est décrite plus bas.
+- **Ne pas chercher deux fois** : builds, récompenses et sources communes des fractales sont dans le [modèle des fractales](memoire/fiches-boss-de-fractale.md).
 - **Images** : les contrôler ensemble sur une planche-contact, puis n'ouvrir en grand que les douteuses. Garder le contrôle des schémas à 170 px.
 - **Une session par tâche** : à la fin, noter l'état dans `memoire/avancement.md` et proposer d'ouvrir une nouvelle session.
 

@@ -45,13 +45,43 @@ Avant d'écrire une interaction, vérifier dans le tableau de la page dédiée q
 Dossier, niveau du CM et boss : [page des fractales](../fiches/fractales/index.md) et `FRACTALES` dans l'extracteur.
 
 - **PV et barres de défiance** : le wiki ne donne les PV en CM que pour Kanaxai. Discretize les donne pour les anciennes fractales (`discretize.eu/fractals/nightmare`, archive d'août 2023) et gw2wingman pour tous les boss (`gw2wingman.nevermindcreations.de/api/bosses`, champs `health` et `defiance`, parfois arrondis). Toujours dater ; ne rien estimer.
-- **Rayons et durées des attaques** : code d'Elite Insights (GitHub `baaron4/GW2-Elite-Insights-Parser`, un fichier `.cs` par boss sous `LogLogic/Fractals/`). Il relie aussi les noms de skills aux mécaniques.
+- **Rayons et durées des attaques** : code d'Elite Insights, un fichier `.cs` par boss. Il relie aussi les noms de skills aux mécaniques. Commandes dans « Données de combat sans tout afficher ».
 - **Schémas à l'échelle** : Elite Insights donne aussi des positions (échos de Siax) et gw2wingman une carte par boss (`map`). Les comparer au dessin du sol sur la carte du wiki pour la caler. Exemple : script de la fiche de Siax.
 - **Guides CM de Hardstuck** : `hardstuck.gg/gw2/guides/fractal-cms/<fractale>-cm/`, lisibles sans JavaScript.
 - **Artsariiv** remplace Viirastra en CM : l'extrait donne Viirastra comme mode normal.
 - **Ai** reprend les mécaniques des trois boss du mode normal, que le CM saute : l'extrait les contient tous.
 - **Eparch** : sa page du wiki décrit aussi d'autres combats. L'extracteur ne garde que la fractale.
 - **Tyran éternel** : la page du boss ne donne aucun skill, et le guide GuildJen n'a pas de partie CM (24 décembre 2026). À rédiger en dernier, en regardant si les sources se sont complétées.
-- **Builds** : `snowcrows.com/builds/fractals`, sans aucun soigneur : prendre un build de raid et le signaler. Leurs pages citent parfois une instabilité : chercher « instability ».
+- **Builds** : `snowcrows.com/builds/fractals`, sans aucun soigneur : prendre un build de raid et le signaler. Voir « Builds et récompenses communs ».
 - **Résistance à l'agonie** : valeurs du wiki, à un point près selon le personnage.
 - **Succès** : le générateur attribue ceux qui nomment le boss ou « le dernier boss ». Ceux de toute la fractale sont listés dans la page de statut et vont dans la page de la fractale.
+
+## Données de combat sans tout afficher
+
+Les fichiers entiers font 17 à 47 Ko : les télécharger, puis filtrer.
+
+```bash
+mkdir -p /tmp/combat; cd /tmp/combat
+B=https://raw.githubusercontent.com/baaron4/GW2-Elite-Insights-Parser/master/GW2EI.Library/GW2EI.Services/GW2EIEvtcParser/LogLogic/Fractals
+curl -sf "$B/Nightmare/Bosses/Ensolyss.cs" -o boss.cs
+# mécaniques, puis formes, rayons, durées et positions
+grep -n 'Mechanic(' boss.cs | sed 's/  */ /g' | cut -c1-220
+grep -nE 'CombatReplayMap|new\(-?[0-9.]+f?, ?-?[0-9.]+|(Circle|Cone|Pie|Rectangle|Doughnut)Decoration|AddShockwave|[dD]uration *=|lifespan *=' boss.cs | sed 's/  */ /g' | cut -c1-180
+# PV, défiance et carte
+curl -s https://gw2wingman.nevermindcreations.de/api/bosses -o bosses.json
+python3 -c "
+import json
+for v in json.load(open('bosses.json')).values():
+    if 'Ensolyss' in v.get('name',''): print({c: v.get(c) for c in ('name','health','defiance','map')})"
+```
+
+Pour l'ordre et l'alternance des attaques, que ce filtre ne montre pas, lire seulement les `case` utiles de `ComputeNPCCombatReplayActors` (`grep -n 'case '`, puis `sed -n`), pas la méthode entière. La carte `map` de gw2wingman peut montrer les zones à capturer ; son échelle est dans `CombatReplayMap`. Le champ `altLanguages` propose des noms français, à confirmer en jeu. Autres fichiers, sous `$B` : `ShatteredObservatory/Bosses/{Skorvald,Artsariiv,Arkk}.cs`, `SunquaPeak/Bosses/AiKeeperOfThePeak.cs`, `SilentSurf/Bosses/Kanaxai.cs`, `TheLonelyTower/Bosses/{CerusAndDeimos,Eparch}.cs`, `Kinfall/Bosses/WhisperingShadow.cs`, `SolitaryThrone/Bosses/EternalTyrant.cs`.
+
+## Builds et récompenses communs
+
+Relevé du 24 décembre 2026. Tant qu'aucune mise à jour d'équilibrage n'est sortie depuis, reprendre sans rechercher.
+
+- **Builds** : partir de « Builds conseillés » dans la [fiche de Siax](../fiches/fractales/cauchemars/siax-le-corrompu/siax-le-corrompu.md) : tableau, dates, autre choix pour l'alacrité et variante sans soigneur. N'adapter que ce que le combat demande (contrôle, Stabilité, Égide), en ne vérifiant que le build concerné.
+- **Récompenses de la fractale des Cauchemars** : reprendre le tableau de « Récompenses et succès » de la même fiche et copier ses images `objet-*.png`. Ne chercher que ce qui est propre au boss. Le dernier boss d'une fractale donne des récompenses en plus : bloc « Additionally » de la page de la fractale sur le wiki, absent de l'extrait. Pour une autre fractale, relever les récompenses à sa première fiche, puis les reprendre de même.
+- **Succès** : demander à l'API les seuls identifiants utiles. Cauchemars : 3180, 3199, 3205, 3208, 3209, 3211, 3218, 3236, 3243.
+- **Copier par script**, sans réafficher ni retaper ces passages, ni lire le reste de la fiche de Siax.

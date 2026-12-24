@@ -6,13 +6,13 @@ Les Fractales des Brumes (Fractals of the Mists) sont de courtes instances à **
 
 ## Les sept fractales
 
-*Fiches disponibles : MAMA et Siax. Les autres boss suivront.*
+*Fiches disponibles : MAMA, Siax et Ensolyss. Les autres boss suivront.*
 
 | Niveau | Fractale | Boss en mode défi | Résistance à l'agonie | Mode défi depuis |
 |---|---|---|---|---|
 | **94** | **Trône solitaire**<br>Solitary Throne | Tyran éternel\* (The Eternal Tyrant) | 139 | 29 septembre 2026 |
 | **95** | **Deuil du foyer**<br>Kinfall | Ombre murmurante (Whispering Shadow) | 141 | 24 juin 2025 |
-| **96** | **Cauchemars**<br>Nightmare | [MAMA](cauchemars/mama/mama.md)<br>[Siax le Corrompu](cauchemars/siax-le-corrompu/siax-le-corrompu.md)\* (Siax the Corrupted)<br>Ensolyss | 143 | 21 novembre 2016 |
+| **96** | **Cauchemars**<br>Nightmare | [MAMA](cauchemars/mama/mama.md)<br>[Siax le Corrompu](cauchemars/siax-le-corrompu/siax-le-corrompu.md)\* (Siax the Corrupted)<br>[Ensolyss](cauchemars/ensolyss/ensolyss.md) | 143 | 21 novembre 2016 |
 | **97** | **Observatoire détruit**<br>Shattered Observatory | Skorvald le brisé (Skorvald the Shattered)<br>Artsariiv<br>Arkk | 145 | 25 juillet 2017 |
 | **98** | **Pic de Sunqua**<br>Sunqua Peak | Ai, en deux phases | 147 | 15 septembre 2020 |
 | **99** | **Ressac silencieux**<br>Silent Surf | Kanaxai | 148 | 18 juillet 2023 |
