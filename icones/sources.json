@@ -3069,7 +3069,7 @@
   "url": "https://render.guildwars2.com/file/1D55D34FB4EE20B1962E315245E40CA5E1042D0E/62248.png",
   "generique": true,
   "demandes": [],
-  "date": "2026-12-22"
+  "date": "2026-12-24"
  },
  "skills/pain-absorption.png": {
   "type": "skill",
@@ -3382,6 +3382,19 @@
    "skill:stand your ground!"
   ],
   "date": "2026-12-22"
+ },
+ "skills/storm-summoning.png": {
+  "type": "skill",
+  "en": "Storm Summoning",
+  "fr": "Invocation de tempête",
+  "id": 50771,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/9C090BF7E893030BABD5DC4BA4020262AD91CE2C/103134.png",
+  "demandes": [
+   "skill:storm summoning"
+  ],
+  "date": "2026-12-24"
  },
  "skills/sublime-conversion-31496.png": {
   "type": "skill",
