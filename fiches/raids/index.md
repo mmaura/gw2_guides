@@ -5,7 +5,7 @@ Les combats de groupe de Guild Wars 2 contre des boss, rangés en trois familles
 | Famille | Joueurs | En bref | Fiches |
 |---|---|---|---|
 | [Raids](#raids) | 10 | Huit ailes, où plusieurs rencontres s'enchaînent | Disponibles |
-| [Strikes](#strikes) | 10 | Un seul combat par mission | Une disponible |
+| [Strikes](#strikes) | 10 | Un seul combat par mission | Deux disponibles |
 | [Convergences](#convergences) | Jusqu'à 50 | De grandes batailles en instance | À venir |
 
 **Dans le jeu, raids et strikes ne font plus qu'un.** Depuis le 3 février 2026, les strikes (« missions d'attaque » en français) s'appellent des combats de raid et partagent l'interface des raids. Cette page garde les deux familles séparées, car une aile et un combat isolé ne se préparent pas de la même façon.
@@ -29,7 +29,7 @@ Les ailes 1 à 3 forment un même raid, le Taillis abandonné (Forsaken Thicket)
 
 ## Strikes
 
-*Une seule fiche pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md). Le reste de la liste sert de plan pour la suite.*
+*Deux fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md) et [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md). Le reste de la liste sert de plan pour la suite.*
 
 ### Jeu de base
 
@@ -47,7 +47,7 @@ L'extension Path of Fire est exigée.
 | Combat | Nom anglais | Boss | Mode défi | Sortie |
 |---|---|---|---|---|
 | **[Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md)** | Shiverpeaks Pass | Sentinelle couvegivre | Non | 17 septembre 2019 |
-| **Voix et Griffe des déchus** | Voice of the Fallen and Claw of the Fallen | La Voix et la Griffe des déchus | Non | 19 novembre 2019 |
+| **[Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md)** | Voice of the Fallen and Claw of the Fallen | La Voix et la Griffe des déchus | Non | 19 novembre 2019 |
 | **Fraenir de Jormag** | Fraenir of Jormag | Fraenir de Jormag, Sentinelle couvegivre | Non | 19 novembre 2019 |
 | **Désosseur** | Boneskinner | Désosseur | Non | 19 novembre 2019 |
 | **Murmure de Jormag** | Whisper of Jormag | Murmure de Jormag | Non | 28 janvier 2020 |

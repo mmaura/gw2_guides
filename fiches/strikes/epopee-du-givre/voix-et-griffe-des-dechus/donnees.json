@@ -1,0 +1,13 @@
+{
+  "nom_en": "Voice of the Fallen and Claw of the Fallen",
+  "boss_ids": [22343, 22481, 22315],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 5023, "nom": "Voix et Griffe légendaires des déchus" },
+    { "id": 5143, "nom": "On se calme" },
+    { "id": 5097, "nom": "Défunt infaillible" },
+    { "id": 5100, "nom": "Esquiveur des Kodans" },
+    { "id": 5942, "nom": "(Bonus) Contre-attaque : Sanctuaire du Corbeau" }
+  ],
+  "verifie_le": "2026-12-25"
+}

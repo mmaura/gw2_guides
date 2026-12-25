@@ -4,55 +4,77 @@ Suivi de la fiche [Voix et Griffe des déchus](voix-et-griffe-des-dechus.md), au
 
 | | État |
 |---|---|
-| **Fiche** | Générée, à rédiger |
-| **Marques à traiter dans la fiche** | 74 |
-| **Images manquantes** | 4 |
-| **Références manquantes ou à vérifier** | 2 |
-| **Points où les sources divergent** | à relever pendant la rédaction |
+| **Fiche** | Rédigée, à relire par le responsable du projet |
+| **Images manquantes** | 0 (7 schémas à remplacer par des captures) |
+| **Références manquantes ou à vérifier** | 12 |
+| **Points où les sources divergent** | 8 |
 
 ## Images manquantes
 
-| Image | À montrer | Section de la fiche |
+Aucun emplacement vide. Le wiki n'a aucune capture d'attaque : les schémas suivent les descriptions.
+
+| Schéma actuel | Capture souhaitée | Section de la fiche |
 |---|---|---|
-| Schéma de l'arène | Placement, marqueurs, zones dangereuses | Boss > Description |
-| Captures | Attaques à repérer visuellement, parmi : Arrows of the Fallen, Doubled Deluge, Echappatoire, Flèche fantomatique, Ghostly Barrage, Étreinte fantomatique, Groundpiercer, Aura vengeresse, Flying Hammer, Groundshaker, Embardée au marteau, Frappe au marteau, Tourbillonnement de marteau, Deadly Synergy | Boss > Skills |
-| Schéma de phase | Placement, si le groupe bouge | Boss > Déroulé par phase |
-| Icônes | Récompenses | Annexes > Récompenses |
-
-Images du wiki à examiner (vérifier qu'elles sont officielles) :
-
-- Whisper in the Dark 09.jpg : portrait ou image d'infobox de The Voice and the Claw
+| `signal-etreinte.jpg` | Étreinte fantomatique, cercles sous les joueurs | Boss > Skills |
+| `signal-embardee.jpg` | Embardée au marteau, troisième coup | Boss > Skills |
+| `signal-tourbillonnement.jpg` | Tourbillonnement de marteau, avec les traînées | Boss > Skills |
+| `signal-onde-de-sol.jpg` | Groundshaker et Groundpiercer | Boss > Skills |
+| `signal-deluge.jpg` | Doubled Deluge, onde de choc | Boss > Skills |
+| `signal-synergie.jpg` | Deadly Synergy, cônes et barre de défiance | Boss > Skills |
+| `signal-barrage.jpg` | Ghostly Barrage, quarts couverts | Boss > Skills |
 
 ## Références manquantes ou à vérifier
 
 | Sujet | Ce qui manque | Comment vérifier |
 |---|---|---|
-| Mode défi | Le wiki n'en signale pas ; confirmation à trouver | Regarder l'entrée de l'aile en jeu |
-| Alerte de l'extracteur | pas de tableau de PV sur la page du boss | Lire l'extrait et la page du wiki |
+| Barre de défiance | Sa valeur | Journal de combat |
+| Schémas des attaques | Nombre de traînées, angle des cônes et sens de rotation, départ des flèches, taille des rectangles : supposés | Une vidéo du combat |
+| Champ autour de l'arène | Bord intérieur dessiné sur le motif au sol, d'après la capture des boss fusionnés | En jeu |
+| Barrage fantomatique | Moment où chaque quart se dégage : le schéma suppose l'ouest libre avant la chute du sud, d'après la consigne du wiki | Une vidéo du combat |
+| Dernier boss | Le wiki donne le barrage au survivant quel qu'il soit, mais son nom et sa page ne citent que la Voix. Nom et forme chez la Griffe inconnus | Tuer la Voix en premier |
+| Places après la première téléportation | Tirées des consignes du wiki : Voix à l'ouest, Griffe au nord | Une vidéo ou un journal |
+| Charges de Rage | Rythme et bonus par charge | Journal de combat |
+| Coffres bonus (moins de 3 et 5 minutes) | Hardstuck et wiki espagnol ; le wiki anglais range ces coffres dans les récompenses d'avant le 3 février 2026. Non cités dans la fiche | Le minuteur en jeu |
+| Pylône de vigilance | Toujours présent ? Place dans l'arène | En jeu |
+| Frappe au marteau, Echappatoire | Les noms français de l'API viennent de skills de joueur (63222, 13074) | Journal de combat, client en français |
+| Mode défi | Le wiki n'en signale pas ; pas de confirmation officielle trouvée | Interface des raids en jeu |
+| Marqueurs, nombre d'anti-projectiles, skills cités | Propositions de la fiche. Rétroaction, Nuage de poison corrosif et Conversion sublime viennent de Hardstuck ; Mur de renvoi de l'API | Avis de l'escouade |
+
+Source inaccessible : dps.report (refusé par le réseau de l'environnement). Les `boss_ids` de `donnees.json` viennent de `SpeciesIDs.cs` d'Elite Insights : 22343 (Voix), 22481 (Griffe) et 22315 (boss fusionnés).
 
 ## Points où les sources divergent
 
 | Sujet | Valeurs | Choix de la fiche |
 |---|---|---|
-| [À RÉDIGER : sujet] | [À RÉDIGER : valeurs et sources] | [À RÉDIGER : choix] |
+| Première fusion | Quatrième attaque commune (page du combat, wiki) ; après quatre téléportations (pages des boss, wiki) ; vers 50 % de vie (wiki espagnol) ; sous 20 % (Hardstuck) | Quatrième attaque commune, sans seuil de vie |
+| Boss au nord après la deuxième téléportation | La Griffe (départ au sud) ou la Voix (départ au nord), sur la même page du wiki | Non affirmé |
+| Troisième coup de l'Embardée au marteau | Renversement (API, wiki) ; étourdissement (Hardstuck, wiki espagnol) | Renversement |
+| Cercles de l'Étreinte fantomatique | Orange (wiki) ; rouges (GuildJen) | Orange |
+| Départ | Sud ou nord (wiki) ; Voix en premier (GuildJen, Hardstuck, wiki espagnol) | Sud, nord signalé |
+| Écart entre les deux morts | Quelques secondes ou 5 % de vie au plus, deux secondes conseillées (wiki espagnol) ; « à peu près en même temps » (wiki, GuildJen) | Quelques secondes |
+| Points du succès On se calme | 10 (API, wiki) ; 5 (GuildJen) | 10 |
+| Nombre de heals | 2 à 3 (GuildJen) | 2, troisième signalé |
 
 ## Vocabulaire non officiel
 
 | Terme de la fiche | Sens | Nom officiel ou anglais |
 |---|---|---|
-| Voice of the Fallen | à traduire ou à expliquer | aucun nom français connu |
-| Arrows of the Fallen | à traduire ou à expliquer | aucun nom français connu |
-| Doubled Deluge | à traduire ou à expliquer | aucun nom français connu |
-| Ghostly Barrage | à traduire ou à expliquer | aucun nom français connu |
-| Groundpiercer | à traduire ou à expliquer | aucun nom français connu |
-| Claw of the Fallen | à traduire ou à expliquer | aucun nom français connu |
-| Flying Hammer | à traduire ou à expliquer | aucun nom français connu |
-| Groundshaker | à traduire ou à expliquer | aucun nom français connu |
-| The Voice and the Claw | à traduire ou à expliquer | aucun nom français connu |
-| Deadly Synergy | à traduire ou à expliquer | aucun nom français connu |
-| Voice of the Fallen and Claw of the Fallen | à traduire ou à expliquer | aucun nom français connu |
-| Tank | joueur que le boss suit | jargon courant |
+| Strike | combat court, pour 10 joueurs | « combat de raid » en jeu ; « mission d'attaque » avant février 2026 |
+| Flèches des déchus | salve de six flèches | Arrows of the Fallen |
+| Marteau volant | bond de la Griffe | Flying Hammer |
+| Echappatoire | bond en arrière de la Voix | Escape |
+| Frappe au marteau | coup au sol de la Griffe | Hammer Slam |
+| Secoue-sol | ligne dangereuse de la Griffe | Groundshaker |
+| Perce-sol | flèches qui étendent la ligne | Groundpiercer |
+| Double déluge | onde de choc depuis le centre | Doubled Deluge |
+| Synergie mortelle | attaque des boss fusionnés | Deadly Synergy |
+| Barrage fantomatique | quarts d'arène du dernier boss | Ghostly Barrage |
+| Rage | effet du survivant | Enraged |
+| Pylône de vigilance | objet qui donne des orbes d'essence | Pylon of Vigilance |
+| Power of Vigilance | effet à 30 charges d'essence | gardé en anglais, absent de l'API |
+| Anti-projectiles | joueur qui renvoie ou détruit les flèches | terme de la fiche |
 | Heal, soigneur | joueur chargé des soins | « healer » |
+| Power | dégâts de frappe | « strike damage » |
 | DPS | dégâts par seconde, ou joueur chargé des dégâts | jargon courant |
-| Enrage | limite de temps après laquelle le boss devient bien plus dangereux | jargon courant |
-| Aile | partie d'un raid | Chemin de raid |
+| Enrage | limite de temps, ici mortelle | jargon courant |
+| Tank | joueur que le boss suit | jargon courant |
