@@ -5,7 +5,7 @@ Les combats de groupe de Guild Wars 2 contre des boss, rangés en trois familles
 | Famille | Joueurs | En bref | Fiches |
 |---|---|---|---|
 | [Raids](#raids) | 10 | Huit ailes, où plusieurs rencontres s'enchaînent | Disponibles |
-| [Strikes](#strikes) | 10 | Un seul combat par mission | Six disponibles |
+| [Strikes](#strikes) | 10 | Un seul combat par mission | Sept disponibles |
 | [Convergences](#convergences) | Jusqu'à 50 | De grandes batailles en instance | À venir |
 
 **Dans le jeu, raids et strikes ne font plus qu'un.** Depuis le 3 février 2026, les strikes (« missions d'attaque » en français) s'appellent des combats de raid et partagent l'interface des raids. Cette page garde les deux familles séparées, car une aile et un combat isolé ne se préparent pas de la même façon.
@@ -29,7 +29,7 @@ Les ailes 1 à 3 forment un même raid, le Taillis abandonné (Forsaken Thicket)
 
 ## Strikes
 
-*Six fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md) et [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md). Le reste de la liste sert de plan pour la suite.*
+*Sept fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md) et [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md). Le reste de la liste sert de plan pour la suite.*
 
 ### Jeu de base
 
@@ -52,7 +52,7 @@ L'extension Path of Fire est exigée.
 | **[Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md)** | Boneskinner | Désosseur | Non | 19 novembre 2019 |
 | **[Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md)** | Whisper of Jormag | Murmure de Jormag | Non | 28 janvier 2020 |
 | **[Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md)** | Forging Steel | Forgeron ancestral | Oui (quatre défis au choix) | 17 mars 2020 |
-| **Guerre froide** | Cold War | Ministre du moral | Non | 26 mai 2020 |
+| **[Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md)** | Cold War | Varinia Sonnefoudre, ministre du moral | Non | 26 mai 2020 |
 
 ### End of Dragons
 
