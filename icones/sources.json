@@ -38,6 +38,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/artillery-strike.png": {
+  "type": "fichier",
+  "en": "Artillery Strike",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Artillery_Strike.png",
+  "demandes": [
+   "fichier:artillery strike.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/awakened-mending.png": {
   "type": "fichier",
   "en": "Awakened Mending",
@@ -89,6 +102,19 @@
    "fichier:binding roots.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/blessing-of-fire.png": {
+  "type": "fichier",
+  "en": "Blessing of Fire",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Blessing_of_Fire.png",
+  "demandes": [
+   "fichier:blessing of fire.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/blood-fueled.png": {
   "type": "fichier",
@@ -363,6 +389,32 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/electromagical-pulse-skill.png": {
+  "type": "fichier",
+  "en": "Electromagical Pulse (skill)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Electromagical_Pulse_(skill).png",
+  "demandes": [
+   "fichier:electromagical pulse (skill).png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/energy-defense.png": {
+  "type": "fichier",
+  "en": "Energy Defense",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Energy_Defense.png",
+  "demandes": [
+   "fichier:energy defense.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/envy-attunement.png": {
   "type": "fichier",
   "en": "Envy Attunement",
@@ -467,6 +519,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/flash-freeze-effect.png": {
+  "type": "fichier",
+  "en": "Flash Freeze (effect)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Flash_Freeze_(effect).png",
+  "demandes": [
+   "fichier:flash freeze (effect).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/floating-mine.png": {
   "type": "fichier",
   "en": "Floating Mine",
@@ -532,6 +597,32 @@
   ],
   "date": "2026-12-25"
  },
+ "divers/frigid-footfalls.png": {
+  "type": "fichier",
+  "en": "Frigid Footfalls",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Frigid_Footfalls.png",
+  "demandes": [
+   "fichier:frigid footfalls.png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/frigid-vortex-cold-war.png": {
+  "type": "fichier",
+  "en": "Frigid Vortex (Cold War)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Frigid_Vortex_(Cold_War).png",
+  "demandes": [
+   "fichier:frigid vortex (cold war).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/frostbite-bitterfrost-frontier.png": {
   "type": "fichier",
   "en": "Frostbite (Bitterfrost Frontier)",
@@ -542,6 +633,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Frostbite_(Bitterfrost_Frontier).png",
   "demandes": [
    "fichier:frostbite (bitterfrost frontier).png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/frozen-barrier.png": {
+  "type": "fichier",
+  "en": "Frozen Barrier",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Frozen_Barrier.png",
+  "demandes": [
+   "fichier:frozen barrier.png"
   ],
   "date": "2026-12-25"
  },
@@ -789,6 +893,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Launch.png",
   "demandes": [
    "fichier:launch.png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/lethal-coalescence-cold-war.png": {
+  "type": "fichier",
+  "en": "Lethal Coalescence (Cold War)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Lethal_Coalescence_(Cold_War).png",
+  "demandes": [
+   "fichier:lethal coalescence (cold war).png"
   ],
   "date": "2026-12-25"
  },
@@ -2540,6 +2657,32 @@
   ],
   "date": "2026-12-23"
  },
+ "effets/knockback.png": {
+  "type": "effet",
+  "en": "Knockback",
+  "fr": "Repoussement",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Knockback.png",
+  "demandes": [
+   "*:knockback"
+  ],
+  "date": "2026-12-25"
+ },
+ "effets/knockdown.png": {
+  "type": "effet",
+  "en": "Knockdown",
+  "fr": "Renversement",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Knockdown.png",
+  "demandes": [
+   "*:knockdown"
+  ],
+  "date": "2026-12-25"
+ },
  "effets/might.png": {
   "type": "effet",
   "en": "Might",
@@ -3476,16 +3619,16 @@
   "date": "2026-12-22"
  },
  "skills/monster-skill.png": {
-  "type": "skill",
+  "type": "fichier",
   "en": "Monster Skill",
   "fr": "",
   "id": null,
-  "nom": "api",
-  "source": "api",
-  "url": "https://render.guildwars2.com/file/1D55D34FB4EE20B1962E315245E40CA5E1042D0E/62248.png",
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Monster_Skill.png",
   "generique": true,
   "demandes": [],
-  "date": "2026-12-24"
+  "date": "2026-12-25"
  },
  "skills/pain-absorption.png": {
   "type": "skill",
