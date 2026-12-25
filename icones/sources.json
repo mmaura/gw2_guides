@@ -1156,6 +1156,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/power-of-resilience.png": {
+  "type": "fichier",
+  "en": "Power of Resilience",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Power_of_Resilience.png",
+  "demandes": [
+   "fichier:power of resilience.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/power-of-valor.png": {
   "type": "fichier",
   "en": "Power of Valor",
@@ -1507,6 +1520,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/spirit-nova.png": {
+  "type": "fichier",
+  "en": "Spirit Nova",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Spirit_Nova.png",
+  "demandes": [
+   "fichier:spirit nova.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/spirited-fusion.png": {
   "type": "fichier",
   "en": "Spirited Fusion",
@@ -1766,6 +1792,19 @@
    "fichier:unseen burden.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/unshakable.png": {
+  "type": "fichier",
+  "en": "Unshakable",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Unshakable.png",
+  "demandes": [
+   "fichier:unshakable.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/unstable-blood-magic.png": {
   "type": "fichier",
@@ -3292,6 +3331,19 @@
   ],
   "date": "2026-12-23"
  },
+ "skills/protective-solace.png": {
+  "type": "skill",
+  "en": "Protective Solace",
+  "fr": "Réconfort protecteur",
+  "id": 26821,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/D5B16367CFE84826CCC80E92EE785F202AE9F200/1013017.png",
+  "demandes": [
+   "skill:protective solace"
+  ],
+  "date": "2026-12-25"
+ },
  "skills/purging-flames-9187.png": {
   "type": "skill",
   "en": "Purging Flames",
@@ -3317,6 +3369,19 @@
    "skill:29968"
   ],
   "date": "2026-12-23"
+ },
+ "skills/rebound.png": {
+  "type": "skill",
+  "en": "\"Rebound!\"",
+  "fr": "\"Reprenez-vous !\"",
+  "id": 29968,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/7B1B6E07A10B0FE8CED391354390EE993F51C3F7/1029984.png",
+  "demandes": [
+   "skill:rebound!"
+  ],
+  "date": "2026-12-25"
  },
  "skills/renewed-focus-9154.png": {
   "type": "skill",
@@ -3395,6 +3460,19 @@
    "skill:13002"
   ],
   "date": "2026-12-22"
+ },
+ "skills/shadowstep.png": {
+  "type": "skill",
+  "en": "Shadowstep",
+  "fr": "Foulée de l'ombre",
+  "id": 13002,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/09C411D598E942F21FD64D1353B3725DFDFEF5CF/103286.png",
+  "demandes": [
+   "skill:shadowstep"
+  ],
+  "date": "2026-12-25"
  },
  "skills/shake-it-off-14372.png": {
   "type": "skill",
@@ -3499,6 +3577,19 @@
    "skill:10620"
   ],
   "date": "2026-12-23"
+ },
+ "skills/spectral-grasp.png": {
+  "type": "skill",
+  "en": "Spectral Grasp",
+  "fr": "Étreinte spectrale",
+  "id": 10620,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/D0B194BE68DB7E3AA4029490D1B2087709CA7864/103568.png",
+  "demandes": [
+   "skill:spectral grasp"
+  ],
+  "date": "2026-12-25"
  },
  "skills/spirit-of-nature.png": {
   "type": "skill",
@@ -4249,5 +4340,18 @@
    "trait:778"
   ],
   "date": "2026-12-23"
+ },
+ "traits/transfusion.png": {
+  "type": "trait",
+  "en": "Transfusion",
+  "fr": "Transfusion",
+  "id": 778,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/7732E03BF4E6CD02BAFF0DDC04780A6F177549CE/1012542.png",
+  "demandes": [
+   "trait:transfusion"
+  ],
+  "date": "2026-12-25"
  }
 }

@@ -1,0 +1,12 @@
+{
+  "nom_en": "Boneskinner",
+  "boss_ids": [22521],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 5040, "nom": "Désosseur légendaire" },
+    { "id": 5099, "nom": "Chasse sans accroc" },
+    { "id": 5094, "nom": "Lumière vacillante" },
+    { "id": 5095, "nom": "Protecteur de la lumière" }
+  ],
+  "verifie_le": "2026-12-25"
+}
