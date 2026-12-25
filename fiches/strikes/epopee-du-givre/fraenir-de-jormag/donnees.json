@@ -1,0 +1,12 @@
+{
+  "nom_en": "Fraenir of Jormag",
+  "boss_ids": [22492, 22436],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 5019, "nom": "Grand chamane légendaire" },
+    { "id": 5145, "nom": "Élégie élémentaire" },
+    { "id": 5125, "nom": "Fraenir inoffensif" },
+    { "id": 5137, "nom": "Grande victoire contre le grand chamane" }
+  ],
+  "verifie_le": "2026-12-25"
+}
