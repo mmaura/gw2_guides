@@ -136,12 +136,17 @@ PLAN_FRACTALE = {
 # dans fiches/strikes/<extension>/ : (page du wiki, dossier de l'extension, guide GuildJen, catégorie de succès de l'API).
 STRIKES = {
     "col-des-cimefroides": ("Shiverpeaks Pass", "epopee-du-givre", "shiverpeaks-pass-raid-guide", "Prologue: Bound by Blood"),
+    "voix-et-griffe-des-dechus": ("Voice of the Fallen and Claw of the Fallen", "epopee-du-givre",
+                                  "voice-of-the-fallen-and-claw-of-the-fallen-raid-guide", "Shadow in the Ice"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
 BOSS += [
     ("col-des-cimefroides", "Legendary Icebrood Construct", ["Legendary Icebrood Construct"], "Legendary Icebrood Construct",
      "Jumping puzzle", ["Col des Cimefroides", "Shiverpeaks Pass", "Sentinelle couvegivre", "Icebrood Construct"]),
+    ("voix-et-griffe-des-dechus", "Voice of the Fallen and Claw of the Fallen",
+     ["Voice of the Fallen", "Claw of the Fallen", "The Voice and the Claw"], "Claw of the Fallen and Voice of the Fallen",
+     None, ["Voix et Griffe des déchus", "Voix des déchus", "Griffe des déchus", "Voice and Claw"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
