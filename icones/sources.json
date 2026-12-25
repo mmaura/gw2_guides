@@ -337,6 +337,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/debilitating-void.png": {
+  "type": "fichier",
+  "en": "Debilitating Void",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Debilitating_Void.png",
+  "demandes": [
+   "fichier:debilitating void.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/defensive-inspiration.png": {
   "type": "fichier",
   "en": "Defensive Inspiration",
@@ -375,6 +388,19 @@
    "fichier:despair attunement.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/devouring-void-prototype-xj-1.png": {
+  "type": "fichier",
+  "en": "Devouring Void (Prototype XJ-1)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Devouring_Void_(Prototype_XJ-1).png",
+  "demandes": [
+   "fichier:devouring void (prototype xj-1).png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/diminished.png": {
   "type": "fichier",
@@ -688,6 +714,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/gift-of-true-sight.png": {
+  "type": "fichier",
+  "en": "Gift of True Sight",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Gift_of_True_Sight.png",
+  "demandes": [
+   "fichier:gift of true sight.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/gluttony-attunement.png": {
   "type": "fichier",
   "en": "Gluttony Attunement",
@@ -700,6 +739,19 @@
    "fichier:gluttony attunement.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/golem-powered-shielding.png": {
+  "type": "fichier",
+  "en": "Golem-Powered Shielding",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Golem-Powered_Shielding.png",
+  "demandes": [
+   "fichier:golem-powered shielding.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/grasp-of-joko-effect.png": {
   "type": "fichier",
@@ -752,6 +804,19 @@
    "fichier:guilt exploitation.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/hallucinations.png": {
+  "type": "fichier",
+  "en": "Hallucinations",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Hallucinations.png",
+  "demandes": [
+   "fichier:hallucinations.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/harpoon-tt6-b-devourer.png": {
   "type": "fichier",
@@ -1481,6 +1546,19 @@
   ],
   "date": "2026-12-25"
  },
+ "divers/power-of-the-void-overhead-icon.png": {
+  "type": "fichier",
+  "en": "Power of the Void (overhead icon)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Power_of_the_Void_(overhead_icon).png",
+  "demandes": [
+   "fichier:power of the void (overhead icon).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/power-of-valor.png": {
   "type": "fichier",
   "en": "Power of Valor",
@@ -1910,6 +1988,19 @@
   ],
   "date": "2026-12-25"
  },
+ "divers/summon-d-series-golem.png": {
+  "type": "fichier",
+  "en": "Summon D-Series Golem",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Summon_D-Series_Golem.png",
+  "demandes": [
+   "fichier:summon d-series golem.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/summon-healing-spring.png": {
   "type": "fichier",
   "en": "Summon Healing Spring",
@@ -2102,6 +2193,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Unbound_Blizzard.png",
   "demandes": [
    "fichier:unbound blizzard.png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/unbound-death-pool.png": {
+  "type": "fichier",
+  "en": "Unbound Death Pool",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Unbound_Death_Pool.png",
+  "demandes": [
+   "fichier:unbound death pool.png"
   ],
   "date": "2026-12-25"
  },
@@ -2934,6 +3038,19 @@
    "effet:stability"
   ],
   "date": "2026-12-22"
+ },
+ "effets/stun.png": {
+  "type": "effet",
+  "en": "Stun",
+  "fr": "Étourdissement",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/1999B9DB355005D2DD19F66DFFBAA6D466057508/522727.png",
+  "demandes": [
+   "*:stun"
+  ],
+  "date": "2026-12-25"
  },
  "effets/sulfuric-acid.png": {
   "type": "effet",
@@ -4819,6 +4936,7 @@
   "source": "api",
   "url": "https://render.guildwars2.com/file/7732E03BF4E6CD02BAFF0DDC04780A6F177549CE/1012542.png",
   "demandes": [
+   "*:transfusion",
    "trait:transfusion"
   ],
   "date": "2026-12-25"
