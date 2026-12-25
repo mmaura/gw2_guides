@@ -441,6 +441,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/frostbite-bitterfrost-frontier.png": {
+  "type": "fichier",
+  "en": "Frostbite (Bitterfrost Frontier)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Frostbite_(Bitterfrost_Frontier).png",
+  "demandes": [
+   "fichier:frostbite (bitterfrost frontier).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/frozen-burst.png": {
   "type": "fichier",
   "en": "Frozen Burst",
@@ -1078,6 +1091,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/night-terror.png": {
+  "type": "fichier",
+  "en": "Night Terror",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Night_Terror.png",
+  "demandes": [
+   "fichier:night terror.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/nuhoch-stealth-detection.png": {
   "type": "fichier",
   "en": "Nuhoch Stealth Detection",
@@ -1129,6 +1155,19 @@
    "fichier:playback mode.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/power-of-valor.png": {
+  "type": "fichier",
+  "en": "Power of Valor",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Power_of_Valor.png",
+  "demandes": [
+   "fichier:power of valor.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/power-of-vigilance.png": {
   "type": "fichier",
@@ -1663,6 +1702,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/unbound-blizzard.png": {
+  "type": "fichier",
+  "en": "Unbound Blizzard",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Unbound_Blizzard.png",
+  "demandes": [
+   "fichier:unbound blizzard.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/unnatural-signet.png": {
   "type": "fichier",
   "en": "Unnatural Signet",
@@ -1844,6 +1896,19 @@
    "fichier:water attunement.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/water-fist.png": {
+  "type": "fichier",
+  "en": "Water Fist",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Water_Fist.png",
+  "demandes": [
+   "fichier:water fist.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/waterlogged.png": {
   "type": "fichier",
