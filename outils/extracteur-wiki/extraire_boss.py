@@ -139,6 +139,7 @@ STRIKES = {
     "voix-et-griffe-des-dechus": ("Voice of the Fallen and Claw of the Fallen", "epopee-du-givre",
                                   "voice-of-the-fallen-and-claw-of-the-fallen-raid-guide", "Shadow in the Ice"),
     "fraenir-de-jormag": ("Fraenir of Jormag", "epopee-du-givre", "fraenir-of-jormag-raid-guide", "Whisper in the Dark"),
+    "desosseur": ("Boneskinner", "epopee-du-givre", "boneskinner-raid-guide", "Whisper in the Dark"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -151,6 +152,7 @@ BOSS += [
     ("fraenir-de-jormag", "Fraenir of Jormag",
      ["Fraenir of Jormag (NPC)", "Icebrood Construct (Sanctum Arena)"], "Fraenir of Jormag",
      None, ["Fraenir de Jormag", "Fraenir"]),
+    ("desosseur", "Boneskinner", ["Boneskinner (legendary)"], "Boneskinner", None, ["Désosseur"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
