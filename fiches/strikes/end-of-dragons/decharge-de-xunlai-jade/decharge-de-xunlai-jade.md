@@ -102,7 +102,7 @@ Les attaques d'Ankka n'ont pas d'icône propre. Tailles et durées tirées d'Eli
 
 **PV et barres de défiance** : Rancœur réanimée\* 236k PV, barre de 800 ; Malveillance réanimée\* 38,5k PV, sans barre.
 
-**Barre d'Ankka** : elle s'ouvre après une Étreinte de la mort. La briser <img src="../../../../icones/effets/stun.png" alt="Étourdissement" width="24"> étourdit Ankka, lui donne <img src="../../../../icones/effets/exposed.png" alt="Exposé" width="24"> Exposé\* (elle subit plus de dégâts) et annule l'attaque en cours. L'ignorer ne coûte rien, mais les contrôles sont rares : garder ceux du Rituel.
+**Barre d'Ankka** : elle s'ouvre après une Étreinte de la mort. La briser <img src="../../../../icones/effets/stun.png" alt="Étourdissement" width="24"> étourdit Ankka, lui donne <img src="../../../../icones/effets/exposed.png" alt="Exposé" width="24"> Exposé\* pendant 10 s (10 % de dégâts de frappe et 20 % de dégâts par altération en plus) et annule l'attaque en cours. L'ignorer ne coûte rien, mais les contrôles sont rares : garder ceux du Rituel.
 
 ## Déroulé par phase
 
@@ -180,7 +180,7 @@ L'ordre des attaques vient du wiki. Hardstuck en donne un autre, plus ancien ; l
 | **Horreur avide** | un champ | chaque champ en lance trois petits |
 | **Tirs d'embaumement** | une charge d'Empoisonnement | des charges à chaque balle |
 | **Kraits et liche** | dégâts qui montent | à terre au premier contact |
-| **Quaggans** | rayon 300 | cinq explosions, rayon 450 : à terre au premier contact, mais elles n'achèvent pas un joueur déjà à terre |
+| **Quaggans** | rayon 300 | cinq explosions, rayon 450, après 5,6 s : à terre au premier contact, mais elles n'achèvent pas un joueur déjà à terre |
 | **Étreinte** | trois cercles à la suite dès 40 % | dès 75 % |
 | **Pouvoir du Vide** | 60 s | permanent ; les charges de la phase 2 partent à 40 % |
 | **Rancœurs** | barre de 800 | barre de 2k |
@@ -203,6 +203,7 @@ L'ordre des attaques vient du wiki. Hardstuck en donne un autre, plus ancien ; l
 - **S'installer à l'est.** C'est le dernier prisme attaqué, et les kraits, qui vont du sud vers le nord, y laissent la place de s'écarter. Attirer Ankka contre ce sanctuaire et serrer le groupe : son salto la garde dans la zone.
 - **Mains de la mort** : trois bords, trois cercles séparés. Partir dès que l'écran jaunit, puis revenir au sanctuaire avant la fin des 10 s. Ne pas trop approcher du mur : le jeu y repousse les joueurs vers l'intérieur.
 - **Quaggans** : marcher tous ensemble, en cercle large et lent autour d'Ankka. Les explosions tombent derrière le groupe.
+- **Balles d'Ankka** : selon GuildJen, elles visent le joueur le plus loin d'elle. Un volontaire un peu à l'écart les détourne du groupe, avec de quoi retirer ses altérations.
 - **Liche** : elle naît dans un des quatre coins. Coin proche, sa cible part aussitôt ; coin éloigné, elle peut souvent attendre.
 - **Allonges** : les tuer ou briser leur barre dès qu'elles sortent, sinon elles s'accumulent.
 - **Rituel sous 40 %** : les Rancœurs d'abord, avec les soigneurs et leurs contrôles, pendant que le reste s'occupe de l'Antipathie. Un ou deux prismes suffisent pour finir ; trois charges permanentes de Pouvoir du Vide mènent à l'enrage.

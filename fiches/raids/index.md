@@ -5,7 +5,7 @@ Les combats de groupe de Guild Wars 2 contre des boss, rangés en trois familles
 | Famille | Joueurs | En bref | Fiches |
 |---|---|---|---|
 | [Raids](#raids) | 10 | Huit ailes, où plusieurs rencontres s'enchaînent | Disponibles |
-| [Strikes](#strikes) | 10 | Un seul combat par mission | Huit disponibles |
+| [Strikes](#strikes) | 10 | Un seul combat par mission | Neuf disponibles |
 | [Convergences](#convergences) | Jusqu'à 50 | De grandes batailles en instance | À venir |
 
 **Dans le jeu, raids et strikes ne font plus qu'un.** Depuis le 3 février 2026, les strikes (« missions d'attaque » en français) s'appellent des combats de raid et partagent l'interface des raids. Cette page garde les deux familles séparées, car une aile et un combat isolé ne se préparent pas de la même façon.
@@ -29,7 +29,7 @@ Les ailes 1 à 3 forment un même raid, le Taillis abandonné (Forsaken Thicket)
 
 ## Strikes
 
-*Huit fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md), [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md) et [Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md). Le reste de la liste sert de plan pour la suite.*
+*Neuf fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md), [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md), [Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md) et [Décharge de Xunlai Jade](../strikes/end-of-dragons/decharge-de-xunlai-jade/decharge-de-xunlai-jade.md). Le reste de la liste sert de plan pour la suite.*
 
 ### Jeu de base
 
@@ -61,7 +61,7 @@ L'extension End of Dragons est exigée.
 | Combat | Nom anglais | Boss | Mode défi | Sortie |
 |---|---|---|---|---|
 | **[Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md)** | Aetherblade Hideout | Mai Trin, Écho de Scarlet Briar\* | Oui | 28 février 2022 |
-| **Décharge de Xunlai Jade** | Xunlai Jade Junkyard | Ankka | Oui | 28 février 2022 |
+| **[Décharge de Xunlai Jade](../strikes/end-of-dragons/decharge-de-xunlai-jade/decharge-de-xunlai-jade.md)** | Xunlai Jade Junkyard | Ankka | Oui | 28 février 2022 |
 | **Belvédère de Kaineng** | Kaineng Overlook | Ministre Li et ses lieutenants | Oui | 28 février 2022 |
 | **Temple des moissons** | Harvest Temple | Amalgame du Vide\* (The Dragonvoid) | Oui | 28 février 2022 |
 
