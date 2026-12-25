@@ -1,0 +1,32 @@
+{
+  "nom_en": "Forging Steel",
+  "boss_ids": null,
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 5178, "nom": "Acier forgé" },
+    { "id": 5214, "nom": "Bras droit du centurion" },
+    { "id": 5182, "nom": "Montée en grade" },
+    { "id": 5202, "nom": "Défi de mission : Escorte de tank" },
+    { "id": 5230, "nom": "Défi de mission : Ennemis puissants" },
+    { "id": 5228, "nom": "Défi de mission : Boss final" },
+    { "id": 5217, "nom": "Défi de mission : Horde d'ennemis" },
+    { "id": 5223, "nom": "Défi de mission : Aspirant du Khan-Ur" },
+    { "id": 5205, "nom": "Attaque alpha" },
+    { "id": 5222, "nom": "Spécialiste de l'artillerie" },
+    { "id": 5227, "nom": "Apprenti de l'ingénieur" },
+    { "id": 5200, "nom": "Maintenance d'urgence" },
+    { "id": 5191, "nom": "Approvisionnement" },
+    { "id": 5236, "nom": "Extinction des esclavagistes" },
+    { "id": 5212, "nom": "Guetteur" },
+    { "id": 5225, "nom": "Médecine de terrain" },
+    { "id": 5189, "nom": "Rival d'acier" },
+    { "id": 5234, "nom": "Tombés du Sommet" },
+    { "id": 5197, "nom": "Moment de détente" },
+    { "id": 5985, "nom": "Retour dans la Forge de l'acier" },
+    { "id": 5937, "nom": "Intervention locale : Forge de l'acier" },
+    { "id": 5974, "nom": "Moissonneur : Forge de l'acier" },
+    { "id": 6016, "nom": "Mineur : Forge de l'acier" },
+    { "id": 5987, "nom": "Gestion forestière : Forge de l'acier" }
+  ],
+  "verifie_le": "2026-12-25"
+}
