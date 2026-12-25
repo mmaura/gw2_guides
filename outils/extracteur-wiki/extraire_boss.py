@@ -145,6 +145,7 @@ STRIKES = {
     "forge-de-l-acier": ("Forging Steel", "epopee-du-givre", "visions-of-the-past-steel-and-fire-achievements-guide",
                          "Visions of the Past: Steel and Fire"),
     "guerre-froide": ("Cold War", "epopee-du-givre", "cold-war-raid-guide", "No Quarter"),
+    "cachette-des-etherlames": ("Aetherblade Hideout", "end-of-dragons", "aetherblade-hideout-raid-guide", "End of Dragons"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -164,6 +165,8 @@ BOSS += [
      ["Forge de l'acier", "Forging Steel", "Forgeron ancestral"]),
     ("guerre-froide", "Varinia Stormsounder", ["Varinia Stormsounder"], "Varinia Stormsounder", "Wave defense",
      ["Guerre froide", "Cold War", "Ministre du moral", "Minister of Morale"]),
+    ("cachette-des-etherlames", "Captain Mai Trin", ["Captain Mai Trin", "Echo of Scarlet Briar", "Scarlet Phantom (elite)"],
+     "Captain Mai Trin", None, ["Cachette des Étherlames", "Aetherblade Hideout", "Mai Trin", "Écho de Scarlet Briar"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
