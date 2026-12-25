@@ -1,6 +1,6 @@
 # Tyran éternel\* (The Eternal Tyrant)
 
-Boss unique de la fractale du trône solitaire (Solitary Throne Fractal), niveau 94. Fiche écrite pour le mode défi (CM), à jour au 24 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Boss unique de la fractale du trône solitaire (Solitary Throne Fractal), niveau 94. Fiche écrite pour le mode défi (CM), à jour au 25 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
 
 > **Fiche incomplète par manque de sources.** Ce mode défi date du 29 septembre 2026 et aucun guide consulté ne le détaille. Les attaques communes avec le mode normal sont bien décrites ; celles de la construction de Galdra, propre au mode défi, ne le sont presque pas. Tout ce qui est déduit est signalé.
 
@@ -16,7 +16,7 @@ Boss unique de la fractale du trône solitaire (Solitary Throne Fractal), niveau
 | **Points de vie** | non publiés en CM ; 12,66M en mode normal au palier 4, et au moins 1M de plus en CM (seuil de détection d'Elite Insights) |
 | **Limite de temps** | aucune signalée par les sources |
 | **Barre de défiance** | aucune signalée pour le Tyran ; la construction de Galdra et les lutins du givre en ont une, de valeur inconnue |
-| **Cible du boss** | variable : il vise les joueurs, plus les familiers ni les serviteurs avec le Champ de gravité |
+| **Cible du boss** | variable. Selon Hardstuck, en mode normal, plusieurs attaques visent le joueur au sol qui a le plus de Robustesse ; la mise à jour du 29 septembre 2026 a varié les cibles, sans dire si cette règle tient encore. Le Champ de gravité ne vise plus les familiers ni les serviteurs |
 | **Phases** | 3, séparées par une phase d'élémentaires à 70 % et une autre à 40 %, puis une courte fin à 1 % |
 | **Résistance à l'agonie conseillée** | 139 |
 
@@ -55,6 +55,7 @@ Skills utiles :
 - **Stabilité** : <img src="../../../../icones/skills/stand-your-ground-9153.png" alt="« Tenez bon ! »" width="24"> « Tenez bon ! » (Gardien), <img src="../../../../icones/skills/inspiring-reinforcement-28516.png" alt="Renforcement mobilisateur" width="24"> Renforcement mobilisateur (Revenant).
 - **Contrôle** : <img src="../../../../icones/skills/spectral-grasp-10620.png" alt="Étreinte spectrale" width="24"> Étreinte spectrale (Nécromant).
 - **Purge** : <img src="../../../../icones/skills/purging-flames-9187.png" alt="Flammes purificatrices" width="24"> Flammes purificatrices (Gardien).
+- **Secours contre l'Impact céleste**, si l'on manque son champ (Hardstuck, mode normal, non vérifié en CM) : <img src="../../../../icones/skills/distortion-10192.png" alt="Distorsion" width="24"> Distorsion (Envoûteur), pour soi ; <img src="../../../../icones/skills/rebound-29968.png" alt="« Reprenez-vous ! »" width="24"> « Reprenez-vous ! » (Cataclyste) et <img src="../../../../icones/skills/we-will-never-yield-76562.png" alt="« Nous ne capitulerons jamais ! »" width="24"> « Nous ne capitulerons jamais ! » (Parangon), pour les alliés proches.
 
 ## Préparation
 
@@ -65,7 +66,7 @@ Skills utiles :
   - <img src="../../../../icones/divers/mistlock-instability-sugar-rush.png" alt="Montée de glucose" width="24"> **Montée de glucose** : elle accélère les ennemis jusqu'au rang élite. S'attendre à des élémentaires plus rapides.
   - <img src="../../../../icones/divers/mistlock-instability-hamstrung.png" alt="Coupe-jarret" width="24"> **Coupe-jarret** : un joueur bas en PV est lent et peut manquer son champ. Se soigner avant la fin de l'Impact.
   - <img src="../../../../icones/divers/mistlock-instability-fractal-vindicators.png" alt="Justicier des Fractales" width="24"> **Justicier des Fractales** : un joueur à terre pendant les élémentaires coûte très cher. Tuer le justicier tout de suite.
-- **Avant le combat** : une <img src="../../../../icones/divers/mistlock-singularity.png" alt="Singularité de Gardebrume" width="24"> singularité de Gardebrume recharge les skills ; sa place exacte n'est pas décrite. Répartir déjà les quatre secteurs, par point cardinal.
+- **Avant le combat** : une <img src="../../../../icones/divers/mistlock-singularity.png" alt="Singularité de Gardebrume" width="24"> singularité de Gardebrume recharge les skills ; sa place exacte n'est pas décrite. Répartir déjà les quatre secteurs, par point cardinal. Comparer aussi la Robustesse de chacun : le joueur qui en a le plus peut être visé plus souvent.
 
 # Trash / préliminaires
 
@@ -91,7 +92,7 @@ L'ordre est toujours le même :
 | **Estrade de glace** | <img src="../../../../icones/skills/storm-summoning.png" alt="Invocation de tempête" width="24"> **Invocation de tempête** (Storm Summoning) | Zone de rayon 180 pendant 3 s, puis arrivée d'un lutin. | Sortir de la zone. |
 | **Lutin du givre** (Rime Sprite) | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="24"> **Vents glaciaux** (Frigid Winds) | <img src="images/capture-lutin-du-givre.jpg" alt="Lutin du givre : petite tornade de neige" width="120"><br>Il suit un joueur marqué (<img src="../../../../icones/effets/fixated.png" alt="Fixé" width="24"> Fixé pendant 30 s) et emprisonne ceux qui l'approchent à moins de 300. <img src="../../../../icones/effets/bleeding.png" alt="Saignement" width="24"> Saignement et <img src="../../../../icones/effets/chilled.png" alt="Givré" width="24"> Givre chaque seconde. | Joueur marqué : l'emmener à l'écart. Les autres : contrôle seulement, les dégâts sont sans effet. Pris dedans : utiliser le skill reçu, toutes les 3 s. |
 | **Élémentaire des marées\* champion** (Champion Tide Elemental) | Vagues (Endless Tide) | Quatre vagues, devant, derrière et sur les côtés : gros dégâts, recul et <img src="../../../../icones/effets/chilled.png" alt="Givré" width="24"> Givre. Sa barre de défiance s'ouvre à ce moment. | Briser la barre, ou se placer entre deux vagues. |
-| **Estrade de terre** | **Éclats de jade\*** (Jade Shards) | <img src="images/signal-anneaux-jade.jpg" alt="Schéma : anneaux qui partent du centre" width="170"><br>Cinq anneaux, un par seconde, de plus en plus larges. | <img src="../../../../icones/effets/stability.png" alt="Stabilité" width="24"> Stabilité pour ne pas bouger, sinon <img src="../../../../icones/effets/aegis.png" alt="Égide" width="24"> Égide ou esquive vers l'anneau. |
+| **Estrade de terre** | **Éclats de jade\*** (Jade Shards) | <img src="images/signal-anneaux-jade.jpg" alt="Schéma : anneaux qui partent du centre" width="170"><br>Cinq anneaux, un par seconde, de plus en plus larges : dégâts, recul et <img src="../../../../icones/effets/bleeding.png" alt="Saignement" width="24"> Saignement. | <img src="../../../../icones/effets/stability.png" alt="Stabilité" width="24"> Stabilité pour ne pas bouger, sinon <img src="../../../../icones/effets/aegis.png" alt="Égide" width="24"> Égide ou esquive vers l'anneau. |
 | **Élémentaire de terre déchaîné\* champion** (Champion Rampaging Earth Elemental) | Bouclier réfléchissant | Il renvoie les projectiles pendant 5 s. | À distance : arrêter de tirer, puis tout dépenser quand le bouclier tombe. |
 | **Estrade d'air** | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="24"> **Éclair foudroyant** (Lightning Strike) | <img src="images/signal-eclair.jpg" alt="Schéma : cercle sur un joueur, puis éclair" width="170"><br>Cercle de rayon 180 autour d'un joueur pendant 2 s : dégâts, <img src="../../../../icones/effets/daze.png" alt="Stupeur" width="24"> Stupeur et perte d'avantages. | S'écarter du groupe, esquiver quand le cercle est plein. <img src="../../../../icones/effets/aegis.png" alt="Égide" width="24"> Égide marche ; la Stabilité risque d'être retirée par le coup. |
 | **Petits élémentaires d'air** | Charge | Le joueur touché est projeté et met longtemps à redescendre. | Les tuer en premier. |
@@ -100,7 +101,8 @@ L'ordre est toujours le même :
 
 1. Regarder d'abord le danger de l'estrade, ensuite les ennemis : tuer près du centre sur l'estrade de feu, écarter les lutins sur celle de glace.
 2. Repérer la **construction de Galdra** dès la première estrade. Lui réserver du contrôle et noter ce que fait sa nouvelle attaque : elle les a toutes les quatre contre le boss.
-3. Prendre le portail, puis faire de même sur l'estrade suivante. Après l'estrade d'air, rejoindre celle du centre.
+3. Sur l'estrade de feu, les ennemis arrivent en trois vagues et infligent surtout <img src="../../../../icones/effets/burning.png" alt="Brûlure" width="24"> Brûlure (Hardstuck, mode normal) : garder de la purge.
+4. Prendre le portail, puis faire de même sur l'estrade suivante. Après l'estrade d'air, rejoindre celle du centre.
 
 # Boss
 
@@ -121,7 +123,7 @@ L'API ne donne pas d'icône propre à la plupart de ces skills : l'icône géné
 | Icône | Skill | Effet | Signal visuel | Réaction |
 |---|---|---|---|---|
 | | **Tout le combat** | | | |
-| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Explosion cosmique\*** (Cosmic Blast) | Orbe à tête chercheuse qui projette le joueur touché dans les airs, en faible gravité. | <img src="images/signal-explosion-cosmique.jpg" alt="Schéma : orbe blanc vers un joueur" width="170"><br>Orbe blanc ; le bord de l'écran du joueur visé s'anime. | Bloquer, renvoyer ou détruire l'orbe. Sinon, s'éloigner assez longtemps ou esquiver. |
+| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Explosion cosmique\*** (Cosmic Blast) | Orbe à tête chercheuse qui projette le joueur touché dans les airs, en faible gravité. Il peut toucher un autre joueur que sa cible. | <img src="images/signal-explosion-cosmique.jpg" alt="Schéma : orbe blanc vers un joueur" width="170"><br>Orbe blanc ; le bord de l'écran du joueur visé s'anime. | Bloquer, renvoyer ou détruire l'orbe. Sinon, s'éloigner assez longtemps ou esquiver. |
 | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Champ de gravité\*** (Gravity Field) | Zone de rayon 450, encore là 2 min plus tard. Elle attire en spirale et blesse, avec <img src="../../../../icones/effets/slow.png" alt="Lent" width="24"> Lenteur, 3 charges de <img src="../../../../icones/effets/torment.png" alt="Tourment" width="24"> Tourment et de la <img src="../../../../icones/effets/confusion.png" alt="Confusion" width="24"> Confusion. | <img src="images/signal-champ-gravite.jpg" alt="Schéma : grand cercle rouge autour d’un joueur" width="170"><br>Grand cercle rouge sur le joueur pendant 6 s. | Marqué : partir vers le bord et attendre la pose, puis en sortir. Les autres : ne pas suivre. |
 | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Barrage astral\*** (Astral Barrage) | Pluie de petites zones sur les joueurs : 3 charges de <img src="../../../../icones/effets/vulnerability.png" alt="Vulnérabilité" width="24"> Vulnérabilité (8 s) et <img src="../../../../icones/effets/blinded.png" alt="Aveugle" width="24"> Aveuglement (3 s). | <img src="images/signal-barrage-astral.jpg" alt="Schéma : petits cercles orange" width="170"><br>Cercles de rayon 100, environ 1,5 s. | Marcher hors des cercles. |
 | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Vague cosmique\*** (Cosmic Wave) | Il se téléporte à une certaine distance d'un joueur, puis frappe devant lui : dégâts, <img src="../../../../icones/effets/slow.png" alt="Lent" width="24"> Lenteur (5 s) et 3 charges de <img src="../../../../icones/effets/torment.png" alt="Tourment" width="24"> Tourment. | <img src="images/signal-vague-cosmique.jpg" alt="Schéma : cône devant le Tyran" width="170"><br>Cône de 45°, long de 600, visible 2 s. | Sortir du cône par le côté. |
@@ -129,7 +131,7 @@ L'API ne donne pas d'icône propre à la plupart de ces skills : l'icône géné
 | | **À partir de 70 %** | | | |
 | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Pulsation astrale\*** (Astral Pulse) | Faisceau d'orbes qui tourne autour du boss. Il continue pendant les élémentaires de 40 %. | <img src="images/signal-pulsation-astrale.jpg" alt="Schéma : ligne d’orbes qui tourne autour du boss" width="170"> | Traverser avec une esquive ou <img src="../../../../icones/effets/aegis.png" alt="Égide" width="24"> Égide. Les soins suffisent aussi à compenser les coups. |
 | | **À 70 %, 40 % et 1 %** | | | |
-| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Impact céleste\*** (Celestial Impact) | Mort immédiate au sol, sur toute l'estrade. | <img src="images/signal-impact-celeste.jpg" alt="Schéma : joueur en l’air au-dessus d’un champ clair" width="170"><br>Préparation de 43 s à 70 % et 40 %, de 6 s à 1 %. Un message annonce qu'il faut s'envoler. | Entrer dans un champ de faible gravité environ 1 s après la disparition du message. |
+| <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Impact céleste\*** (Celestial Impact) | Mort immédiate au sol, sur toute l'estrade. | <img src="images/signal-impact-celeste.jpg" alt="Schéma : joueur en l’air au-dessus d’un champ clair" width="170"><br>Préparation de 43 s à 70 % et 40 %, de 6 s à 1 %. Un message annonce qu'il faut s'envoler. | Entrer dans un champ de faible gravité environ 1 s après la disparition du message. En secours : skills cités dans les [rôles spécifiques](#rôles-spécifiques). |
 | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Autodestruction\*** (Self-Destruct) | Un élémentaire qui atteint le centre blesse fortement tous les joueurs, où qu'ils soient. Il laisse un champ de faible gravité. | Élémentaires qui avancent vers le Tyran. | Les tuer avant, ou soigner. |
 | <img src="../../../../icones/skills/monster-skill.png" alt="icône générique des skills de monstre" width="32"> | **Énergie explosive\*** (Exploding Energy) | Un élémentaire tué blesse un peu autour de lui. Il laisse aussi un champ, qui dure environ 10 s et ne projette qu'après 3 s au moins. | Disque clair au sol. | S'écarter, puis garder le champ pour l'Impact. |
 | | **Dangers des estrades, dès la phase 1** | | | |
@@ -153,7 +155,7 @@ La **construction** ignore tous les dégâts sauf ceux faits à sa barre de déf
 
 ![Schéma en deux temps : un DPS par secteur arrête les élémentaires, puis chacun entre dans un champ de faible gravité](images/schema-elementaires.jpg)
 
-- Le Tyran est au centre, invulnérable, pendant environ 43 s. Braises, élémentaires de glace, élémentaires de terre et étincelles\* arrivent du bord.
+- Le Tyran est au centre, invulnérable, pendant environ 43 s. Braises, élémentaires de glace, élémentaires de terre et étincelles\* arrivent du bord, par le nord, l'est, le sud et l'ouest.
 - **Deux façons de jouer** :
   - *Se répartir* : un DPS par secteur, le soigneur au milieu. C'est la seule façon d'obtenir le succès Gardien de but, et la plus sûre sans soigneur.
   - *Rester groupés au centre* : tuer ce qui arrive et soigner les explosions. GuildJen juge cette façon plus simple, en mode normal ; rien ne dit que les soins suffisent en CM.
@@ -169,6 +171,8 @@ La **construction** ignore tous les dégâts sauf ceux faits à sa barre de déf
 ### Phase 3 : de 40 % à 1 %
 
 - En mode normal, c'est ici que les dangers des estrades commencent. En CM, ils sont là depuis le début : aucune attaque nouvelle n'est signalée.
+- Repères du mode normal, selon Hardstuck : **quatre murs de flammes** à la fois et des éclairs sur **deux joueurs**. S'attendre à au moins autant en CM.
+- Pendant les murs, relever un allié est presque impossible. Mieux vaut garder son esquive que finir une attaque, ou tourner avec les murs.
 - Ne pas tout dépenser sur les derniers pourcents : il faut encore pouvoir marcher jusqu'à un champ à 1 %.
 
 ### Fin à 1 %
@@ -257,7 +261,7 @@ Le wiki n'a pas encore de liste des récompenses quotidiennes de ce mode défi. 
 - **Gardien de but** : il compte à tous les paliers. Le tenter en se répartissant les secteurs, par exemple au palier 1.
 - **Les pieds sur terre** : les trois envols obligatoires (70 %, 40 % et 1 %) épuisent déjà la limite. Aucune autre projection n'est donc permise : bloquer chaque Explosion cosmique. Seul le joueur compte, pas la mort des autres.
 
-Les autres succès, dont celui du groupe sans aucune mort et son titre, portent sur toute la fractale. Les titres sont déjà dans la [page des fractales](../../index.md).
+Les autres succès, dont celui du groupe sans aucune mort et son titre, sont dans la [page de la fractale](../index.md#succès-de-la-fractale).
 
 ## Sources, crédits des images et date de mise à jour
 
@@ -266,6 +270,7 @@ Les autres succès, dont celui du groupe sans aucune mort et son titre, portent 
 - Guild Wars 2 Wiki : [Solitary Throne Fractal](https://wiki.guildwars2.com/wiki/Solitary_Throne_Fractal) (révision 3229495 du 24 décembre 2026), [The Eternal Tyrant](https://wiki.guildwars2.com/wiki/The_Eternal_Tyrant) (révision 3216735 du 4 novembre 2026), [Construct of Galdra](https://wiki.guildwars2.com/wiki/Construct_of_Galdra), [Rime Sprite](https://wiki.guildwars2.com/wiki/Rime_Sprite), [Vulnerable to Defiance](https://wiki.guildwars2.com/wiki/Vulnerable_to_Defiance), [Champion Fire Imp](https://wiki.guildwars2.com/wiki/Champion_Fire_Imp), [Champion Tide Elemental](https://wiki.guildwars2.com/wiki/Champion_Tide_Elemental), [Champion Rampaging Earth Elemental](https://wiki.guildwars2.com/wiki/Champion_Rampaging_Earth_Elemental), [Dash](https://wiki.guildwars2.com/wiki/Dash_(Solitary_Throne))
 - Notes de mise à jour, sur le wiki : [29 septembre](https://wiki.guildwars2.com/wiki/Game_updates/2026-09-29), [13 octobre](https://wiki.guildwars2.com/wiki/Game_updates/2026-10-13), [15 octobre](https://wiki.guildwars2.com/wiki/Game_updates/2026-10-15) et [10 novembre 2026](https://wiki.guildwars2.com/wiki/Game_updates/2026-11-10)
 - GuildJen : [Solitary Throne Fractal Guide](https://guildjen.com/solitary-throne-fractal-guide/), mis à jour le 18 novembre 2026, mode normal seulement (reformulé, aucune image reprise)
+- Hardstuck : [Solitary Throne](https://hardstuck.gg/gw2/guides/fractal-maps/solitary-throne/), modifié « il y a 3 mois », consulté le 25 décembre 2026, mode normal seulement (reformulé, aucune image reprise)
 - Elite Insights : [code du combat](https://github.com/baaron4/GW2-Elite-Insights-Parser), consulté le 24 décembre 2026 (points de vie en mode normal, rayons et durées)
 - Snow Crows : [builds de fractale](https://snowcrows.com/builds/fractals)
 - Wiki français : [Fractale du trône solitaire](https://wiki-fr.guildwars2.com/wiki/Fractale_du_tr%C3%B4ne_solitaire) (noms français)
@@ -273,4 +278,4 @@ Les autres succès, dont celui du groupe sans aucune mort et son titre, portent 
 
 **Images** : Guild Wars 2, © ArenaNet, LLC. Tous droits réservés. Icônes issues de l'[API officielle](https://wiki.guildwars2.com/wiki/API:Main) et du [Guild Wars 2 Wiki](https://wiki.guildwars2.com). Images issues du wiki : [Tyran éternel](https://wiki.guildwars2.com/wiki/File:Isgarren_(Arcane_Battlestaff).jpg), [construction de Galdra](https://wiki.guildwars2.com/wiki/File:Construct_of_Galdra.jpg), [lutin du givre](https://wiki.guildwars2.com/wiki/File:Rime_Sprite.jpg), [vue de la fractale](https://wiki.guildwars2.com/wiki/File:Solitary_Throne_Fractal.jpg), [carte de la fractale](https://wiki.guildwars2.com/wiki/File:Solitary_Throne_Fractal_map.jpg). Les schémas sont des dessins ajoutés, dont certains sur cette carte ; ils ne sont pas officiels.
 
-**Dernière mise à jour** : 24 décembre 2026. Suivi de la fiche : [page de statut](statut.md).
+**Dernière mise à jour** : 25 décembre 2026. Suivi de la fiche : [page de statut](statut.md).

@@ -3526,6 +3526,19 @@
   ],
   "date": "2026-12-23"
  },
+ "skills/we-will-never-yield-76562.png": {
+  "type": "skill",
+  "en": "\"We Will Never Yield!\"",
+  "fr": "\"Nous ne capitulerons jamais !\"",
+  "id": 76562,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/C5740F0D6446CA01FCAA302D352D7F453E6A0709/3680223.png",
+  "demandes": [
+   "skill:76562"
+  ],
+  "date": "2026-12-25"
+ },
  "skills/well-of-darkness-10607.png": {
   "type": "skill",
   "en": "Well of Darkness",

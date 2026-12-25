@@ -1,13 +1,13 @@
 # Statut de la fiche Tyran éternel
 
-Suivi de la fiche [Tyran éternel](tyran-eternel.md), au 24 décembre 2026.
+Suivi de la fiche [Tyran éternel](tyran-eternel.md), au 25 décembre 2026.
 
 | | État |
 |---|---|
 | **Fiche** | Rédigée, à relire ; à compléter quand un guide du mode défi existera |
 | **Images manquantes** | 0 (9 schémas à remplacer par une capture) |
-| **Références manquantes ou à vérifier** | 19 |
-| **Points où les sources divergent** | 7 |
+| **Références manquantes ou à vérifier** | 20 |
+| **Points où les sources divergent** | 8 |
 
 ## Images manquantes
 
@@ -37,10 +37,10 @@ Captures prioritaires : les quatre attaques de la construction de Galdra.
 | Barre de défiance du Tyran | Aucune source n'en signale : absence non prouvée | Observer en jeu |
 | Valeur de la barre des lutins | Inconnue ; le skill reçu en captivité retire 50 | Journal de combat |
 | Limite de temps | Aucune source n'en parle | Combat long, ou journal |
-| Nombre de murs de flammes en CM | 1 à 4 selon le palier : la valeur du CM n'est pas précisée ; le schéma en montre 2 | Combat en CM |
+| Nombre de murs de flammes en CM | 1 à 4 selon le palier (wiki), quatre contre le boss en mode normal (Hardstuck) : la valeur du CM n'est pas précisée ; le schéma en montre 2 | Combat en CM |
 | Moment des champs de faible gravité | Garder les derniers élémentaires pour la fin est déduit des durées d'Elite Insights (préparation de 43 s, champ de 10 s). Ces durées sont des valeurs nominales du code | Combat ou journal |
 | Soins au centre en CM | Conseil de GuildJen pour le mode normal seulement | Essai en CM |
-| Côté d'arrivée des élémentaires | Les sources disent « du bord » : la répartition des types sur le schéma est un exemple | Combat |
+| Côté d'arrivée des élémentaires | Les quatre points cardinaux (Hardstuck), sans dire quel élément vient de quel côté : la répartition des types sur le schéma est un exemple | Combat |
 | Anneaux de jade | Rayons 140, 260, 440, 780 et 1 340 : valeurs à revérifier selon Elite Insights lui-même | Capture en jeu |
 | Rayon de l'estrade | Environ 2 200, mesuré à l'œil sur la carte, à 21,504 unités par pixel (API) | Capture de la mini-carte |
 | Estrade centrale | La carte du wiki ne montre qu'un disque, pris ici pour l'arène du boss | Mini-carte en jeu |
@@ -49,20 +49,22 @@ Captures prioritaires : les quatre attaques de la construction de Galdra.
 | Singularité de Gardebrume | Présente dans la liste d'objets du wiki, sans emplacement | Parcours en jeu |
 | Instabilités et erreurs fréquentes | Déduites des effets, sans source propre à ce boss | Avis du groupe |
 | Composition | Reprise de la fiche de MAMA ; Égide, Stabilité et contrôle à confirmer dans ce combat | Essai en jeu |
+| Skills de secours contre l'Impact céleste | Distorsion et deux autres, donnés par Hardstuck pour le mode normal. Le texte de « Nous ne capitulerons jamais ! » prévient que certains skills de boss l'ignorent | Essai en CM |
 | Sources inaccessibles | Discretize, Boostroom, Nerdburglars, MassivelyOP, MetaBattle et Reddit (bloqués par le réseau de la session), forum officiel (erreur 403). Hardstuck n'a pas de page pour ce CM (erreur 404) | Relire depuis un autre réseau |
 
-Les succès qui portent sur toute la fractale vont dans sa page, à écrire : Résolution astrale (titre Abatteur de tyran), Pas cette fois, Isgarren !, Maître des airs professionnel, Trône solitaire, La pire chronologie qui soit et Fractale du trône solitaire (identifiants 9370, 9379, 9357, 9453, 9459 et 9352).
+Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 
 ## Points où les sources divergent
 
 | Sujet | Valeurs | Choix de la fiche |
 |---|---|---|
 | Zone laissée par l'Explosion cosmique | une zone qui projette reste au sol (page de la fractale) ; plus de zone durable (note du 13 octobre 2026) | La note de mise à jour, plus sûre ici |
-| Nombre de murs de flammes | 1 à 4 (wiki) ; 1 à 3 (GuildJen) | « un ou plusieurs » |
+| Nombre de murs de flammes | 1 à 4 (wiki) ; 1 à 3 (GuildJen) ; 4 contre le boss (Hardstuck) | « un ou plusieurs » sur l'estrade ; quatre contre le boss, donné comme repère du mode normal |
 | Altération des murs | Agonie (page de la fractale, GuildJen) ; Brûlure (page Fire Dais) | Agonie |
 | Durée du Champ de gravité | 120 s pour la zone, sans fin pour son contour (Elite Insights) ; non donnée ailleurs | « encore là 2 min plus tard » |
 | Début des dangers des estrades | troisième phase en mode normal, phase 1 en CM (wiki) ; après 40 % (GuildJen, mode normal) | Phase 1, la fiche décrit le CM |
 | Flèche de la charge des élémentaires d'air | à l'envers (wiki, bug des étincelles) ; corrigée (note du 10 novembre 2026, vétérans d'air) | Point non cité dans la fiche |
+| Cible du boss | variable (note du 29 septembre 2026) ; le joueur au sol qui a le plus de Robustesse (Hardstuck, page peut-être antérieure à cette note) | Variable, avec la règle de Hardstuck donnée comme incertaine |
 | Nom du boss | The Eternal Tyrant (jeu, wiki) ; Isgarren (GuildJen, succès français) ; Lonely Tyrant (notes de mise à jour) | Tyran éternel |
 
 ## Vocabulaire non officiel
