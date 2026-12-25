@@ -1,4 +1,4 @@
-# Vérificateur de fiche : boss de raid et de fractale CM
+# Vérificateur de fiche : boss de raid, de strike et de fractale CM
 
 Contrôle une fiche de boss et sa page de statut d'après le [modèle](../../memoire/fiches-boss-de-raid.md) et les règles d'[AGENTS.md](../../AGENTS.md). Il ne modifie rien, sauf avec `--maj`. Sans réseau, sans dépendance.
 
@@ -44,6 +44,7 @@ Pour chaque fiche : un état (`prête`, `à revoir`, `à corriger`), le nombre d
 ## À savoir
 
 - Les sections facultatives du modèle (trash, mode défi) peuvent manquer sans alerte. Les titres de niveau 3 sont libres, sauf ceux du modèle : phases et sous-parties s'ajoutent sans alerte.
+- Une fiche placée dans `strikes/<extension>/<strike>/` suit le plan des raids.
 - Une fiche placée dans `fractales/<fractale>/<boss>/` est comparée au [plan des fractales](../../memoire/fiches-boss-de-fractale.md).
 - Le contenu des blocs de code (` ``` `) n'est pas contrôlé.
 - Une marque dans une section compte comme image : une section générée par l'outil 4 n'est pas signalée deux fois.

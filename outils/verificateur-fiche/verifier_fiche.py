@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 mmaura
 # SPDX-License-Identifier: MIT
-"""Vérifie une fiche de boss de raid ou de fractale CM et sa page de statut, sans rien modifier (sauf --maj).
+"""Vérifie une fiche de boss de raid, de strike ou de fractale CM et sa page de statut, sans rien modifier (sauf --maj).
 
     python3 outils/verificateur-fiche/verifier_fiche.py                      # toutes les fiches
     python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gardien-de-la-vallee
@@ -399,8 +399,13 @@ def est_fractale(dossier):
     return dossier.parent.parent.name == "fractales"
 
 
+def est_strike(dossier):
+    """Dossier d'un strike : …/strikes/<extension>/<strike>. Même plan qu'un boss de raid."""
+    return dossier.parent.parent.name == "strikes"
+
+
 def est_boss(dossier):
-    return re.fullmatch(r"aile\d+", dossier.parent.name) is not None or est_fractale(dossier)
+    return re.fullmatch(r"aile\d+", dossier.parent.name) is not None or est_fractale(dossier) or est_strike(dossier)
 
 
 def fiches_de(chemin):
@@ -437,7 +442,7 @@ def afficher(r, marques, a_fournir, detail):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Vérifie des fiches de boss de raid ou de fractale CM et leur page de statut.")
+    p = argparse.ArgumentParser(description="Vérifie des fiches de boss de raid, de strike ou de fractale CM et leur page de statut.")
     p.add_argument("chemins", nargs="*", type=Path, help="fiche .md ou dossier (défaut : toutes les fiches)")
     p.add_argument("--detail", action="store_true", help="liste aussi chaque marque et chaque image à fournir")
     p.add_argument("--maj", action="store_true", help="corrige le compteur de marques de la page de statut")

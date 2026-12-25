@@ -42,6 +42,7 @@ INDICES = {"Bandit Trio": ["prison camp"], "Matthias Gabrel": ["Matthias"],
            "Legendary Whispering Shadow": ["whispering shadow", "final boss"],
            "The Eternal Tyrant": ["final boss"], "Ai, Keeper of the Peak": ["final boss"],
            "Kanaxai, Scythe of House Aurkus": ["Kanaxai", "final boss"], "Eparch": ["final boss"],
+           "Legendary Icebrood Construct": ["Shiverpeaks Pass"],
            "Deimos": ["the demon"], "Statues of Grenth": ["Statue of", "statue events"]}
 SUCCES_GENERAUX = re.compile(r"Raid Mentor|Down and Out|Undefeated|raid wing|all other achievements|every encounter")
 # Noms officiels des fractales (catégories de succès de l'API) et résistance à l'agonie qui réduit ses dégâts
@@ -289,6 +290,10 @@ NOMS_FRACTALE = {
 def nom_boss(boss, extrait, voc):
     """(nom français, remarque pour la page de statut ou None)."""
     nom = boss[1]
+    if boss[0] in extracteur.STRIKES:  # la fiche porte le nom du strike, celui de sa carte
+        page = extracteur.AILES[boss[0]]
+        fr = voc.chercher(page, ("carte",))[0]
+        return (fr, None) if fr else (page, "Aucun nom français trouvé")
     if boss[0] in extracteur.FRACTALES:
         connu = NOMS_FRACTALE.get(nom)
         if connu:
@@ -394,7 +399,8 @@ def barre(extrait, voc, a_verifier):
 
 def lire_succes(boss):
     """(succès de la rencontre, autres succès de l'aile, adresse de l'icône)."""
-    aile = extracteur.AILES[boss[0]]
+    strike = boss[0] in extracteur.STRIKES
+    aile = extracteur.STRIKES[boss[0]][3] if strike else extracteur.AILES[boss[0]]
     with ThreadPoolExecutor(2) as equipe:
         categories = next((c for c in equipe.submit(icones.api_liste, "achievements/categories", "en").result()
                            if c["name"] == aile), None)
@@ -419,7 +425,7 @@ def lire_succes(boss):
                  "maitrise": next((r["region"] for r in s.get("rewards", []) if r["type"] == "Mastery"), None)}
         if motifs[boss[1]].search(texte):
             siens.append(fiche)
-        elif not any(m.search(texte) for m in motifs.values()):
+        elif not strike and not any(m.search(texte) for m in motifs.values()):  # catégorie d'un strike : tout un épisode
             autres.append(fiche)
     return siens, autres, categories["icon"]
 
@@ -427,8 +433,10 @@ def lire_succes(boss):
 # ---------------------------------------------------------------- images
 
 def place_normale(dossier):
-    """Place du dossier d'un boss dans le dépôt : fiches/raids/aileN/<boss> ou fiches/fractales/<fractale>/<boss>."""
-    famille = "raids" if re.fullmatch(r"aile\d+", dossier.parent.name) else "fractales"
+    """Place du dossier d'un boss : fiches/raids/aileN/<boss>, strikes/<extension>/<strike> ou fractales/<fractale>/<boss>."""
+    extensions = {s[1] for s in extracteur.STRIKES.values()}
+    famille = ("raids" if re.fullmatch(r"aile\d+", dossier.parent.name)
+               else "strikes" if dossier.parent.name in extensions else "fractales")
     return FICHES / famille / dossier.parent.name / dossier.name
 
 
@@ -577,6 +585,7 @@ def generer(boss, extrait, dossier, avec_images, jour):
     if boss[0] in extracteur.FRACTALES:
         return generer_fractale(boss, extrait, dossier, avec_images, jour)
     aile, nom, pages, _, _, _ = boss
+    strike = aile in extracteur.STRIKES
     voc, images = Vocabulaire(), Images(dossier, avec_images)
     a_verifier, autres_succes = [], []
     fr, remarque = nom_boss(boss, extrait, voc)
@@ -613,13 +622,18 @@ def generer(boss, extrait, dossier, avec_images, jour):
 
     r, v, f = (lambda t: marque("RÉDIGER", t)), (lambda t: marque("VÉRIFIER", t)), (lambda t: marque("FOURNIR", t))
     portrait = " ".join(images.locale(p, fr, 180) for p in portraits.values()) or f("portrait du boss")
-    o = [f"# {fr}" + (f" ({nom})" if fr != nom else ""), "",
-         f"Aile {aile}, {nom_aile} ({extracteur.AILES[aile]}). Fiche en mode normal"
+    titre_en = extracteur.AILES[aile] if strike else nom
+    lieu = (f"Strike contre {voc.ennemi(nom)} ({nom})" if strike
+            else f"Aile {aile}, {nom_aile} ({extracteur.AILES[aile]})")
+    position = (f"| **Combat** | Strike, {r('extension')} |" if strike else
+                f"| **Aile et position** | Aile {aile}, {nom_aile}, boss {de_aile.index(nom) + 1} sur {len(de_aile)} (ordre du wiki) |")
+    o = [f"# {fr}" + (f" ({titre_en})" if fr != titre_en else ""), "",
+         f"{lieu}. Fiche en mode normal"
          + (" et en mode défi" if extrait.defi else "") + f", à jour au {date_fr(jour)}. Les mots suivis d'un astérisque "
          "(\\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui "
          "reste à vérifier ou à fournir.", "",
          "# Présentation", "", "## Fiche rapide", "", portrait, "", "| | |", "|---|---|",
-         f"| **Aile et position** | Aile {aile}, {nom_aile}, boss {de_aile.index(nom) + 1} sur {len(de_aile)} (ordre du wiki) |",
+         position,
          f"| **Points de vie** | {cellule(joindre(pv, voc))} |",
          f"| **Enrage** | {cellule(joindre(fin, voc))} |",
          "| **DPS d'escouade minimal** | " + (f"environ {abreger(round(dps))}, boss seul (calcul : PV divisés par "
@@ -812,11 +826,11 @@ def lire_extrait(boss, chemin):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Crée la fiche préremplie et la page de statut d'un boss de raid ou de fractale CM.")
+    p = argparse.ArgumentParser(description="Crée la fiche préremplie et la page de statut d'un boss de raid, de strike ou de fractale CM.")
     p.add_argument("boss", help="nom français ou anglais, même partiel (voir extraire_boss.py --liste)")
     p.add_argument("--extrait", type=Path, metavar="FICHIER", help="extrait de l'outil 1 à réutiliser")
     p.add_argument("--sortie", type=Path, 
-                   help="dossier où créer aileN/<boss>/ ou <fractale>/<boss>/ (défaut : fiches/raids ou fiches/fractales)")
+                   help="dossier où créer aileN/<boss>/ ou <fractale>/<boss>/ (défaut : fiches/raids, fiches/strikes ou fiches/fractales)")
     p.add_argument("--sans-images", action="store_true", help="sans images, icônes ni succès : aucun accès à l'API")
     p.add_argument("--essai", action="store_true", help="affiche le bilan sans créer la fiche ; implique --sans-images")
     a = p.parse_args()

@@ -7,6 +7,7 @@ Mis à jour le 25 décembre 2026.
 - Raids : les huit ailes et la [page des raids](../fiches/raids/index.md) sont rédigées, en relecture. Détail et questions ouvertes : [questions-raids.md](questions-raids.md).
 - Outils 1 à 5 : extracteur, icônes, glossaire, générateur, vérificateur. Outil 8 : [lecteur de source](../outils/lecteur-source/LISEZMOI.md).
 - Fractales CM (24 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-fractale.md), [page d'accueil](../fiches/fractales/index.md) et [page des instabilités](../fiches/fractales/instabilites.md). Fiche de [MAMA](../fiches/fractales/cauchemars/mama/mama.md) rédigée et relue : elle sert de référence. Fiches de [Siax](../fiches/fractales/cauchemars/siax-le-corrompu/siax-le-corrompu.md) et d'[Ensolyss](../fiches/fractales/cauchemars/ensolyss/ensolyss.md) et [page de la fractale des Cauchemars](../fiches/fractales/cauchemars/index.md) rédigées, à relire par le responsable du projet. Fiches de [Skorvald](../fiches/fractales/observatoire-detruit/skorvald-le-brise/skorvald-le-brise.md), d'[Artsariiv](../fiches/fractales/observatoire-detruit/artsariiv/artsariiv.md) et d'[Arkk](../fiches/fractales/observatoire-detruit/arkk/arkk.md) et [page de la fractale de l'Observatoire détruit](../fiches/fractales/observatoire-detruit/index.md) rédigées, à relire aussi. Fiche d'[Ai](../fiches/fractales/pic-de-sunqua/ai/ai.md) et [page de la fractale du Pic de Sunqua](../fiches/fractales/pic-de-sunqua/index.md) rédigées, à relire aussi. Fiche de [Kanaxai](../fiches/fractales/ressac-silencieux/kanaxai/kanaxai.md) et [page de la fractale du Ressac silencieux](../fiches/fractales/ressac-silencieux/index.md) rédigées, à relire aussi. Fiche d'[Eparch](../fiches/fractales/tour-solitaire/eparch/eparch.md) et [page de la fractale de la Tour solitaire](../fiches/fractales/tour-solitaire/index.md) rédigées, à relire aussi. Fiche de l'[Ombre murmurante](../fiches/fractales/deuil-du-foyer/ombre-murmurante/ombre-murmurante.md) et [page de la fractale du Deuil du foyer](../fiches/fractales/deuil-du-foyer/index.md) rédigées, à relire aussi. Fiche du [Tyran éternel](../fiches/fractales/trone-solitaire/tyran-eternel/tyran-eternel.md) et [page de la fractale du Trône solitaire](../fiches/fractales/trone-solitaire/index.md) rédigées, à relire aussi : le mode défi y reste mal connu, faute de sources.
+- Strikes (25 décembre 2026) : outils 1, 4 et 5 adaptés, [modèle](fiches-boss-de-strike.md) tiré de celui des raids. Fiche du [Col des Cimefroides](../fiches/strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md) rédigée, à relire par le responsable du projet avant de servir de référence.
 
 ## À faire, dans l'ordre
 
@@ -18,7 +19,7 @@ Le reste :
 
 1. Outil 6 : générateur de schémas. Y inclure les signaux d'attaque (`signal()` et `joueur()`, copiés dans deux scripts). Base conseillée : `aile2/schemas-source/commun.py`, module commun aux scripts des ailes 2 et 3. Il resterait à le déplacer dans `outils/` et à y raccorder l'aile 1, dont les scripts ont chacun leur copie. Celles de Gorseval et de Sabetha dessinent sur la carte vue de dessus, avec un repère simple (centre en 0, bord au rayon 1) et des panneaux côte à côte.
 2. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir [questions-raids.md](questions-raids.md)).
-3. Fiches des strikes : aucune n'est commencée. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
+3. Fiches des strikes : une sur dix-sept est rédigée. Ordre proposé : la suite de L'Épopée du givre. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
 4. Fractales CM : compléter la fiche du Tyran éternel dès qu'un guide du mode défi existe (Hardstuck, GuildJen, wiki).
 5. Convergences : contenu à ajouter plus tard (voir « Page des raids » dans [questions-raids.md](questions-raids.md)).
 
@@ -39,6 +40,10 @@ Balises `<img>` ou Markdown : le responsable du projet tranchera une fois le mot
 - une syntaxe de taille propre au moteur choisi, s'il en a une.
 
 Un changement touche le générateur de fiche, le récupérateur d'icônes et les fiches déjà rédigées. Vérifier aussi que le vérificateur de fiche lit le nouveau format.
+
+## Questions ouvertes sur les strikes
+
+- Col des Cimefroides, à voir en jeu : ordre des attaques sous 50 %, nombre et place des plateformes, sens du balayage, coffres bonus (moins de 4 et 7 minutes). Détail dans sa page de statut.
 
 ## Questions ouvertes sur les fractales CM
 

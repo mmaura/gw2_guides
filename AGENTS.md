@@ -4,12 +4,12 @@ Ce fichier s'adresse à toute personne ou tout agent qui reprend le projet. Avec
 
 ## But
 
-Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec les images et icônes officielles. Elles couvrent les boss de raid (ailes 1 à 8) et, depuis décembre 2026, les fractales en mode défi (CM). Le site sera ensuite publié en version statique avec GitHub Pages.
+Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec les images et icônes officielles. Elles couvrent les boss de raid (ailes 1 à 8) et, depuis décembre 2026, les fractales en mode défi (CM) et les strikes. Le site sera ensuite publié en version statique avec GitHub Pages.
 
 ## Par où commencer
 
 1. Lire ce fichier, puis [l'avancement](memoire/avancement.md) pour savoir quoi faire ensuite.
-2. Avant toute fiche de boss, lire le [modèle des fiches de boss de raid](memoire/fiches-boss-de-raid.md) ; pour une fractale, lire en plus [ce qui change](memoire/fiches-boss-de-fractale.md).
+2. Avant toute fiche de boss, lire le [modèle des fiches de boss de raid](memoire/fiches-boss-de-raid.md) ; pour une fractale ou un strike, lire en plus ce qui change ([fractales](memoire/fiches-boss-de-fractale.md), [strikes](memoire/fiches-boss-de-strike.md)).
 3. Regarder la fiche de référence : [Gardien de la Vallée](fiches/raids/aile1/gardien-de-la-vallee/gardien-de-la-vallee.md) et sa [page de statut](fiches/raids/aile1/gardien-de-la-vallee/statut.md).
 
 ### Quoi lire, selon la tâche
@@ -20,6 +20,7 @@ Ne lire que le nécessaire : tout ce qui est affiché est relu à chaque étape 
 |---|---|
 | Fiche de raid | modèle des raids, fiche de référence et son statut, extrait du boss |
 | Fiche de fractale CM | modèles des raids et des fractales, extrait du boss, et **une seule** fiche d'exemple, [celle de MAMA](fiches/fractales/cauchemars/mama/mama.md), avec son statut. Ne pas ouvrir les autres fiches en entier ; dans le modèle des raids, sauter « Confier une aile à un thread » |
+| Fiche de strike | modèles des raids et des strikes, extrait du boss, et la fiche du [Col des Cimefroides](fiches/strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md) avec son statut |
 | Page d'aile ou de fractale | `memoire/pages-d-aile.md` |
 | Reprise d'un raid | `memoire/questions-raids.md`, seulement la partie de l'aile concernée |
 
@@ -47,12 +48,14 @@ Au besoin seulement : les `LISEZMOI.md` (commandes utiles plus bas), `memoire/ou
 | `memoire/questions-raids.md` | questions ouvertes et historique des raids |
 | `memoire/fiches-boss-de-raid.md` | modèle et règles des fiches de boss |
 | `memoire/fiches-boss-de-fractale.md` | ce qui change pour les fiches de fractale CM |
+| `memoire/fiches-boss-de-strike.md` | ce qui change pour les fiches de strike |
 | `memoire/pages-d-aile.md` | modèle et méthode des pages de présentation des ailes |
 | `memoire/outils.md` | constats sur les outils et leurs sources |
 | `outils/` | scripts ; chaque outil a son `LISEZMOI.md` |
 | `icones/` | icônes partagées par toutes les fiches ; `sources.json` garde l'origine de chacune |
 | `fiches/raids/aileN/<boss>/` | une fiche, rangée dans le dossier de son aile (`aile1/`, `aile2/`…) : `<boss>.md`, `statut.md`, `images/`, `schemas-source/` |
 | `fiches/raids/aileN/index.md` | présentation de l'aile, avec ses propres `images/` et `schemas-source/` |
+| `fiches/strikes/<extension>/<strike>/` | une fiche de strike, avec les mêmes fichiers |
 | `fiches/fractales/<fractale>/<boss>/` | une fiche de fractale CM, avec les mêmes fichiers |
 | `fiches/fractales/index.md` | page d'accueil des fractales CM |
 | `fiches/fractales/instabilites.md` | liste et effets des instabilités, communs à toutes les fractales |
@@ -97,6 +100,7 @@ Il faut Python 3.9 ou plus, sans rien installer, sauf pour les schémas (`python
 python3 outils/extracteur-wiki/extraire_boss.py --liste
 python3 outils/extracteur-wiki/extraire_boss.py "Gorseval"
 python3 outils/extracteur-wiki/extraire_boss.py MAMA                 # boss de fractale CM
+python3 outils/extracteur-wiki/extraire_boss.py "Col des Cimefroides" # strike
 python3 outils/extracteur-wiki/extraire_boss.py "Gorseval" --sections prelim,guildjen
 
 # 2. Récupérer des icônes et la ligne à coller dans la fiche
@@ -128,7 +132,7 @@ Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et
 
 ## Rédiger une nouvelle fiche de boss
 
-1. Lancer le générateur : il crée `fiches/raids/aileN/<boss>/` ou `fiches/fractales/<fractale>/<boss>/`, la fiche préremplie, `statut.md` et l'extrait à lire. Passer ensuite le glossaire avec `--extrait` sur cet extrait.
+1. Lancer le générateur : il crée `fiches/raids/aileN/<boss>/`, `fiches/strikes/<extension>/<strike>/` ou `fiches/fractales/<fractale>/<boss>/`, la fiche préremplie, `statut.md` et l'extrait à lire. Passer ensuite le glossaire avec `--extrait` sur cet extrait.
 2. Remplacer chaque marque `[À RÉDIGER]`, `[À VÉRIFIER]` ou `[À FOURNIR]` en suivant le modèle, et retirer les skills sans intérêt.
 3. Récupérer les autres icônes, puis placer les images propres à la fiche dans son dossier `images/`.
 4. Dessiner les schémas de placement en partant du script de la fiche de référence. Si la capture d'une attaque est introuvable, suivre « Captures d'attaques introuvables » dans le [modèle](memoire/fiches-boss-de-raid.md).

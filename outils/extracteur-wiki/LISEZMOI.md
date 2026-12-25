@@ -1,4 +1,4 @@
-# Extracteur de wiki : boss de raid et de fractale CM
+# Extracteur de wiki : boss de raid, de strike et de fractale CM
 
 Lit le wiki anglais de Guild Wars 2 et les guides de guildjen.com, et ne garde que l'essentiel d'un boss : PV, enrage, skills, phases, mode défi, composition, rôles, stratégie et images disponibles. Le résultat est un fichier Markdown court dans `outils/extracteur-wiki/extraits/`, quel que soit le dossier d'où la commande est lancée.
 
@@ -39,4 +39,5 @@ Le nom peut être français ou anglais, même partiel (« Gorseval »). La comma
 - Le wiki peut se contredire entre la page du boss et celle de l'aile, ou contredire GuildJen. L'extrait garde chaque version sous sa source.
 - Les aptitudes volées, dialogues, récompenses et succès ne sont pas extraits.
 - Boss couverts : les 24 rencontres des ailes 1 à 8 et les 11 boss des sept fractales CM. Pour ajouter un raid, compléter la liste `BOSS` du script ; pour une fractale, compléter aussi `FRACTALES` et `PLAN_FRACTALE` (titres à lire).
+- Strikes : compléter `STRIKES` et `BOSS`. Fichier : `strike-<strike>.md`.
 - Fractales : « Déroulé et phases » donne le mode normal, dont le CM reprend les bases, et « Mode défi » le CM. Le guide GuildJen est découpé de la même façon. Fichier : `fractale-<fractale>-<boss>.md`.

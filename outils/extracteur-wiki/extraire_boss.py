@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 mmaura
 # SPDX-License-Identifier: MIT
-"""Extrait du wiki anglais de Guild Wars 2 et de guildjen.com l'essentiel d'un boss de raid ou de fractale CM.
+"""Extrait du wiki anglais de Guild Wars 2 et de guildjen.com l'essentiel d'un boss de raid, de strike ou de fractale CM.
 
     python3 outils/extracteur-wiki/extraire_boss.py "Gardien de la Vallée"
     python3 outils/extracteur-wiki/extraire_boss.py MAMA
@@ -132,6 +132,17 @@ PLAN_FRACTALE = {
     "Eparch": {"normal": ["Eparch"], "prelim": ["Astral Purifier", "Cerus"],
                "gj_normal": ["Eparch"], "gj_prelim": ["Purifying"]},
 }
+# Strikes (« combats de raid » dans le jeu depuis février 2026) : un combat par mission. La clé est le nom du dossier
+# dans fiches/strikes/<extension>/ : (page du wiki, dossier de l'extension, guide GuildJen, catégorie de succès de l'API).
+STRIKES = {
+    "col-des-cimefroides": ("Shiverpeaks Pass", "epopee-du-givre", "shiverpeaks-pass-raid-guide", "Prologue: Bound by Blood"),
+}
+AILES.update({cle: s[0] for cle, s in STRIKES.items()})
+GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
+BOSS += [
+    ("col-des-cimefroides", "Legendary Icebrood Construct", ["Legendary Icebrood Construct"], "Legendary Icebrood Construct",
+     "Jumping puzzle", ["Col des Cimefroides", "Shiverpeaks Pass", "Sentinelle couvegivre", "Icebrood Construct"]),
+]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
 CHAMPS = {"health": "PV", "enrage timer": "Enrage", "enrage effect": "Effet de l'enrage",
@@ -143,15 +154,19 @@ class Erreur(Exception):
 
 
 def groupe(cle):
-    """Dossier du groupe de boss : « aile3 » pour un raid, « cauchemars » pour une fractale."""
+    """Dossier du groupe de boss : « aile3 » pour un raid, « cauchemars » pour une fractale, l'extension pour un strike."""
+    if cle in STRIKES:
+        return STRIKES[cle][1]
     return f"aile{cle}" if isinstance(cle, int) else cle
 
 
 def famille(cle):
-    return "raids" if isinstance(cle, int) else "fractales"
+    return "raids" if isinstance(cle, int) else "strikes" if cle in STRIKES else "fractales"
 
 
 def nom_extrait(boss):
+    if boss[0] in STRIKES:
+        return f"strike-{boss[0]}"
     prefixe = groupe(boss[0]) if isinstance(boss[0], int) else f"fractale-{boss[0]}"
     return f"{prefixe}-{cle(boss[1]).replace(' ', '-')}"
 
@@ -552,12 +567,14 @@ def lire_guide(aile, nom, avec_prelim, alertes):
         if not articles:
             raise Erreur(f"guide « {slug} » introuvable")
         article = articles[0]
-        g = Guide("h[1-5]") if aile in FRACTALES else Guide()
+        g = Guide() if isinstance(aile, int) else Guide("h[1-5]")
         g.feed(article["content"]["rendered"])
         g.close()
         g._images()
         if aile in FRACTALES:
             secs = choisir_fractale(g.secs, nom, avec_prelim, alertes)
+        elif aile in STRIKES:  # l'article entier porte sur ce seul combat
+            secs = g.secs
         else:
             titre = GUIDE_TITRES.get(nom, nom).lower()
             choix = [branche(g.secs, lambda x: x.lower().startswith(titre), 2)]
@@ -881,7 +898,7 @@ def extraire(boss, sections):
            "Un skill sans icône indiquée n'a que l'icône générique « " + GENERIQUE + " ».", "",
            "- Nom français : " + ", ".join(f or f"{t} (pas de lien vers le wiki français)" for t, f in zip(titres, francais)),
            f"- Fractale : {AILES[aile]}, mode défi au niveau {FRACTALES[aile][1]}" if fractale
-           else f"- Aile {aile} : {AILES[aile]}"]
+           else f"- Strike : {AILES[aile]}" if aile in STRIKES else f"- Aile {aile} : {AILES[aile]}"]
     if defiance:
         out.append("- Barre de défi : signalée par le wiki pour " + ", ".join(defiance))
     out.append("- Mode défi : " + ("section dédiée sur le wiki" if defi else "pas de section dédiée sur le wiki"))
@@ -905,17 +922,18 @@ def extraire(boss, sections):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Extrait du wiki GW2 et de guildjen.com l'essentiel d'un boss de raid ou de fractale CM.")
+    p = argparse.ArgumentParser(description="Extrait du wiki GW2 et de guildjen.com l'essentiel d'un boss de raid, de strike ou de fractale CM.")
     p.add_argument("boss", nargs="?", help="nom français ou anglais, même partiel")
     p.add_argument("--liste", action="store_true", help="affiche les boss connus")
-    p.add_argument("--tous", action="store_true", help="extrait tous les boss, raids et fractales")
+    p.add_argument("--tous", action="store_true", help="extrait tous les boss : raids, strikes et fractales")
     p.add_argument("--sections", default=",".join(DEFAUT),
                    help="parmi : " + ",".join(SECTIONS) + " (défaut : tout sauf prelim)")
     p.add_argument("--sortie", type=Path, default=SORTIE, help="dossier de sortie")
     a = p.parse_args()
     if a.liste:
         for b in BOSS:
-            lieu = f"Aile {b[0]}" if isinstance(b[0], int) else f"{AILES[b[0]]} (niveau {FRACTALES[b[0]][1]})"
+            lieu = (f"Aile {b[0]}" if isinstance(b[0], int) else f"Strike {AILES[b[0]]}" if b[0] in STRIKES
+                    else f"{AILES[b[0]]} (niveau {FRACTALES[b[0]][1]})")
             print(f"{lieu}  {b[1]}" + (f"  ({', '.join(b[5])})" if b[5] else ""))
         return 0
     if not a.boss and not a.tous:
