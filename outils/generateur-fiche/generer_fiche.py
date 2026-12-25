@@ -630,8 +630,7 @@ def generer(boss, extrait, dossier, avec_images, jour):
     o = [f"# {fr}" + (f" ({titre_en})" if fr != titre_en else ""), "",
          f"{lieu}. Fiche en mode normal"
          + (" et en mode défi" if extrait.defi else "") + f", à jour au {date_fr(jour)}. Les mots suivis d'un astérisque "
-         "(\\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui "
-         "reste à vérifier ou à fournir.", "",
+         "(\\*) sont des traductions non officielles.", "",
          "# Présentation", "", "## Fiche rapide", "", portrait, "", "| | |", "|---|---|",
          position,
          f"| **Points de vie** | {cellule(joindre(pv, voc))} |",
@@ -762,8 +761,7 @@ def generer_fractale(boss, extrait, dossier, avec_images, jour):
         voc.non_officiels[fr] = nom
     o = [f"# {fr}{etoile}" + (f" ({nom})" if fr != nom else ""), "",
          f"{fractale} ({page_en}), niveau {niveau}. Fiche écrite pour le mode défi (CM), à jour au {date_fr(jour)}. "
-         "Les mots suivis d'un astérisque (\\*) sont des traductions non officielles, expliquées dans la "
-         "[page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.", "",
+         "Les mots suivis d'un astérisque (\\*) sont des traductions non officielles.", "",
          "# Présentation", "", "## Fiche rapide", "", portrait, "", "| | |", "|---|---|",
          f"| **Fractale et position** | {fractale}, niveau {niveau}, boss {freres.index(nom) + 1} sur {len(freres)} |",
          "| **Points de vie** | " + cellule(" ; ".join(f"{abreger_cellule(p)} ({voc.ennemi(e)})" for e, p in en_cm)

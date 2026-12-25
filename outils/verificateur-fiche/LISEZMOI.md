@@ -36,7 +36,7 @@ Pour chaque fiche : un état (`prête`, `à revoir`, `à corriger`), le nombre d
 | Vocabulaire interdit : « barre de défi », « Euphorie » | erreur |
 | Chemin propre à un ordinateur, lien `file://`, adresse électronique | erreur |
 | Nombre de 4 chiffres ou plus non abrégé (hors années, dates, liens, identifiants, révisions et points d'assistance) | alerte |
-| Date absente de l'en-tête ou des annexes ; en-tête sans lien vers `statut.md` | alerte |
+| Date absente de l'en-tête ou des annexes ; lien vers `statut.md` présent dans l'en-tête, ou absent des annexes | alerte |
 | `statut.md` absent, ou sans l'une de ses quatre sections | erreur |
 | Terme marqué d'un astérisque (\*) absent du vocabulaire non officiel de `statut.md` | alerte |
 | Compteur de marques de `statut.md` périmé | alerte |

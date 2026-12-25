@@ -1,6 +1,6 @@
 # Xera
 
-Second boss et dernier combat de l'aile 3, la Forteresse des Fidèles (Stronghold of the Faithful). Fiche en mode normal, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Second boss et dernier combat de l'aile 3, la Forteresse des Fidèles (Stronghold of the Faithful). Fiche en mode normal, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

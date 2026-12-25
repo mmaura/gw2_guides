@@ -1,6 +1,6 @@
 # Eparch
 
-Boss final de la fractale de la Tour solitaire (Lonely Tower Fractal), niveau 100. Fiche écrite pour le mode défi (CM), à jour au 24 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Boss final de la fractale de la Tour solitaire (Lonely Tower Fractal), niveau 100. Fiche écrite pour le mode défi (CM), à jour au 24 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

@@ -1,6 +1,6 @@
 # Decima, l'antienne de la tempête (Decima, the Stormsinger)
 
-Un des deux premiers boss de l'aile 8, Mont Balrior (Mount Balrior), à l'ouest. Fiche en mode normal et en mode défi, à jour au 23 décembre 2026. Le vocabulaire des joueurs est expliqué dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Un des deux premiers boss de l'aile 8, Mont Balrior (Mount Balrior), à l'ouest. Fiche en mode normal et en mode défi, à jour au 23 décembre 2026.
 
 # Présentation
 

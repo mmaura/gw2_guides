@@ -8,7 +8,7 @@ Chaque boss a un dossier, rangé dans celui de son aile (`fiches/raids/aileN/<bo
 
 ```markdown
 # <Nom français> (<nom anglais>)
-(aile, mode, date de mise à jour, lien vers statut.md ; un astérisque \* marque une traduction non officielle)
+(aile, mode, date de mise à jour ; un astérisque \* marque une traduction non officielle)
 
 # Présentation
 ## Fiche rapide (portrait ; aile et position, PV, enrage, barre de défiance, tank, phases, mode défi)
@@ -54,7 +54,7 @@ Les sections sans objet se retirent selon le boss.
 ## Vocabulaire non officiel
 ```
 
-Ces listes ne figurent pas dans la fiche.
+Ces listes ne figurent pas dans la fiche. Le site ne publie pas cette page : ne pas y renvoyer le lecteur dans le texte de la fiche. L'introduction dit seulement « Les mots suivis d'un astérisque (\*) sont des traductions non officielles. » Le seul lien vers `statut.md` est à la dernière ligne des annexes, pour qui travaille sur le dépôt.
 
 ## Règles de contenu
 

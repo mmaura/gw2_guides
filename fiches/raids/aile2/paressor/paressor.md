@@ -1,6 +1,6 @@
 # Paressor (Slothasor)
 
-Premier boss de l'aile 2, le Passage de la rédemption (Salvation Pass). Fiche en mode normal, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Premier boss de l'aile 2, le Passage de la rédemption (Salvation Pass). Fiche en mode normal, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

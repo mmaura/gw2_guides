@@ -1,6 +1,6 @@
 # Qadim l'Inégalé (Qadim the Peerless)
 
-Dernier boss de l'aile 7, La clé d'Ahdashim (The Key of Ahdashim). Fiche en mode normal et en mode défi, à jour au 23 décembre 2026. Le vocabulaire des joueurs est expliqué dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Dernier boss de l'aile 7, La clé d'Ahdashim (The Key of Ahdashim). Fiche en mode normal et en mode défi, à jour au 23 décembre 2026.
 
 # Présentation
 

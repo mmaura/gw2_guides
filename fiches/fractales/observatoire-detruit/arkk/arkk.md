@@ -1,6 +1,6 @@
 # Arkk
 
-Fractale de l'observatoire détruit (Shattered Observatory Fractal), niveau 97. Fiche écrite pour le mode défi (CM), à jour au 24 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Fractale de l'observatoire détruit (Shattered Observatory Fractal), niveau 97. Fiche écrite pour le mode défi (CM), à jour au 24 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

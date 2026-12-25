@@ -1,6 +1,6 @@
 # Tyran éternel\* (The Eternal Tyrant)
 
-Boss unique de la fractale du trône solitaire (Solitary Throne Fractal), niveau 94. Fiche écrite pour le mode défi (CM), à jour au 25 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Boss unique de la fractale du trône solitaire (Solitary Throne Fractal), niveau 94. Fiche écrite pour le mode défi (CM), à jour au 25 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 > **Fiche incomplète par manque de sources.** Ce mode défi date du 29 septembre 2026 et aucun guide consulté ne le détaille. Les attaques communes avec le mode normal sont bien décrites ; celles de la construction de Galdra, propre au mode défi, ne le sont presque pas. Tout ce qui est déduit est signalé.
 

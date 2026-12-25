@@ -1,6 +1,6 @@
 # Deimos
 
-Quatrième et dernier boss de l'aile 4, le Bastion du pénitent (Bastion of the Penitent). Fiche en mode normal et en mode défi, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Quatrième et dernier boss de l'aile 4, le Bastion du pénitent (Bastion of the Penitent). Fiche en mode normal et en mode défi, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

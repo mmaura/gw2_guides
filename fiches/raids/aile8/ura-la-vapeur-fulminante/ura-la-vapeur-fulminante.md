@@ -1,6 +1,6 @@
 # Ura, la vapeur fulminante (Ura, the Steamshrieker)
 
-Dernier boss de l'aile 8, Mont Balrior (Mount Balrior). Fiche en modes normal, défi et légendaire, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Dernier boss de l'aile 8, Mont Balrior (Mount Balrior). Fiche en modes normal, défi et légendaire, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

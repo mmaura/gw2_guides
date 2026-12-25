@@ -1,6 +1,6 @@
 # Greer, le porte-fléau (Greer, the Blightbringer)
 
-Un des deux premiers boss de l'aile 8, Mont Balrior (Mount Balrior), à l'est. Fiche en mode normal et en mode défi, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Un des deux premiers boss de l'aile 8, Mont Balrior (Mount Balrior), à l'est. Fiche en mode normal et en mode défi, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

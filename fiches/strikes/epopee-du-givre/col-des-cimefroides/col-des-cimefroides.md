@@ -1,6 +1,6 @@
 # Col des Cimefroides (Shiverpeaks Pass)
 
-Strike de L'Épopée du givre, contre la Sentinelle couvegivre (Legendary Icebrood Construct). Le jeu l'appelle « combat de raid » depuis février 2026. Fiche en mode normal, à jour au 25 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Strike de L'Épopée du givre, contre la Sentinelle couvegivre (Legendary Icebrood Construct). Le jeu l'appelle « combat de raid » depuis février 2026. Fiche en mode normal, à jour au 25 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

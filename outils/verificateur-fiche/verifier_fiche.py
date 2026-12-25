@@ -301,8 +301,10 @@ def controler_contenu(r, lignes, heads, fichier, obligatoires):
     entete = "\n".join(lignes[:6])
     if not re.search(r"à jour au \S+ \S+ \d{4}", entete):
         r.ajouter(ALERTE, "en-tête sans date de mise à jour (« à jour au … »)", 1, fichier)
-    if "statut.md" not in entete:
-        r.ajouter(ALERTE, "en-tête sans lien vers la page de statut", 1, fichier)
+    if "statut.md" in entete:
+        r.ajouter(ALERTE, "en-tête qui renvoie à la page de statut, absente du site : garder ce lien pour les annexes", 1, fichier)
+    if "statut.md" not in texte:
+        r.ajouter(ALERTE, "aucun lien vers la page de statut (dernière ligne des annexes)", None, fichier)
 
 
 def section(lignes, nom):

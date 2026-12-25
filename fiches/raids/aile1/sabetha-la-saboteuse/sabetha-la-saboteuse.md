@@ -1,6 +1,6 @@
 # Sabetha la saboteuse (Sabetha the Saboteur)
 
-Troisième et dernier boss de l'aile 1, la Vallée des esprits (Spirit Vale). Fiche en mode normal, à jour au 22 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Troisième et dernier boss de l'aile 1, la Vallée des esprits (Spirit Vale). Fiche en mode normal, à jour au 22 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 

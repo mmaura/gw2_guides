@@ -1,6 +1,6 @@
 # Amalgame conjuré (Conjured Amalgamate)
 
-Premier boss de l'aile 6, le Gambit de forgeconte (Mythwright Gambit). Fiche en mode normal et en mode défi, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles, expliquées dans la [page de statut](statut.md), avec ce qui reste à vérifier ou à fournir.
+Premier boss de l'aile 6, le Gambit de forgeconte (Mythwright Gambit). Fiche en mode normal et en mode défi, à jour au 23 décembre 2026. Les mots suivis d'un astérisque (\*) sont des traductions non officielles.
 
 # Présentation
 
