@@ -207,6 +207,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/bomb-overhead-icon.png": {
+  "type": "fichier",
+  "en": "Bomb (overhead icon)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Bomb_(overhead_icon).png",
+  "demandes": [
+   "fichier:bomb (overhead icon).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/break-out.png": {
   "type": "fichier",
   "en": "Break Out!",
@@ -1065,6 +1078,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/mastery-point-end-of-dragons.png": {
+  "type": "fichier",
+  "en": "Mastery point (End of Dragons)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mastery_point_(End_of_Dragons).png",
+  "demandes": [
+   "fichier:mastery point (end of dragons).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/mastery-point-heart-of-thorns.png": {
   "type": "fichier",
   "en": "Mastery point (Heart of Thorns)",
@@ -1416,6 +1442,19 @@
   ],
   "date": "2026-12-25"
  },
+ "divers/photon-saturation.png": {
+  "type": "fichier",
+  "en": "Photon Saturation",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Photon_Saturation.png",
+  "demandes": [
+   "fichier:photon saturation.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/playback-mode.png": {
   "type": "fichier",
   "en": "Playback Mode",
@@ -1465,6 +1504,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Power_of_Vigilance.png",
   "demandes": [
    "fichier:power of vigilance.png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/prod.png": {
+  "type": "fichier",
+  "en": "Prod",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Prod.png",
+  "demandes": [
+   "fichier:prod.png"
   ],
   "date": "2026-12-25"
  },
