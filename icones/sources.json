@@ -1962,6 +1962,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/windfall.png": {
+  "type": "fichier",
+  "en": "Windfall",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Windfall.png",
+  "demandes": [
+   "fichier:windfall.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/wrath.png": {
   "type": "fichier",
   "en": "Wrath",
