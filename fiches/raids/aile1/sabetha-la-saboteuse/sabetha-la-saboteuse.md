@@ -266,7 +266,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Esquive des flammes** | Éviter d'être touché par Tempête de flammes et vaincre Sabetha. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Mon héros !** | Libérer ou parler à tous les prisonniers du Pacte après avoir vaincu Sabetha. | 1 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Décollage** | Se faire projeter vers un canon. | 1 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Mentor de raid : Sabetha** | Aider des joueurs à la vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Mentor de raid : Sabetha** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 Ces succès n'ont pas d'icône propre dans le jeu : l'icône est celle de leur catégorie, « Vallée des esprits ».
 

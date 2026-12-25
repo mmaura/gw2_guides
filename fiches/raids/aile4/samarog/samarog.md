@@ -221,7 +221,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 |---|---|---|---|---|
 | <img src="images/succes-bastion-du-penitent.png" alt="Succès de l'aile" width="32"> | **Le gardienne va vous recevoir** | Vaincre Samarog. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | <img src="../../../../icones/divers/mastery-point-heart-of-thorns.png" alt="Point de maîtrise Heart of Thorns" width="28"> Heart of Thorns (HoT) |
 | <img src="images/succes-bastion-du-penitent.png" alt="Succès de l'aile" width="32"> | **Une rude peine** | Le vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-bastion-du-penitent.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Samarog** | Aider des joueurs à le vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-bastion-du-penitent.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Samarog** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

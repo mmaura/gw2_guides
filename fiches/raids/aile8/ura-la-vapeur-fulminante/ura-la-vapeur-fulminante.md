@@ -267,7 +267,7 @@ Composition proposée pour cette fiche, en mode normal. Les builds viennent de S
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Maîtrise de la marelle** | La vaincre en mode défi sans être touché par une seule onde de choc. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Pas de geysers, pas de problème** | La vaincre en mode défi sans qu'un geyser toxique reste actif plus de 30 s. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Conquérant légendaire d'Ura** | La vaincre en mode légendaire. Donne le titre du même nom. | 0 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Ura** | Aider 1k joueurs à la vaincre pour la première fois. | 0 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Ura** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 0 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

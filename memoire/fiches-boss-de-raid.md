@@ -61,7 +61,7 @@ Ces listes ne figurent pas dans la fiche.
 - Rôles de base : une phrase courte, par exemple « 2 heals (dont 1 tank), 8 DPS (dont 1 ou 2 condi) ». Ne pas citer alacrité et célérité, toujours attendues. Préciser les contraintes propres au boss (ex. Gardien rouge à DPS en condi).
 - Rôles spécifiques : la partie « Skills utiles » est indispensable.
 - Sous-groupes et builds : tout en annexe, avec la date de chaque build.
-- Nombres abrégés avec unité : 1000 devient 1k, 22 021 440 devient 22,02M.
+- Nombres abrégés avec unité : 1000 devient 1k, 22 021 440 devient 22,02M. Exception : les « 1000 points d'assistance » des succès « Mentor de raid » s'écrivent en entier.
 - Vocabulaire : noms officiels du glossaire, « barre de défiance » et non « barre de défi ».
 - Sources en désaccord : donner les deux valeurs avec leur source, et les lister dans la page de statut.
 - GuildJen est « tous droits réservés » : reformuler en citant, ne pas reprendre ses captures.

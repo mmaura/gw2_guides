@@ -253,7 +253,7 @@ Composition condi proposée pour cette fiche. Les builds viennent de Snow Crows,
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Cour du porte-fléau légendaire** | Le vaincre en mode défi. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Épargner Ereg** | Le vaincre en mode défi en laissant Ereg en vie. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Anti-putrescence** | Le vaincre en mode défi sans recevoir soi-même la Putrescence pestiférée. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Greer** | Aider 1k joueurs à le vaincre pour la première fois. | 0 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Greer** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 0 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

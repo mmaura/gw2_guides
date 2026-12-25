@@ -284,7 +284,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Anomalie spectrale** | Éviter Ténèbres spectrales et vaincre Gorseval. | 1 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Gestion de la colère** | Vaincre Gorseval sans avoir été frappé par Saccage. | 2 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Privé de fantôme** | Empêcher Gorseval de consommer des esprits et le vaincre. | 3 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Mentor de raid : Gorseval** | Aider des joueurs à le vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-vallee-des-esprits.png" alt="Succès de la Vallée des esprits" width="32"> | **Mentor de raid : Gorseval** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 **Succès du Bois des esprits**
 

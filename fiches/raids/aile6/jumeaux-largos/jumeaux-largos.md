@@ -227,7 +227,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Assassins aquatiques** | Vaincre les jumeaux. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Baignade interdite** | Les vaincre sans toucher la surface de l'eau. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Et si on ne refaisait plus jamais ça ?** | Les vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Jumeaux Largos** | Aider des joueurs à les vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Jumeaux Largos** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

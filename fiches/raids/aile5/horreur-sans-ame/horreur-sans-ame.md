@@ -215,7 +215,7 @@ Le Druide, pousseur habituel, n'a pas de build relevé pour cette page : l'Animo
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Privation d'âme** | Vaincre l'Horreur sans âme. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Danseur nécromant** | La vaincre sans être touché par Entaille tourbillonnante. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Bourreau des exilés** | La vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | Ravitaillement de niveau supérieur de Desmina |
-| <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Horreur sans âme**\* | Aider des joueurs à la vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Horreur sans âme**\* | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

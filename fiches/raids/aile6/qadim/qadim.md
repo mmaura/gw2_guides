@@ -296,7 +296,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Chacun son tour** | Le vaincre sans envoyer deux fois le même joueur dans la lampe. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Manipuler le manipulateur** | Le vaincre sans qu'il s'approche à moins de 2k d'une créature légendaire. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Héros de la forge** | Le vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Qadim** | Aider des joueurs à le vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Qadim** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

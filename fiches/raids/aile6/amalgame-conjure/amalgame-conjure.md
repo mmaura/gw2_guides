@@ -217,7 +217,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Une chute tonitruante** | Vaincre l'Amalgame conjuré. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Charges d'épées et de boucliers** | Cumuler 10 charges d'épée ou de bouclier, puis le vaincre. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Désassemblage requis** | Le vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Amalgame conjuré** | Aider des joueurs à le vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-gambit-de-forgeconte.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Amalgame conjuré** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

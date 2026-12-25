@@ -35,7 +35,7 @@ Pour chaque fiche : un état (`prête`, `à revoir`, `à corriger`), le nombre d
 | Ligne de crédit « Guild Wars 2, © ArenaNet, LLC » absente | erreur |
 | Vocabulaire interdit : « barre de défi », « Euphorie » | erreur |
 | Chemin propre à un ordinateur, lien `file://`, adresse électronique | erreur |
-| Nombre de 4 chiffres ou plus non abrégé (hors années, dates, liens, identifiants et révisions) | alerte |
+| Nombre de 4 chiffres ou plus non abrégé (hors années, dates, liens, identifiants, révisions et points d'assistance) | alerte |
 | Date absente de l'en-tête ou des annexes ; en-tête sans lien vers `statut.md` | alerte |
 | `statut.md` absent, ou sans l'une de ses quatre sections | erreur |
 | Terme marqué d'un astérisque (\*) absent du vocabulaire non officiel de `statut.md` | alerte |

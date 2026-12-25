@@ -245,7 +245,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Chasseur de tempêtes** | Vaincre Sabir. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Vents chargés** | Le vaincre sans subir l'Étincelle électrique des follets voltaïques. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Étouffer la tempête** | Le vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Sabir** | Aider des joueurs à le vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Sabir** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

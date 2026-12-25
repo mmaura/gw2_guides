@@ -239,7 +239,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Folie des grandeurs** | Vaincre Qadim l'Inégalé. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Concentration électrique** | Le vaincre sans qu'une distorsion se charge sur un pylône. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Obsession de puissance** | Le vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Qadim l'Inégalé** | Aider des joueurs à le vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-la-cle-d-ahdashim.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Qadim l'Inégalé** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

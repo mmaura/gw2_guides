@@ -228,12 +228,15 @@ def controler_texte(r, lignes, fichier):
 
 
 def controler_nombres(r, lignes, fichier):
-    """Nombres de 4 chiffres ou plus non abrégés (1000 -> 1k), hors années, dates, liens, identifiants et révisions."""
+    """Nombres de 4 chiffres ou plus non abrégés (1000 -> 1k), hors années, dates, liens, identifiants,
+    révisions et points d'assistance (« 1000 points d'assistance » s'écrit en entier)."""
     for n, l in enumerate(lignes, 1):
         texte = re.sub(r"\]\([^)]*\)|<[^>]*>|https?://\S+|`[^`]*`|\b\w+:\d+\b|\d{1,2}/\d{1,2}/\d{4}"
                        r"|\b(?:révision|identifiant|id|n°)\s*\d+", " ", l, flags=re.I)
         for m in re.finditer(r"(?<![\w,.])\d{1,3}(?:[  ]\d{3})+(?![\w,])|(?<![\w,./-])\d{4,}(?![\w,])", texte):
             brut = m.group(0)
+            if re.match(r"\s+points d['’]assistance\b", texte[m.end():]):  # succès « Mentor de raid »
+                continue
             valeur = int(re.sub(r"\D", "", brut))
             if re.fullmatch(r"(19|20)\d\d", brut):  # année
                 continue

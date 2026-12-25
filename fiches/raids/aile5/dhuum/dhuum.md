@@ -216,7 +216,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **La mort est immortelle** | Vaincre Dhuum. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | <img src="../../../../icones/divers/mastery-point-path-of-fire.png" alt="Point de maîtrise Path of Fire" width="28"> Path of Fire (PoF) |
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Dévoreur de la mort** | Le vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | Ravitaillement de niveau supérieur de Dhuum |
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Boucher de Dhuum** | Le vaincre 250 fois. Une victoire en mode défi en vaut trois. | 25 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | Titre « Boucher de Dhuum » |
-| <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Dhuum**\* | Aider des joueurs à le vaincre pour la première fois. | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Dhuum**\* | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 

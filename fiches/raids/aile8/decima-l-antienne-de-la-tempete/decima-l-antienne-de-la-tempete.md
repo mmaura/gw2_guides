@@ -273,7 +273,7 @@ Composition condi proposée pour cette fiche. Les builds viennent de Snow Crows,
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Cour de l'antienne de la tempête légendaire** | La vaincre en mode défi. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Le calme avant la tempête** | En mode défi, ne la laisser gagner aucune charge, et ne charger aucun conduit par une flèche orange ou par le cercle d'un joueur. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Cet insecte connaît la danse** | En mode défi, la vaincre sans mourir et sans être touché par une barrière, une flèche ou le cercle orange d'un autre. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
-| <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Decima** | Aider 1k joueurs à la vaincre pour la première fois. | 0 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-mont-balrior.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Decima** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 0 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 
