@@ -5,7 +5,7 @@ Les combats de groupe de Guild Wars 2 contre des boss, rangés en trois familles
 | Famille | Joueurs | En bref | Fiches |
 |---|---|---|---|
 | [Raids](#raids) | 10 | Huit ailes, où plusieurs rencontres s'enchaînent | Disponibles |
-| [Strikes](#strikes) | 10 | Un seul combat par mission | Deux disponibles |
+| [Strikes](#strikes) | 10 | Un seul combat par mission | Trois disponibles |
 | [Convergences](#convergences) | Jusqu'à 50 | De grandes batailles en instance | À venir |
 
 **Dans le jeu, raids et strikes ne font plus qu'un.** Depuis le 3 février 2026, les strikes (« missions d'attaque » en français) s'appellent des combats de raid et partagent l'interface des raids. Cette page garde les deux familles séparées, car une aile et un combat isolé ne se préparent pas de la même façon.
@@ -29,7 +29,7 @@ Les ailes 1 à 3 forment un même raid, le Taillis abandonné (Forsaken Thicket)
 
 ## Strikes
 
-*Deux fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md) et [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md). Le reste de la liste sert de plan pour la suite.*
+*Trois fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md) et [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md). Le reste de la liste sert de plan pour la suite.*
 
 ### Jeu de base
 
@@ -48,7 +48,7 @@ L'extension Path of Fire est exigée.
 |---|---|---|---|---|
 | **[Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md)** | Shiverpeaks Pass | Sentinelle couvegivre | Non | 17 septembre 2019 |
 | **[Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md)** | Voice of the Fallen and Claw of the Fallen | La Voix et la Griffe des déchus | Non | 19 novembre 2019 |
-| **Fraenir de Jormag** | Fraenir of Jormag | Fraenir de Jormag, Sentinelle couvegivre | Non | 19 novembre 2019 |
+| **[Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md)** | Fraenir of Jormag | Fraenir de Jormag, Sentinelle couvegivre | Non | 19 novembre 2019 |
 | **Désosseur** | Boneskinner | Désosseur | Non | 19 novembre 2019 |
 | **Murmure de Jormag** | Whisper of Jormag | Murmure de Jormag | Non | 28 janvier 2020 |
 | **Forge de l'acier** | Forging Steel | Forgeron ancestral | Non | 17 mars 2020 |
