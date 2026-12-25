@@ -38,6 +38,45 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/awakened-mending.png": {
+  "type": "fichier",
+  "en": "Awakened Mending",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Awakened_Mending.png",
+  "demandes": [
+   "fichier:awakened mending.png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/barrel-carrier-keg-brawl-training.png": {
+  "type": "fichier",
+  "en": "Barrel Carrier (keg brawl training)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Barrel_Carrier_(keg_brawl_training).png",
+  "demandes": [
+   "fichier:barrel carrier (keg brawl training).png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/barrier.png": {
+  "type": "divers",
+  "en": "Barrier",
+  "fr": "Barrière",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Barrier.png",
+  "demandes": [
+   "*:barriere"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/binding-roots.png": {
   "type": "fichier",
   "en": "Binding Roots",
@@ -89,6 +128,19 @@
    "fichier:bloodstone blessed.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/bloodstone-infused-shield.png": {
+  "type": "fichier",
+  "en": "Bloodstone-Infused shield",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Bloodstone-Infused_shield.png",
+  "demandes": [
+   "fichier:bloodstone-infused shield.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/blue-guardian-portrait.png": {
   "type": "fichier",
@@ -246,6 +298,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/defensive-inspiration.png": {
+  "type": "fichier",
+  "en": "Defensive Inspiration",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Defensive_Inspiration.png",
+  "demandes": [
+   "fichier:defensive inspiration.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/derangement.png": {
   "type": "fichier",
   "en": "Derangement",
@@ -271,6 +336,19 @@
    "fichier:despair attunement.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/diminished.png": {
+  "type": "fichier",
+  "en": "Diminished",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Diminished.png",
+  "demandes": [
+   "fichier:diminished.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/downpour.png": {
   "type": "fichier",
@@ -441,6 +519,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/frenzy-sparki-and-slick.png": {
+  "type": "fichier",
+  "en": "Frenzy (Sparki and Slick)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Frenzy_(Sparki_and_Slick).png",
+  "demandes": [
+   "fichier:frenzy (sparki and slick).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/frostbite-bitterfrost-frontier.png": {
   "type": "fichier",
   "en": "Frostbite (Bitterfrost Frontier)",
@@ -519,6 +610,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/grenade-shot.png": {
+  "type": "fichier",
+  "en": "Grenade Shot",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Grenade_Shot.png",
+  "demandes": [
+   "fichier:grenade shot.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/guilt-exploitation.png": {
   "type": "fichier",
   "en": "Guilt Exploitation",
@@ -531,6 +635,32 @@
    "fichier:guilt exploitation.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/harpoon-tt6-b-devourer.png": {
+  "type": "fichier",
+  "en": "Harpoon (TT6-B Devourer)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Harpoon_(TT6-B_Devourer).png",
+  "demandes": [
+   "fichier:harpoon (tt6-b devourer).png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/heat-level.png": {
+  "type": "fichier",
+  "en": "Heat Level",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Heat_Level.png",
+  "demandes": [
+   "fichier:heat level.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/heat-wave-matthias-gabrel-effect.png": {
   "type": "fichier",
@@ -687,6 +817,19 @@
    "fichier:light aura.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/longshot.png": {
+  "type": "fichier",
+  "en": "Longshot",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Longshot.png",
+  "demandes": [
+   "fichier:longshot.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/mace-smash.png": {
   "type": "fichier",
@@ -1325,6 +1468,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/rifle-shot.png": {
+  "type": "fichier",
+  "en": "Rifle Shot",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Rifle_Shot.png",
+  "demandes": [
+   "fichier:rifle shot.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/rush.png": {
   "type": "fichier",
   "en": "Rush",
@@ -1467,6 +1623,19 @@
    "fichier:skill.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/smoke-grenade.png": {
+  "type": "fichier",
+  "en": "Smoke Grenade",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Smoke_Grenade.png",
+  "demandes": [
+   "fichier:smoke grenade.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/snowstorm-matthias-gabrel-effect.png": {
   "type": "fichier",
@@ -1636,6 +1805,19 @@
    "fichier:targeted (vishen steelshot).png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/team-fire.png": {
+  "type": "fichier",
+  "en": "Team Fire",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Team_Fire.png",
+  "demandes": [
+   "fichier:team fire.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/tear-instability.png": {
   "type": "fichier",
