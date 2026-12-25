@@ -141,6 +141,9 @@ STRIKES = {
     "fraenir-de-jormag": ("Fraenir of Jormag", "epopee-du-givre", "fraenir-of-jormag-raid-guide", "Whisper in the Dark"),
     "desosseur": ("Boneskinner", "epopee-du-givre", "boneskinner-raid-guide", "Whisper in the Dark"),
     "murmure-de-jormag": ("Whisper of Jormag", "epopee-du-givre", "whisper-of-jormag-raid-guide", "Shadow in the Ice"),
+    # GuildJen n'a pas de guide de ce combat : son article sur les succès de l'épisode en tient lieu.
+    "forge-de-l-acier": ("Forging Steel", "epopee-du-givre", "visions-of-the-past-steel-and-fire-achievements-guide",
+                         "Visions of the Past: Steel and Fire"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -156,6 +159,8 @@ BOSS += [
     ("desosseur", "Boneskinner", ["Boneskinner (legendary)"], "Boneskinner", None, ["Désosseur"]),
     ("murmure-de-jormag", "Whisper of Jormag", ["Whisper of Jormag (NPC)"], "Whisper of Jormag", None,
      ["Murmure de Jormag"]),
+    ("forge-de-l-acier", "Ancient Forgeman", ["Ancient Forgeman"], "Ancient Forgeman", "Trip Preparations",
+     ["Forge de l'acier", "Forging Steel", "Forgeron ancestral"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)

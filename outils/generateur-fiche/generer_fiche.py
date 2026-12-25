@@ -47,6 +47,7 @@ INDICES = {"Bandit Trio": ["prison camp"], "Matthias Gabrel": ["Matthias"],
            "Fraenir of Jormag": ["Fraenir", "Raven Sanctum", "Legendary High Shaman"],
            "Boneskinner": ["Boneskinner", "Raven Sanctum"],
            "Whisper of Jormag": ["Whisper of Jormag"],
+           "Ancient Forgeman": ["Ancient Forgeman", "Forging Steel", "strike mission"],
            "Deimos": ["the demon"], "Statues of Grenth": ["Statue of", "statue events"]}
 SUCCES_GENERAUX = re.compile(r"Raid Mentor|Down and Out|Undefeated|raid wing|all other achievements|every encounter")
 # Noms officiels des fractales (catégories de succès de l'API) et résistance à l'agonie qui réduit ses dégâts
@@ -296,7 +297,9 @@ def nom_boss(boss, extrait, voc):
     nom = boss[1]
     if boss[0] in extracteur.STRIKES:  # la fiche porte le nom du strike, celui de sa carte
         page = extracteur.AILES[boss[0]]
-        fr = voc.chercher(page, ("carte",))[0]
+        # Forge de l'acier a deux cartes, publique et escouade : leur nom porte cette précision, qu'on retire.
+        fr = voc.chercher(page, ("carte",))[0] or voc.chercher(f"{page} (Public)", ("carte",))[0]
+        fr = fr and re.sub(r"\s*\([^)]*\)$", "", fr)
         return (fr, None) if fr else (page, "Aucun nom français trouvé")
     if boss[0] in extracteur.FRACTALES:
         connu = NOMS_FRACTALE.get(nom)
