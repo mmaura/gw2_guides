@@ -24,16 +24,15 @@ Le reste :
 4. Fractales CM : compléter la fiche du Tyran éternel dès qu'un guide du mode défi existe (Hardstuck, GuildJen, wiki).
 5. Convergences : contenu à ajouter plus tard (voir « Page des raids » dans [questions-raids.md](questions-raids.md)).
 
-Ensuite : publication en site statique, dans un projet et un dépôt GitHub séparés (décision du responsable du projet, 25 décembre 2026). Le site lira les fiches depuis la branche `main` de ce dépôt : tout changement d'arborescence ou de format l'affecte. Le générateur de site n'est pas choisi. Il devra garder les liens relatifs vers `icones/` et accepter le format d'image retenu (voir ci-dessous).
-
 ## Déjà tranché, ne pas redemander
 
+- Publication (25 décembre 2026) : pas de GitHub Pages pour ce dépôt. Il sert de source de données au site [gw2_guide_www](https://github.com/mmaura/gw2_guide_www), généré avec Astro, qui lit les fiches sur la branche `main`. Tout changement d'arborescence ou de format l'affecte : garder les liens relatifs vers `icones/`.
 - Mention ArenaNet de [COPYRIGHT.md](../COPYRIGHT.md) : validée par le responsable du projet le 23 décembre 2026.
 - « Mentor de raid » : texte choisi par le responsable du projet le 25 décembre 2026, le même pour tous les boss : « Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). » « Points d'assistance » est de nous : le jeu écrit « Aider 1000 nouveaux joueurs » (nombre absent du texte de l'API, donné par `tiers[].count` et le wiki), mais sa description compte aussi, pour moins, ceux qui n'ont pas vaincu le boss cette semaine. Gain par joueur inconnu.
 
 ## Question ouverte sur le format des images
 
-Balises `<img>` ou Markdown : le responsable du projet tranchera une fois le moteur de restitution choisi. En attendant, on garde `<img>`, car le Markdown simple ne règle pas la taille (certaines icônes font 128 px et s'affichent à 24 ou 32 px). Options :
+Balises `<img>` ou Markdown : au responsable du projet de trancher. Le moteur du site est maintenant choisi (Astro), et le site prévoit de lire les `<img>` et de garder leur largeur. En attendant, on garde `<img>`, car le Markdown simple ne règle pas la taille (certaines icônes font 128 px et s'affichent à 24 ou 32 px). Options :
 
 - garder `<img>` ;
 - `![alt](chemin)`, en réduisant les fichiers d'images à la taille voulue ;

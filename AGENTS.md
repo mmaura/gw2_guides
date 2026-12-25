@@ -4,7 +4,7 @@ Ce fichier s'adresse à toute personne ou tout agent qui reprend le projet. Avec
 
 ## But
 
-Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec les images et icônes officielles. Elles couvrent les boss de raid (ailes 1 à 8) et, depuis décembre 2026, les fractales en mode défi (CM) et les strikes. Le site sera ensuite publié en version statique avec GitHub Pages.
+Produire des fiches en français sur Guild Wars 2, en Markdown, illustrées avec les images et icônes officielles. Elles couvrent les boss de raid (ailes 1 à 8) et, depuis décembre 2026, les fractales en mode défi (CM) et les strikes. Ce dépôt n'est pas publié lui-même (pas de GitHub Pages) : il sert de source de données au site [gw2_guide_www](https://github.com/mmaura/gw2_guide_www), qui lit sa branche `main`. Tout changement d'arborescence ou de format affecte donc le site.
 
 ## Par où commencer
 
