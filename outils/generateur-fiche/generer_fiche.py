@@ -48,6 +48,7 @@ INDICES = {"Bandit Trio": ["prison camp"], "Matthias Gabrel": ["Matthias"],
            "Boneskinner": ["Boneskinner", "Raven Sanctum"],
            "Whisper of Jormag": ["Whisper of Jormag"],
            "Ancient Forgeman": ["Ancient Forgeman", "Forging Steel", "strike mission"],
+           "Varinia Stormsounder": ["Cold War", "Minister of Morale"],
            "Deimos": ["the demon"], "Statues of Grenth": ["Statue of", "statue events"]}
 SUCCES_GENERAUX = re.compile(r"Raid Mentor|Down and Out|Undefeated|raid wing|all other achievements|every encounter")
 # Noms officiels des fractales (catégories de succès de l'API) et résistance à l'agonie qui réduit ses dégâts

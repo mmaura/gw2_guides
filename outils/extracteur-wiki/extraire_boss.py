@@ -144,6 +144,7 @@ STRIKES = {
     # GuildJen n'a pas de guide de ce combat : son article sur les succès de l'épisode en tient lieu.
     "forge-de-l-acier": ("Forging Steel", "epopee-du-givre", "visions-of-the-past-steel-and-fire-achievements-guide",
                          "Visions of the Past: Steel and Fire"),
+    "guerre-froide": ("Cold War", "epopee-du-givre", "cold-war-raid-guide", "No Quarter"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -161,6 +162,8 @@ BOSS += [
      ["Murmure de Jormag"]),
     ("forge-de-l-acier", "Ancient Forgeman", ["Ancient Forgeman"], "Ancient Forgeman", "Trip Preparations",
      ["Forge de l'acier", "Forging Steel", "Forgeron ancestral"]),
+    ("guerre-froide", "Varinia Stormsounder", ["Varinia Stormsounder"], "Varinia Stormsounder", "Wave defense",
+     ["Guerre froide", "Cold War", "Ministre du moral", "Minister of Morale"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
