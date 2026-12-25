@@ -20,7 +20,7 @@ Le reste :
 
 1. Outil 6 : générateur de schémas. Y inclure les signaux d'attaque (`signal()` et `joueur()`, copiés dans deux scripts). Base conseillée : `aile2/schemas-source/commun.py`, module commun aux scripts des ailes 2 et 3. Il resterait à le déplacer dans `outils/` et à y raccorder l'aile 1, dont les scripts ont chacun leur copie. Celles de Gorseval et de Sabetha dessinent sur la carte vue de dessus, avec un repère simple (centre en 0, bord au rayon 1) et des panneaux côte à côte.
 2. Outil 7 : extracteur de journaux dps.report. Il servirait notamment à trancher la durée de Tempête magique (voir [questions-raids.md](questions-raids.md)).
-3. Fiches des strikes : cinq sur dix-sept sont rédigées. Ordre proposé : la suite de L'Épopée du givre, à commencer par la Guerre froide. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
+3. Fiches des strikes : cinq sur dix-sept sont rédigées. Ordre proposé : la suite de L'Épopée du givre, à commencer par Forge de l'acier. La liste, avec les noms français, est dans la [page des raids](../fiches/raids/index.md).
 4. Fractales CM : compléter la fiche du Tyran éternel dès qu'un guide du mode défi existe (Hardstuck, GuildJen, wiki).
 5. Convergences : contenu à ajouter plus tard (voir « Page des raids » dans [questions-raids.md](questions-raids.md)).
 
