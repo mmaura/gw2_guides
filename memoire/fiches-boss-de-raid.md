@@ -2,7 +2,7 @@
 
 Modèle v2, 22 décembre 2026. Il s'applique uniquement aux boss de raid. Exemple à imiter : [Gardien de la Vallée](../fiches/raids/aile1/gardien-de-la-vallee/gardien-de-la-vallee.md).
 
-Chaque boss a un dossier, rangé dans celui de son aile (`fiches/raids/aileN/<boss>/`), avec deux documents : la fiche et sa page de statut (`statut.md`).
+Chaque boss a un dossier, rangé dans celui de son aile (`fiches/raids/aileN/<boss>/`), avec deux documents : la fiche et sa page de statut (`statut.md`). Un troisième fichier, `donnees.json`, sert au site : voir [son format](donnees-du-site.md). Le créer avec chaque nouvelle fiche, et le mettre à jour si le tableau des succès change.
 
 ## Modèle de la fiche
 

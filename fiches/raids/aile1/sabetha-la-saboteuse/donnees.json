@@ -1,0 +1,16 @@
+{
+  "nom_en": "Sabetha the Saboteur",
+  "raid_id": "sabetha",
+  "boss_ids": [15375],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 2659, "nom": "Extincteur" },
+    { "id": 2652, "nom": "Dernier canon" },
+    { "id": 2664, "nom": "Esquive des flammes" },
+    { "id": 2668, "nom": "Mon héros !" },
+    { "id": 2661, "nom": "Décollage" },
+    { "id": 9140, "nom": "Mentor de raid : Sabetha" }
+  ],
+  "killproof_items": [{ "id": 77728, "nom": "Fragment du lance-flammes de Sabetha" }],
+  "verifie_le": "2026-12-25"
+}

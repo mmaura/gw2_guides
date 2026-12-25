@@ -1,0 +1,14 @@
+{
+  "nom_en": "Twin Largos",
+  "raid_id": "twin_largos",
+  "boss_ids": [21105, 21089],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 4364, "nom": "Assassins aquatiques" },
+    { "id": 4397, "nom": "Baignade interdite" },
+    { "id": 4429, "nom": "Et si on ne refaisait plus jamais ça ?" },
+    { "id": 9100, "nom": "Mentor de raid : Jumeaux Largos" }
+  ],
+  "killproof_items": [{ "id": 88860, "nom": "Coupon des jumeaux largos" }],
+  "verifie_le": "2026-12-25"
+}

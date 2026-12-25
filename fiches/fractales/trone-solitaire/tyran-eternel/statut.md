@@ -51,6 +51,7 @@ Captures prioritaires : les quatre attaques de la construction de Galdra.
 | Composition | Reprise de la fiche de MAMA ; Égide, Stabilité et contrôle à confirmer dans ce combat | Essai en jeu |
 | Skills de secours contre l'Impact céleste | Distorsion et deux autres, donnés par Hardstuck pour le mode normal. Le texte de « Nous ne capitulerons jamais ! » prévient que certains skills de boss l'ignorent | Essai en CM |
 | Sources inaccessibles | Discretize, Boostroom, Nerdburglars, MassivelyOP, MetaBattle et Reddit (bloqués par le réseau de la session), forum officiel (erreur 403). Hardstuck n'a pas de page pour ce CM (erreur 404) | Relire depuis un autre réseau |
+| Identifiant 28051 dans `donnees.json` | Il vient d'Elite Insights ; la liste de dps.report n'a pas encore ce boss (25 décembre 2026) | Revoir https://dps.report/docs/bossIds.txt |
 
 Les succès de toute la fractale sont dans [sa page](../index.md#succès-de-la-fractale).
 

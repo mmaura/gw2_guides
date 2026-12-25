@@ -1,0 +1,18 @@
+{
+  "nom_en": "Decima, the Stormsinger",
+  "raid_id": "decima",
+  "boss_ids": [26774, 26867],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 8485, "nom": "Raid : Decima, l'antienne de la tempête" },
+    { "id": 8580, "nom": "Cour de l'antienne de la tempête légendaire" },
+    { "id": 8601, "nom": "Le calme avant la tempête" },
+    { "id": 8603, "nom": "Cet insecte connaît la danse" },
+    { "id": 8469, "nom": "Mentor de raid : Decima" }
+  ],
+  "killproof_items": [
+    { "id": 103754, "nom": "Coupon de Decima" },
+    { "id": 104246, "nom": "Malle magnifique de Decima" }
+  ],
+  "verifie_le": "2026-12-25"
+}

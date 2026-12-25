@@ -50,10 +50,12 @@ Au besoin seulement : les `LISEZMOI.md` (commandes utiles plus bas), `memoire/ou
 | `memoire/fiches-boss-de-fractale.md` | ce qui change pour les fiches de fractale CM |
 | `memoire/fiches-boss-de-strike.md` | ce qui change pour les fiches de strike |
 | `memoire/pages-d-aile.md` | modèle et méthode des pages de présentation des ailes |
+| `memoire/donnees-du-site.md` | format et règles des `donnees.json` |
 | `memoire/outils.md` | constats sur les outils et leurs sources |
 | `outils/` | scripts ; chaque outil a son `LISEZMOI.md` |
+| `donnees.json` | à côté de chaque fiche et de chaque page d'aile ou de fractale : identifiants lus par le site ([format](memoire/donnees-du-site.md)) |
 | `icones/` | icônes partagées par toutes les fiches ; `sources.json` garde l'origine de chacune |
-| `fiches/raids/aileN/<boss>/` | une fiche, rangée dans le dossier de son aile (`aile1/`, `aile2/`…) : `<boss>.md`, `statut.md`, `images/`, `schemas-source/` |
+| `fiches/raids/aileN/<boss>/` | une fiche, rangée dans le dossier de son aile (`aile1/`, `aile2/`…) : `<boss>.md`, `statut.md`, `donnees.json`, `images/`, `schemas-source/` |
 | `fiches/raids/aileN/index.md` | présentation de l'aile, avec ses propres `images/` et `schemas-source/` |
 | `fiches/strikes/<extension>/<strike>/` | une fiche de strike, avec les mêmes fichiers |
 | `fiches/fractales/<fractale>/<boss>/` | une fiche de fractale CM, avec les mêmes fichiers |
@@ -122,13 +124,16 @@ python3 outils/verificateur-fiche/verifier_fiche.py fiches/raids/aile1/gardien-d
 python3 outils/lecteur-source/lire_source.py "Nightmare Fractal" --section MAMA
 python3 outils/lecteur-source/lire_source.py "fr:Singularité de Gardebrume" https://… --chercher "terme|autre terme"
 
+# 9. Vérifier les donnees.json (n'affiche que les erreurs)
+python3 outils/verificateur-donnees/verifier_donnees.py
+
 # Redessiner les schémas du Gardien de la Vallée
 python3 fiches/raids/aile1/gardien-de-la-vallee/schemas-source/dessiner_schemas.py --sortie /tmp/essai
 ```
 
-Détails : [extracteur](outils/extracteur-wiki/LISEZMOI.md), [icônes](outils/recuperateur-icones/LISEZMOI.md), [glossaire](outils/glossaire/LISEZMOI.md), [générateur de fiche](outils/generateur-fiche/LISEZMOI.md), [vérificateur](outils/verificateur-fiche/LISEZMOI.md), [lecteur de source](outils/lecteur-source/LISEZMOI.md).
+Détails : [extracteur](outils/extracteur-wiki/LISEZMOI.md), [icônes](outils/recuperateur-icones/LISEZMOI.md), [glossaire](outils/glossaire/LISEZMOI.md), [générateur de fiche](outils/generateur-fiche/LISEZMOI.md), [vérificateur](outils/verificateur-fiche/LISEZMOI.md), [lecteur de source](outils/lecteur-source/LISEZMOI.md), [vérificateur des données](outils/verificateur-donnees/LISEZMOI.md).
 
-Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et `render.guildwars2.com`. Le glossaire et le vérificateur marchent sans réseau. L'extracteur écrit dans `outils/extracteur-wiki/extraits/`, que git ignore : sur une nouvelle copie, relancer la commande.
+Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et `render.guildwars2.com` ; l'outil 9 lit aussi `dps.report` et, au besoin, `raw.githubusercontent.com`. Le glossaire et le vérificateur marchent sans réseau. L'extracteur écrit dans `outils/extracteur-wiki/extraits/`, que git ignore : sur une nouvelle copie, relancer la commande.
 
 ## Rédiger une nouvelle fiche de boss
 
@@ -137,5 +142,6 @@ Les outils lisent `wiki.guildwars2.com`, `guildjen.com`, `api.guildwars2.com` et
 3. Récupérer les autres icônes, puis placer les images propres à la fiche dans son dossier `images/`.
 4. Dessiner les schémas de placement en partant du script de la fiche de référence. Si la capture d'une attaque est introuvable, suivre « Captures d'attaques introuvables » dans le [modèle](memoire/fiches-boss-de-raid.md).
 5. Compléter `statut.md` : images manquantes, points à vérifier, désaccords entre sources, vocabulaire non officiel.
-6. Comparer la fiche à l'extrait et reformuler toute phrase calquée sur une source.
-7. Lancer le vérificateur et corriger ses erreurs et alertes, puis mettre à jour `memoire/avancement.md`.
+6. Créer `donnees.json` dans le dossier de la fiche, en suivant [son format](memoire/donnees-du-site.md), et le contrôler avec l'outil 9. Même règle pour une page d'aile ou de fractale qui a un tableau de succès.
+7. Comparer la fiche à l'extrait et reformuler toute phrase calquée sur une source.
+8. Lancer le vérificateur et corriger ses erreurs et alertes, puis mettre à jour `memoire/avancement.md`.

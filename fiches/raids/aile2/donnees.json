@@ -1,0 +1,12 @@
+{
+  "nom_en": "Salvation Pass",
+  "succes": [
+    { "id": 9200, "nom": "Émissaire de la rédemption" },
+    { "id": 9172, "nom": "Invaincus : Passage de la rédemption" },
+    { "id": 9194, "nom": "Vite fait, bien fait : Passage de la rédemption" },
+    { "id": 2823, "nom": "Tortionnaire du Passage de la rédemption" },
+    { "id": 2824, "nom": "Maîtrise du Passage de la rédemption" },
+    { "id": 2832, "nom": "Souvenirs dispersés" }
+  ],
+  "verifie_le": "2026-12-25"
+}

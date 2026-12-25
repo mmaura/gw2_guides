@@ -27,7 +27,7 @@ Aucun emplacement vide, mais ces schémas sont dessinés d'après la description
 | Sujet | Ce qui manque | Comment vérifier |
 |---|---|---|
 | Lancer de défi, Nécrose, Mort tourmenté, Faux tournoyante, Guivre de chair élite | Noms donnés par le wiki français seulement, absents de l'API | Lire les infobulles en jeu, client en français |
-| « Mentor de raid : Horreur sans âme » | L'API ne renvoie pas ce succès (9133). Nom formé sur le modèle des autres ailes | Lire le panneau des succès en jeu |
+| « Mentor de raid : Horreur sans âme » | L'API ne renvoie pas ce succès (9133). Nom formé sur le modèle des autres ailes. Dans `donnees.json`, son `id` vaut donc `null` (25 décembre 2026) | Lire le panneau des succès en jeu |
 | Morts tourmentés dans le DPS minimal | Leur nombre dépend de la durée du combat | Lire un journal dps.report |
 | Date du guide Hardstuck | La page affiche seulement « il y a deux ans » | Revoir la page |
 | Sous-groupes conseillés | Assemblage proposé pour cette fiche, sans guide qui le donne tel quel | Essai en raid |

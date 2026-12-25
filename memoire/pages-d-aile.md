@@ -17,6 +17,8 @@ Décision du 22 décembre 2026 : chaque aile de raid (1 à 8) aura sa page de pr
 
 Le détail des combats reste dans les fiches de boss : la page d'aile y renvoie.
 
+Chaque page a un [`donnees.json`](donnees-du-site.md) à côté d'elle, avec les succès de son tableau. Pour une fractale, il contient tous les succès de la fractale, et ceux des fiches de boss restent vides.
+
 ## Méthode constatée
 
 - Images propres à la page dans `aileN/images/`, script et captures d'origine dans `aileN/schemas-source/`. Partir de `dessiner_images.py` de l'aile 1.

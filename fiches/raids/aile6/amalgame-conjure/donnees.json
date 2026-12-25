@@ -1,0 +1,14 @@
+{
+  "nom_en": "Conjured Amalgamate",
+  "raid_id": "conjured_amalgamate",
+  "boss_ids": [43974, 44885],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 4423, "nom": "Une chute tonitruante" },
+    { "id": 4388, "nom": "Charges d'épées et de boucliers" },
+    { "id": 4416, "nom": "Désassemblage requis" },
+    { "id": 9171, "nom": "Mentor de raid : Amalgame conjuré" }
+  ],
+  "killproof_items": [{ "id": 88543, "nom": "Coupon d'amalgame conjuré" }],
+  "verifie_le": "2026-12-25"
+}

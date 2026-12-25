@@ -1,0 +1,19 @@
+{
+  "nom_en": "Gorseval the Multifarious",
+  "raid_id": "gorseval",
+  "boss_ids": [15429],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 2667, "nom": "Mise en bière" },
+    { "id": 2648, "nom": "Anomalie spectrale" },
+    { "id": 2666, "nom": "Gestion de la colère" },
+    { "id": 2649, "nom": "Privé de fantôme" },
+    { "id": 9169, "nom": "Mentor de raid : Gorseval" },
+    { "id": 2647, "nom": "Promenons-nous dans les bois" },
+    { "id": 2662, "nom": "Contre la montre" },
+    { "id": 2665, "nom": "Qui a peur du noir ?" },
+    { "id": 2660, "nom": "Plus vite que le fantôme qui court en tempête" }
+  ],
+  "killproof_items": [{ "id": 77751, "nom": "Morceau de tentacule de Gorseval" }],
+  "verifie_le": "2026-12-25"
+}

@@ -27,7 +27,7 @@ Aucun emplacement vide, mais ces schémas sont dessinés d'après la description
 | Sujet | Ce qui manque | Comment vérifier |
 |---|---|---|
 | Marqueurs des Faucheurs | Déduits en croisant le guide GuildJen et le plan horaire du wiki | Comparer avec une escouade en jeu |
-| « Mentor de raid : Dhuum » | L'API ne renvoie pas ce succès (9167). Nom formé sur le modèle des autres ailes | Lire le panneau des succès en jeu |
+| « Mentor de raid : Dhuum » | L'API ne renvoie pas ce succès (9167). Nom formé sur le modèle des autres ailes. Dans `donnees.json`, son `id` vaut donc `null` (25 décembre 2026) | Lire le panneau des succès en jeu |
 | Sbire | Nom français officiel de « Dhuum's Enforcer » non trouvé | Le cibler en jeu, client en français |
 | DPS minimal | Calcul sur 90 % des PV, sans les Sbires ni les déplacements | Lire un journal dps.report |
 | Sous-groupes conseillés | Assemblage proposé pour cette fiche, sans guide qui le donne tel quel | Essai en raid |

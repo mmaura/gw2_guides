@@ -1,0 +1,13 @@
+{
+  "nom_en": "Deimos",
+  "raid_id": "deimos",
+  "boss_ids": [17154],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 3364, "nom": "Enfin libre" },
+    { "id": 3292, "nom": "Cellule d'isolement" },
+    { "id": 9166, "nom": "Mentor de raid : Deimos" }
+  ],
+  "killproof_items": [{ "id": 80542, "nom": "Fragment du fardeau de Saul" }],
+  "verifie_le": "2026-12-25"
+}

@@ -1,0 +1,15 @@
+{
+  "nom_en": "Statues of Grenth",
+  "raid_id": "statues_of_grenth",
+  "boss_ids": [19691, 19536, 19651, 19844],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 4010, "nom": "La passeuse" },
+    { "id": 4038, "nom": "Brise-glace" },
+    { "id": 3998, "nom": "Sauveur de la mort" },
+    { "id": 4036, "nom": "Régal pour les yeux" },
+    { "id": 4037, "nom": "Statues de limitation" }
+  ],
+  "killproof_items": [{ "id": 85800, "nom": "Coupon de statue" }],
+  "verifie_le": "2026-12-25"
+}

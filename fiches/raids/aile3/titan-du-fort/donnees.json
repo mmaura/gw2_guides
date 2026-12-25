@@ -1,0 +1,17 @@
+{
+  "nom_en": "Keep Construct",
+  "raid_id": "keep_construct",
+  "boss_ids": [16235],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 3024, "nom": "Assiéger la forteresse" },
+    { "id": 3022, "nom": "Je peux semer... un warg" },
+    { "id": 3025, "nom": "Un amour qui fait bondir" },
+    { "id": 3021, "nom": "Contrôle de la mine" },
+    { "id": 3014, "nom": "Démoli" },
+    { "id": 3019, "nom": "Mise au tapis" },
+    { "id": 9136, "nom": "Mentor de raid : Titan du fort" }
+  ],
+  "killproof_items": [{ "id": 78902, "nom": "Gravats de Titan du fort" }],
+  "verifie_le": "2026-12-25"
+}

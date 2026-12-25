@@ -1,0 +1,16 @@
+{
+  "nom_en": "Shattered Observatory Fractal",
+  "succes": [
+    { "id": 3540, "nom": "En pleine floraison" },
+    { "id": 3457, "nom": "Études extrascolaires du genre astral" },
+    { "id": 3494, "nom": "Jouer pour de vrai" },
+    { "id": 3474, "nom": "Aveuglement scientifique" },
+    { "id": 3455, "nom": "Temps de réaction" },
+    { "id": 3528, "nom": "Boucler la boucle" },
+    { "id": 3465, "nom": "Esprit hors du temps" },
+    { "id": 3535, "nom": "Dynamisme" },
+    { "id": 3505, "nom": "Fil sous tension" },
+    { "id": 3513, "nom": "Fractale de l'observatoire détruit" }
+  ],
+  "verifie_le": "2026-12-25"
+}

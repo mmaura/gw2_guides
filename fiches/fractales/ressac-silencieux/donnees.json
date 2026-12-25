@@ -1,0 +1,17 @@
+{
+  "nom_en": "Silent Surf Fractal",
+  "succes": [
+    { "id": 6944, "nom": "Champions de Cavalon" },
+    { "id": 6934, "nom": "Paix et quiétude" },
+    { "id": 6948, "nom": "Pied marin de la Mer de Jade" },
+    { "id": 6937, "nom": "Oreille tendue" },
+    { "id": 6942, "nom": "Enquête sinistre" },
+    { "id": 6947, "nom": "Équipée intrépide" },
+    { "id": 6940, "nom": "Indivisible" },
+    { "id": 6938, "nom": "Explorateurs d'antiquités" },
+    { "id": 6950, "nom": "Serpents résilients" },
+    { "id": 6941, "nom": "Démolisseur de défiance" },
+    { "id": 6952, "nom": "Fractale du Ressac silencieux" }
+  ],
+  "verifie_le": "2026-12-25"
+}

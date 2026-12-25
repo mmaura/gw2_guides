@@ -1,0 +1,13 @@
+{
+  "nom_en": "Samarog",
+  "raid_id": "samarog",
+  "boss_ids": [17188],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 3347, "nom": "Le gardienne va vous recevoir" },
+    { "id": 3342, "nom": "Une rude peine" },
+    { "id": 9186, "nom": "Mentor de raid : Samarog" }
+  ],
+  "killproof_items": [{ "id": 80087, "nom": "Coupon de prisonnier empalé" }],
+  "verifie_le": "2026-12-25"
+}

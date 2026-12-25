@@ -1,0 +1,12 @@
+{
+  "nom_en": "Mythwright Gambit",
+  "succes": [
+    { "id": 9152, "nom": "Aventurier mystique" },
+    { "id": 9130, "nom": "Invaincus : Gambit de forgeconte" },
+    { "id": 9118, "nom": "Vite fait, bien fait : Gambit de forgeconte" },
+    { "id": 4395, "nom": "Habitués de la visite" },
+    { "id": 4409, "nom": "Érudit de forgeconte" },
+    { "id": 4415, "nom": "Port du casque obligatoire" }
+  ],
+  "verifie_le": "2026-12-25"
+}

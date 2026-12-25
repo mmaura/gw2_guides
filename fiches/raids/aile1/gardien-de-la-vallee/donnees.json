@@ -1,0 +1,15 @@
+{
+  "nom_en": "Vale Guardian",
+  "raid_id": "vale_guardian",
+  "boss_ids": [15438],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 2654, "nom": "Dans la Vallée oh oh" },
+    { "id": 2655, "nom": "Arlequin" },
+    { "id": 2658, "nom": "Fuyez pauvres fous" },
+    { "id": 2656, "nom": "Bruit blanc" },
+    { "id": 9105, "nom": "Mentor de raid : Gardien de la Vallée" }
+  ],
+  "killproof_items": [{ "id": 77705, "nom": "Morceau de Gardien de la Vallée" }],
+  "verifie_le": "2026-12-25"
+}

@@ -29,6 +29,7 @@ Aucun emplacement vide, mais ces schémas sont dessinés d'après la description
 | DPS minimal | PV des bras absents des sources ; calcul sans eux | Lire un journal dps.report |
 | Sous-groupes conseillés | Assemblage proposé pour cette fiche, sans guide qui le donne tel quel | Essai en raid |
 | Schémas | Tailles et positions approximatives, dessinées d'après les sources | Comparer à un combat |
+| Identifiant 44885 dans `donnees.json` | dps.report le dit propre au mode défi, Elite Insights au client chinois. Les deux identifiants (43974 et 44885) sont gardés | Journal de combat en CM |
 
 ## Points où les sources divergent
 

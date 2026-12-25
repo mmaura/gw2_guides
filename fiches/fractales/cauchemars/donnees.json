@@ -1,0 +1,15 @@
+{
+  "nom_en": "Nightmare Fractal",
+  "succes": [
+    { "id": 3199, "nom": "Escouade de récupération" },
+    { "id": 3243, "nom": "Responsable en second de labyrinthe" },
+    { "id": 3236, "nom": "Bassin à requins" },
+    { "id": 3218, "nom": "Champion d'esquive volatil" },
+    { "id": 3208, "nom": "Une autre flaque de gelée" },
+    { "id": 3211, "nom": "Saisie de 30 secondes" },
+    { "id": 3205, "nom": "Cauchemar brisé" },
+    { "id": 3180, "nom": "Relever le défi" },
+    { "id": 3209, "nom": "Fractale des Cauchemars" }
+  ],
+  "verifie_le": "2026-12-25"
+}

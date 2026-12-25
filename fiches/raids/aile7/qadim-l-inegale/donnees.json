@@ -1,0 +1,14 @@
+{
+  "nom_en": "Qadim the Peerless",
+  "raid_id": "qadim_the_peerless",
+  "boss_ids": [22000],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 4799, "nom": "Folie des grandeurs" },
+    { "id": 4785, "nom": "Concentration électrique" },
+    { "id": 4800, "nom": "Obsession de puissance" },
+    { "id": 9174, "nom": "Mentor de raid : Qadim l'Inégalé" }
+  ],
+  "killproof_items": [{ "id": 91175, "nom": "Coupon de djinn éthéré" }],
+  "verifie_le": "2026-12-25"
+}

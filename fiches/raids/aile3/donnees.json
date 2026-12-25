@@ -1,0 +1,10 @@
+{
+  "nom_en": "Stronghold of the Faithful",
+  "succes": [
+    { "id": 9188, "nom": "Terreur du fort" },
+    { "id": 9198, "nom": "Invaincus : Forteresse des Fidèles" },
+    { "id": 9199, "nom": "Vite fait, bien fait : Forteresse des Fidèles" },
+    { "id": 3016, "nom": "Fléau du Blanc-Manteau" }
+  ],
+  "verifie_le": "2026-12-25"
+}

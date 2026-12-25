@@ -1,0 +1,12 @@
+{
+  "nom_en": "Bastion of the Penitent",
+  "succes": [
+    { "id": 9112, "nom": "Évadé" },
+    { "id": 9190, "nom": "Invaincus : Bastion du pénitent" },
+    { "id": 9159, "nom": "Vite fait, bien fait : Bastion du pénitent" },
+    { "id": 3299, "nom": "Accueillis en libérateurs" },
+    { "id": 3392, "nom": "Le vrai pillard de Tyrie" },
+    { "id": 3296, "nom": "La voix des morts" }
+  ],
+  "verifie_le": "2026-12-25"
+}

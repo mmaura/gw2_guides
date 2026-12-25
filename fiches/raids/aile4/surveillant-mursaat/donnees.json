@@ -1,0 +1,13 @@
+{
+  "nom_en": "Mursaat Overseer",
+  "raid_id": "mursaat_overseer",
+  "boss_ids": [17172],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 3321, "nom": "Ce n'est qu'un jeu" },
+    { "id": 3287, "nom": "En affinité" },
+    { "id": 9117, "nom": "Mentor de raid : Surveillant mursaat" }
+  ],
+  "killproof_items": [{ "id": 80269, "nom": "Fragment de sol de salle de jeux" }],
+  "verifie_le": "2026-12-25"
+}

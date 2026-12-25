@@ -1,0 +1,14 @@
+{
+  "nom_en": "Cardinal Adina",
+  "raid_id": "adina",
+  "boss_ids": [22006],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 4796, "nom": "Terrain apprivoisé" },
+    { "id": 4788, "nom": "Conservation de la terre" },
+    { "id": 4803, "nom": "Solide comme le roc" },
+    { "id": 9143, "nom": "Mentor de raid : Adina" }
+  ],
+  "killproof_items": [{ "id": 91246, "nom": "Coupon de la cardinale Adina" }],
+  "verifie_le": "2026-12-25"
+}

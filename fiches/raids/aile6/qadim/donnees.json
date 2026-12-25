@@ -1,0 +1,15 @@
+{
+  "nom_en": "Qadim",
+  "raid_id": "qadim",
+  "boss_ids": [20934],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 4396, "nom": "Extinction du djinn de feu" },
+    { "id": 4404, "nom": "Chacun son tour" },
+    { "id": 4361, "nom": "Manipuler le manipulateur" },
+    { "id": 4355, "nom": "Héros de la forge" },
+    { "id": 9113, "nom": "Mentor de raid : Qadim" }
+  ],
+  "killproof_items": [{ "id": 88645, "nom": "Coupon de Qadim" }],
+  "verifie_le": "2026-12-25"
+}

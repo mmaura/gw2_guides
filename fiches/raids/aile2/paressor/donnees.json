@@ -1,0 +1,12 @@
+{
+  "nom_en": "Slothasor",
+  "raid_id": "slothasor",
+  "boss_ids": [16123],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 2826, "nom": "Le grand sommeil" },
+    { "id": 2835, "nom": "Vermisseau glissant" }
+  ],
+  "killproof_items": [{ "id": 77706, "nom": "Champignon de Paressor" }],
+  "verifie_le": "2026-12-25"
+}

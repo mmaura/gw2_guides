@@ -1,0 +1,18 @@
+{
+  "nom_en": "Greer, the Blightbringer",
+  "raid_id": "greer",
+  "boss_ids": [26725],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 8454, "nom": "Raid : Greer, le porte-fléau" },
+    { "id": 8631, "nom": "Cour du porte-fléau légendaire" },
+    { "id": 8548, "nom": "Épargner Ereg" },
+    { "id": 8583, "nom": "Anti-putrescence" },
+    { "id": 8499, "nom": "Mentor de raid : Greer" }
+  ],
+  "killproof_items": [
+    { "id": 104047, "nom": "Coupon de Greer" },
+    { "id": 104399, "nom": "Malle magnifique de Greer" }
+  ],
+  "verifie_le": "2026-12-25"
+}

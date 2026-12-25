@@ -1,0 +1,15 @@
+{
+  "nom_en": "Lonely Tower Fractal",
+  "succes": [
+    { "id": 8067, "nom": "La Tour est à nous, Eparch !" },
+    { "id": 8044, "nom": "Guide infaillible" },
+    { "id": 8051, "nom": "Fraternité solidaire" },
+    { "id": 7946, "nom": "Impassible" },
+    { "id": 8005, "nom": "Arpenteur de fissure" },
+    { "id": 8020, "nom": "Secrets de la Tour" },
+    { "id": 8089, "nom": "Garde résiliente" },
+    { "id": 8040, "nom": "Solitude perpétuelle" },
+    { "id": 8042, "nom": "Fractale de la Tour solitaire" }
+  ],
+  "verifie_le": "2026-12-25"
+}

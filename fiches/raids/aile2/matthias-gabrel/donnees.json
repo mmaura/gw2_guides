@@ -1,0 +1,13 @@
+{
+  "nom_en": "Matthias Gabrel",
+  "raid_id": "matthias",
+  "boss_ids": [16115],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 2836, "nom": "Vengeur du Pacte" },
+    { "id": 2821, "nom": "Seimur avait tort" },
+    { "id": 9170, "nom": "Mentor de raid : Matthias" }
+  ],
+  "killproof_items": [{ "id": 77679, "nom": "Cristal d'abomination du Blanc-Manteau" }],
+  "verifie_le": "2026-12-25"
+}

@@ -1,0 +1,14 @@
+{
+  "nom_en": "Kinfall Fractal",
+  "succes": [
+    { "id": 8783, "nom": "Envol gelé" },
+    { "id": 8707, "nom": "Froid agonisant" },
+    { "id": 8765, "nom": "Tout ce qui demeure" },
+    { "id": 8711, "nom": "Éclate-pas" },
+    { "id": 8710, "nom": "Mode défi de la fractale du deuil du foyer" },
+    { "id": 8763, "nom": "Lumière éternelle" },
+    { "id": 8778, "nom": "Murmures incessants" },
+    { "id": 8762, "nom": "Fractale du deuil du foyer" }
+  ],
+  "verifie_le": "2026-12-25"
+}

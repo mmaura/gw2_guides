@@ -1,0 +1,13 @@
+{
+  "nom_en": "Cairn the Indomitable",
+  "raid_id": "cairn",
+  "boss_ids": [17194],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 3349, "nom": "Effraction" },
+    { "id": 3334, "nom": "Trêve de galéjades" },
+    { "id": 9104, "nom": "Mentor de raid : Cairn" }
+  ],
+  "killproof_items": [{ "id": 80623, "nom": "Fragment de Cairn" }],
+  "verifie_le": "2026-12-25"
+}

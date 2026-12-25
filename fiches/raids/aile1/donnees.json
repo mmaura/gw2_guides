@@ -1,0 +1,12 @@
+{
+  "nom_en": "Spirit Vale",
+  "succes": [
+    { "id": 9150, "nom": "Gardien de la Vallée" },
+    { "id": 2653, "nom": "Invaincu" },
+    { "id": 9154, "nom": "Vite fait, bien fait : Vallée des esprits" },
+    { "id": 2651, "nom": "Trouveur de trésor" },
+    { "id": 2657, "nom": "Faire son deuil" },
+    { "id": 2663, "nom": "Incollable sur les bandits" }
+  ],
+  "verifie_le": "2026-12-25"
+}

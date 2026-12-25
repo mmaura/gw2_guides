@@ -1,0 +1,11 @@
+{
+  "nom_en": "Bandit Trio",
+  "raid_id": "bandit_trio",
+  "boss_ids": [16088, 16137, 16125],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 2830, "nom": "Le Bouclier" },
+    { "id": 2831, "nom": "Défenseur de l'environnement" }
+  ],
+  "verifie_le": "2026-12-25"
+}

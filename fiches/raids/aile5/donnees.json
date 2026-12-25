@@ -1,0 +1,10 @@
+{
+  "nom_en": "Hall of Chains",
+  "succes": [
+    { "id": 9108, "nom": "Sauveur de l'Outre-monde" },
+    { "id": 9141, "nom": "Invaincus : Salle des chaînes" },
+    { "id": 9184, "nom": "Vite fait, bien fait : Salle des chaînes" },
+    { "id": 4020, "nom": "Exécuteur" }
+  ],
+  "verifie_le": "2026-12-25"
+}

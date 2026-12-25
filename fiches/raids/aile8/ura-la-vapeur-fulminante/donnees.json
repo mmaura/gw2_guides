@@ -1,0 +1,19 @@
+{
+  "nom_en": "Ura, the Steamshrieker",
+  "raid_id": "ura",
+  "boss_ids": [26712],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 8472, "nom": "Raid : Ura, la vapeur fulminante" },
+    { "id": 8639, "nom": "Cour de la vapeur fulminante légendaire" },
+    { "id": 8609, "nom": "Maîtrise de la marelle" },
+    { "id": 8581, "nom": "Pas de geysers, pas de problème" },
+    { "id": 8587, "nom": "Conquérant légendaire d'Ura" },
+    { "id": 8462, "nom": "Mentor de raid : Ura" }
+  ],
+  "killproof_items": [
+    { "id": 103996, "nom": "Coupon d'Ura" },
+    { "id": 104355, "nom": "Malle magnifique d'Ura" }
+  ],
+  "verifie_le": "2026-12-25"
+}

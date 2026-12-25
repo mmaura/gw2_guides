@@ -1,0 +1,15 @@
+{
+  "nom_en": "Xera",
+  "raid_id": "xera",
+  "boss_ids": [16246],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 3010, "nom": "Traverser le Château corrompu" },
+    { "id": 3011, "nom": "Manœuvre d'évasion" },
+    { "id": 3013, "nom": "Un léger grain de folie" },
+    { "id": 3017, "nom": "Démantelé" },
+    { "id": 9157, "nom": "Mentor de raid : Xera" }
+  ],
+  "killproof_items": [{ "id": 78942, "nom": "Morceau de ruban" }],
+  "verifie_le": "2026-12-25"
+}

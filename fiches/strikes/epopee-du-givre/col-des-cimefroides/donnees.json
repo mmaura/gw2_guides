@@ -1,0 +1,12 @@
+{
+  "nom_en": "Shiverpeaks Pass",
+  "boss_ids": [22154],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 4979, "nom": "Coup de froid" },
+    { "id": 4928, "nom": "Lisse comme la glace" },
+    { "id": 4919, "nom": "Brise-glace" },
+    { "id": 5872, "nom": "(Bonus) Contre-attaque : Col des Cimefroides" }
+  ],
+  "verifie_le": "2026-12-25"
+}

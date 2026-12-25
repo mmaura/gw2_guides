@@ -1,0 +1,12 @@
+{
+  "nom_en": "Mount Balrior",
+  "succes": [
+    { "id": 9193, "nom": "Briseur de Titans" },
+    { "id": 8502, "nom": "Invaincu : mont Balrior" },
+    { "id": 9187, "nom": "Vite fait, bien fait : Mont Balrior" },
+    { "id": 8461, "nom": "Conquérant de colifichets de Titan : mont Balrior" },
+    { "id": 8612, "nom": "Fléau des dieux" },
+    { "id": 8476, "nom": "Expert du raid du mont Balrior" }
+  ],
+  "verifie_le": "2026-12-25"
+}

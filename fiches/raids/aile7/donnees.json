@@ -1,0 +1,13 @@
+{
+  "nom_en": "The Key of Ahdashim",
+  "succes": [
+    { "id": 9129, "nom": "Ami des djinns" },
+    { "id": 9148, "nom": "Invaincus : La clé d'Ahdashim" },
+    { "id": 9164, "nom": "Vite fait, bien fait : La clé d'Ahdashim" },
+    { "id": 4781, "nom": "Passeport pour Ahdashim" },
+    { "id": 4790, "nom": "Érudit d'Ahdashim" },
+    { "id": 4791, "nom": "Danseur du puits" },
+    { "id": 4798, "nom": "Agent secret" }
+  ],
+  "verifie_le": "2026-12-25"
+}
