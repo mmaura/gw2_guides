@@ -1,0 +1,19 @@
+{
+  "nom_en": "Xunlai Jade Junkyard",
+  "boss_ids": [23957],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 6084, "nom": "Décharge de Xunlai Jade" },
+    { "id": 6549, "nom": "Clarté" },
+    { "id": 6411, "nom": "Décharge de Xunlai Jade légendaire" },
+    { "id": 6551, "nom": "Immangeable" },
+    { "id": 6526, "nom": "Regard dans le Vide" }
+  ],
+  "killproof_items": [
+    { "id": 106954, "nom": "Malle d'Ankka" },
+    { "id": 95982, "nom": "Malle d'Ankka" },
+    { "id": 106999, "nom": "Malle magnifiques d'Ankka" },
+    { "id": 96638, "nom": "Malle magnifiques d'Ankka" }
+  ],
+  "verifie_le": "2026-12-25"
+}
