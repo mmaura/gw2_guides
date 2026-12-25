@@ -818,6 +818,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/mastery-point-icebrood-saga.png": {
+  "type": "fichier",
+  "en": "Mastery point (Icebrood Saga)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mastery_point_(Icebrood_Saga).png",
+  "demandes": [
+   "fichier:mastery point (icebrood saga).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/mastery-point-janthir-wilds.png": {
   "type": "fichier",
   "en": "Mastery point (Janthir Wilds)",
@@ -1844,6 +1857,19 @@
    "fichier:updraft.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/use-soul-binder.png": {
+  "type": "fichier",
+  "en": "Use Soul Binder",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Use_Soul_Binder.png",
+  "demandes": [
+   "fichier:use soul binder.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/vale-guardian.png": {
   "type": "divers",
@@ -3668,6 +3694,19 @@
    "skill:31496"
   ],
   "date": "2026-12-23"
+ },
+ "skills/summon-flesh-wurm.png": {
+  "type": "skill",
+  "en": "Summon Flesh Wurm",
+  "fr": "Invoque une Guivre de chair",
+  "id": 10543,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/CD56F233547743C66BDF0C14BA3B2297AB3E04F1/103805.png",
+  "demandes": [
+   "skill:summon flesh wurm"
+  ],
+  "date": "2026-12-25"
  },
  "skills/surge-of-the-mists-28978.png": {
   "type": "skill",
