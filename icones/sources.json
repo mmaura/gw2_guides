@@ -623,6 +623,32 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/knockdown.png": {
+  "type": "fichier",
+  "en": "Knockdown",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Knockdown.png",
+  "demandes": [
+   "fichier:knockdown.png"
+  ],
+  "date": "2026-12-25"
+ },
+ "divers/launch.png": {
+  "type": "fichier",
+  "en": "Launch",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Launch.png",
+  "demandes": [
+   "fichier:launch.png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/ley-line-gliding.png": {
   "type": "fichier",
   "en": "Ley Line Gliding",
@@ -1078,6 +1104,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/overcharged-gate-golem.png": {
+  "type": "fichier",
+  "en": "Overcharged (Gate Golem)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Overcharged_(Gate_Golem).png",
+  "demandes": [
+   "fichier:overcharged (gate golem).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/playback-mode.png": {
   "type": "fichier",
   "en": "Playback Mode",
@@ -1090,6 +1129,19 @@
    "fichier:playback mode.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/power-of-vigilance.png": {
+  "type": "fichier",
+  "en": "Power of Vigilance",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Power_of_Vigilance.png",
+  "demandes": [
+   "fichier:power of vigilance.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/protect.png": {
   "type": "fichier",
@@ -1298,6 +1350,19 @@
    "fichier:shared agony.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/shattered-psyche.png": {
+  "type": "fichier",
+  "en": "Shattered Psyche",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Shattered_Psyche.png",
+  "demandes": [
+   "fichier:shattered psyche.png"
+  ],
+  "date": "2026-12-25"
  },
  "divers/shell-shocked.png": {
   "type": "fichier",
