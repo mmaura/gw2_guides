@@ -7,7 +7,7 @@ Suivi de la fiche [Décharge de Xunlai Jade](decharge-de-xunlai-jade.md), au 25 
 | **Fiche** | Rédigée, à relire par le responsable du projet |
 | **Images manquantes** | 0 (8 schémas et 1 image à remplacer par des captures) |
 | **Références manquantes ou à vérifier** | 17 |
-| **Points où les sources divergent** | 11 |
+| **Points où les sources divergent** | 12 |
 
 ## Images manquantes
 
@@ -59,6 +59,7 @@ Sources refusées par le réseau : dps.report (identifiants des logs) et YouTube
 | Durée du Pouvoir du Vide, mode normal | 60 s (wiki) ; jusqu'à ce que la barre d'Ankka soit brisée (Hardstuck) | 60 s |
 | Quaggans | Dégâts « inévitables » (wiki) ; esquive et blocage possibles (Hardstuck) ; s'écarter (GuildJen) | Sortir des cercles, sans parler d'esquive |
 | Protection du Sanctuaire | 10 s (wiki, texte de l'effet) ; 15 s (GuildJen) | Les deux, le plan de jeu suit 10 s |
+| Mains de la mort en mode défi | Superposées, elles tuent (wiki, tableau ; GuildJen) ; « les superposer autant que possible » au bord (wiki, conseils) | Séparées |
 | Cible des balles d'Ankka | Tous les joueurs (wiki) ; le joueur le plus loin, en mode défi (GuildJen) | Wiki, et GuildJen cité en mode défi |
 | Apparition de la Haine réanimée | Dès 40 % en mode normal (wiki, Hardstuck) ; GuildJen n'en parle qu'en mode défi | Wiki |
 | Cible de la Haine réanimée | Le joueur le plus loin (wiki) ; un joueur, sans précision (Hardstuck, GuildJen) | Wiki |
