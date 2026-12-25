@@ -1,0 +1,19 @@
+{
+  "nom_en": "Aetherblade Hideout",
+  "boss_ids": [24033, 24768, 25247],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 6354, "nom": "Cachette des Étherlames" },
+    { "id": 6527, "nom": "Sauts à gogo" },
+    { "id": 6433, "nom": "Cachette des Étherlames légendaire" },
+    { "id": 6550, "nom": "Couverture totale" },
+    { "id": 6530, "nom": "Triangulation" }
+  ],
+  "killproof_items": [
+    { "id": 107067, "nom": "Malle de Mai Trin" },
+    { "id": 95638, "nom": "Malle de Mai Trin" },
+    { "id": 106935, "nom": "Malle magnifiques de Mai Trin" },
+    { "id": 97269, "nom": "Malle magnifiques de Mai Trin" }
+  ],
+  "verifie_le": "2026-12-25"
+}
