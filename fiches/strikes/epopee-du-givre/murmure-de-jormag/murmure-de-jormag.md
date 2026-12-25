@@ -43,7 +43,7 @@ Strike de L'Épopée du givre, contre le Murmure de Jormag (Whisper of Jormag). 
 
 Skills utiles :
 
-- **Guivre** : <img src="../../../../icones/skills/summon-flesh-wurm.png" alt="Invoque une Guivre de chair" width="24"> Invoque une Guivre de chair (Nécromant). Le golem d'un <img src="../../../../icones/specialisations/mechanist.png" alt="Méca-artisan" width="24"> Méca-artisan peut servir de remplaçant, d'après Hardstuck.
+- **Guivre** : <img src="../../../../icones/skills/summon-flesh-wurm.png" alt="Invoque une Guivre de chair" width="24"> Invoque une Guivre de chair (Nécromant). Le golem d'un <img src="../../../../icones/specialisations/mechanist.png" alt="Méchamancien" width="24"> Méchamancien peut servir de remplaçant, d'après Hardstuck.
 - **Cercle vert** : <img src="../../../../icones/skills/rebound-29968.png" alt="« Reprenez-vous ! »" width="24"> « Reprenez-vous ! » (Cataclyste), quand le groupe ne peut pas se réunir.
 - **Stabilité** : <img src="../../../../icones/skills/stand-your-ground-9153.png" alt="« Tenez bon ! »" width="24"> « Tenez bon ! » et <img src="../../../../icones/skills/hallowed-ground-9253.png" alt="Sol consacré" width="24"> Sol consacré (Gardien).
 - **Action spéciale** : <img src="../../../../icones/divers/shattered-psyche.png" alt="Psyché brisée" width="24"> Psyché brisée, <img src="../../../../icones/divers/spirit-nova.png" alt="Nova spirituelle" width="24"> Nova spirituelle ou <img src="../../../../icones/divers/night-terror.png" alt="Terreur nocturne" width="24"> Terreur nocturne selon la semaine (voir « Stratégie »).
@@ -131,8 +131,8 @@ Plateforme ronde au fond d'une grotte. Le boss apparaît à la place de la forma
 |---|---|---|---|---|---|---|---|---|
 | **Chaînes** | Orage de glace | **Cercles orange** | **Chaînes** | Heurt vicieux\* | **Cercle vert** | **Chaînes** | Heurt vicieux\* | **Vortex** |
 
-- Les chaînes durent plusieurs attaques, puis trois autres joueurs sont pris. Les cercles orange et le Heurt vicieux\* arrivent donc pendant qu'elles sont actives.
-- **Enchaîné pendant un Heurt vicieux\*** : descendre droit, sans balayer l'arène avec sa chaîne. Un petit pas en avant ou en arrière suffit pour éviter la pointe.
+- Les chaînes durent un moment, puis trois joueurs sont de nouveau tirés au hasard. Les cercles orange et le Heurt vicieux\* arrivent donc pendant qu'elles sont actives.
+- **Enchaîné pendant un Heurt vicieux\*** : planer dans l'axe de sa chaîne, vers le boss ou à l'opposé, pour éviter la pointe sans balayer l'arène.
 - **Vers 25 %, ne pas briser la barre** si le boss va changer de phase juste après. Un bug connu peut alors le rendre invisible, inactif ou bien trop rapide. S'il disparaît, il est toujours à sa place : les attaques de zone au centre le touchent encore.
 
 ### Phase 3 : de 25 % à 0 %
@@ -150,7 +150,7 @@ Plateforme ronde au fond d'une grotte. Le boss apparaît à la place de la forma
 
 - Se tenir **près du boss, jamais dans son modèle** : les trois chaînes s'y rejoignent.
 - Incliner la caméra vers le sol aide à voir les cercles et les chaînes. En cas de doute, chercher l'icône <img src="../../../../icones/divers/use-soul-binder.png" alt="Chaînes de givre" width="24"> dans sa barre d'effets.
-- **Le vertical d'abord** : après un Heurt vicieux\*, ouvrir le deltaplane avant de penser au DPS.
+- **Bien atterrir** : pendant un Heurt vicieux\*, ouvrir le deltaplane avant de penser au DPS.
 - Garder une esquive pour chaque Glace envahissante. Au bord de l'arène, esquiver contre la limite permet de rester sur place.
 - Un joueur à terre sur une chaîne continue de prendre des dégâts. L'enchaîné se décale alors, seul cas où il doit bouger franchement.
 - **Cercle vert impossible à rejoindre** : mieux vaut perdre un joueur que deux. Le laisser tomber et le relever ensuite, ou employer <img src="../../../../icones/skills/rebound-29968.png" alt="« Reprenez-vous ! »" width="24"> « Reprenez-vous ! ».
@@ -251,7 +251,7 @@ En session rapide : 5 ou 10 Éclats de magnétite par victoire, et 5k karma une 
 
 **Sources**
 
-- Guild Wars 2 Wiki : [Whisper of Jormag](https://wiki.guildwars2.com/wiki/Whisper_of_Jormag) (révision 3187685 du 25 août 2026), [Whisper of Jormag (NPC)](https://wiki.guildwars2.com/wiki/Whisper_of_Jormag_(NPC)) (révision 3107337 du 10 février 2026), [Veteran Rimewhisper Doppelganger](https://wiki.guildwars2.com/wiki/Veteran_Rimewhisper_Doppelganger) (révision 3223977), [Shadow in the Ice (achievements)](https://wiki.guildwars2.com/wiki/Shadow_in_the_Ice_(achievements)), [Raid](https://wiki.guildwars2.com/wiki/Raid)
+- Guild Wars 2 Wiki : [Whisper of Jormag](https://wiki.guildwars2.com/wiki/Whisper_of_Jormag) (révision 3187685 du 25 août 2026), [Whisper of Jormag (NPC)](https://wiki.guildwars2.com/wiki/Whisper_of_Jormag_(NPC)) (révision 3107337 du 10 février 2026), [Veteran Rimewhisper Doppelganger](https://wiki.guildwars2.com/wiki/Veteran_Rimewhisper_Doppelganger) (révision 3223977), [Shadow in the Ice (achievements)](https://wiki.guildwars2.com/wiki/Shadow_in_the_Ice_(achievements)), [Raid](https://wiki.guildwars2.com/wiki/Raid) (révision 3221368)
 - Wiki allemand : [Geflüster des Jormag](https://wiki-de.guildwars2.com/wiki/Gefl%C3%BCster_des_Jormag) (révision 886764 du 13 mars 2026), pour comparer les récompenses
 - GuildJen : [Whisper of Jormag Raid Guide](https://guildjen.com/whisper-of-jormag-raid-guide/), mis à jour le 7 avril 2026 (reformulé, aucune image reprise)
 - Hardstuck : [Whisper of Jormag](https://hardstuck.gg/gw2/guides/strikes/whisper-of-jormag/) (guide ancien, reformulé)
