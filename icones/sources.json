@@ -1598,6 +1598,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/temp-icon-yellow.png": {
+  "type": "fichier",
+  "en": "Temp icon (yellow)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Temp_icon_(yellow).png",
+  "demandes": [
+   "fichier:temp icon (yellow).png"
+  ],
+  "date": "2026-12-25"
+ },
  "divers/throw-balloon.png": {
   "type": "fichier",
   "en": "Throw Balloon",

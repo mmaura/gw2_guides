@@ -44,6 +44,7 @@ INDICES = {"Bandit Trio": ["prison camp"], "Matthias Gabrel": ["Matthias"],
            "Kanaxai, Scythe of House Aurkus": ["Kanaxai", "final boss"], "Eparch": ["final boss"],
            "Legendary Icebrood Construct": ["Shiverpeaks Pass"],
            "Voice of the Fallen and Claw of the Fallen": ["Fallen", "Raven Sanctum", "Kodan"],
+           "Fraenir of Jormag": ["Fraenir", "Raven Sanctum", "Legendary High Shaman"],
            "Deimos": ["the demon"], "Statues of Grenth": ["Statue of", "statue events"]}
 SUCCES_GENERAUX = re.compile(r"Raid Mentor|Down and Out|Undefeated|raid wing|all other achievements|every encounter")
 # Noms officiels des fractales (catégories de succès de l'API) et résistance à l'agonie qui réduit ses dégâts
