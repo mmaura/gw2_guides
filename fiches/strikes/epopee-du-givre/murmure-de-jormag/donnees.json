@@ -1,0 +1,13 @@
+{
+  "nom_en": "Whisper of Jormag",
+  "boss_ids": [22711],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 5118, "nom": "Murmure de Jormag légendaire" },
+    { "id": 5029, "nom": "Reflets dans la glace" },
+    { "id": 5126, "nom": "Interruption de vortex" },
+    { "id": 5132, "nom": "Anti-dérapant" },
+    { "id": 5879, "nom": "(Bonus) Contre-attaque : Murmure de Jormag" }
+  ],
+  "verifie_le": "2026-12-25"
+}
