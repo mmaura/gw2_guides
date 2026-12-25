@@ -2844,6 +2844,19 @@
   ],
   "date": "2026-12-23"
  },
+ "effets/shocking-aura.png": {
+  "type": "effet",
+  "en": "Shocking Aura",
+  "fr": "Aura de choc",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/79F60BF40AB3F306E7367CF3479A4163F76F3944/2261527.png",
+  "demandes": [
+   "*:shocking aura"
+  ],
+  "date": "2026-12-25"
+ },
  "effets/slow.png": {
   "type": "effet",
   "en": "Slow",
@@ -3449,6 +3462,19 @@
   ],
   "date": "2026-12-22"
  },
+ "skills/grasping-darkness.png": {
+  "type": "skill",
+  "en": "Grasping Darkness",
+  "fr": "Nocturne crochu",
+  "id": 29740,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/5B26FDF0B9ACD9B004543B9F3C01AFDEDA540F2A/1012927.png",
+  "demandes": [
+   "*:grasping darkness"
+  ],
+  "date": "2026-12-25"
+ },
  "skills/gravity-well-30359.png": {
   "type": "skill",
   "en": "Gravity Well",
@@ -3628,6 +3654,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Monster_Skill.png",
   "generique": true,
   "demandes": [],
+  "date": "2026-12-25"
+ },
+ "skills/nefarious-favor.png": {
+  "type": "skill",
+  "en": "Nefarious Favor",
+  "fr": "Faveur néfaste",
+  "id": 40813,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/076FD4FE99097163B3A861CDDEEE15C460E80FA8/1770537.png",
+  "demandes": [
+   "*:nefarious favor"
+  ],
   "date": "2026-12-25"
  },
  "skills/pain-absorption.png": {
@@ -3951,6 +3990,7 @@
   "source": "api",
   "url": "https://render.guildwars2.com/file/D0B194BE68DB7E3AA4029490D1B2087709CA7864/103568.png",
   "demandes": [
+   "*:spectral grasp",
    "skill:spectral grasp"
   ],
   "date": "2026-12-25"

@@ -1,0 +1,11 @@
+{
+  "nom_en": "Cold War",
+  "boss_ids": [22836],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 5247, "nom": "Moral à zéro" },
+    { "id": 9626, "nom": "Combat de raid : Guerre froide" },
+    { "id": 5925, "nom": "(Bonus) Contre-attaque : Guerre froide" }
+  ],
+  "verifie_le": "2026-12-25"
+}
