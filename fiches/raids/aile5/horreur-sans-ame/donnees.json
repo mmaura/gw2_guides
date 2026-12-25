@@ -7,7 +7,7 @@
     { "id": 4004, "nom": "Privation d'âme" },
     { "id": 4033, "nom": "Danseur nécromant" },
     { "id": 3993, "nom": "Bourreau des exilés" },
-    { "id": null, "nom": "Mentor de raid : Horreur sans âme" }
+    { "id": 9133, "nom": "Mentor de raid : Horreur sans âme" }
   ],
   "killproof_items": [{ "id": 85993, "nom": "Coupon de Desmina" }],
   "verifie_le": "2026-12-25"

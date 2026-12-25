@@ -223,6 +223,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 |---|---|---|---|---|
 | <img src="images/succes-passage-de-la-redemption.png" alt="Succès du Passage de la rédemption" width="32"> | **Le grand sommeil** | Vaincre le monstre de la caverne et libérer la magie qui l'avait corrompu. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | <img src="../../../../icones/divers/mastery-point-heart-of-thorns.png" alt="Point de maîtrise Heart of Thorns" width="28"> Heart of Thorns (HoT) |
 | <img src="images/succes-passage-de-la-redemption.png" alt="Succès du Passage de la rédemption" width="32"> | **Vermisseau glissant** | S'assurer qu'un membre de l'escouade tienne le vermisseau doré quand Paressor meurt. Donne aussi le titre « Vermisseau glissant ». | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | <img src="../../../../icones/divers/mastery-point-heart-of-thorns.png" alt="Point de maîtrise Heart of Thorns" width="28"> Heart of Thorns (HoT) |
+| <img src="images/succes-passage-de-la-redemption.png" alt="Succès du Passage de la rédemption" width="32"> | **Mentor de raid : Paressor** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 <img src="images/capture-vermisseau-dore.jpg" alt="Le vermisseau doré, enroulé sur lui-même" width="200">
 
@@ -241,6 +242,7 @@ Ces succès n'ont pas d'icône propre dans le jeu : l'icône est celle de leur c
 - Hardstuck : [Slothasor](https://hardstuck.gg/gw2/guides/w2-salvation-pass/slothasor/)
 - MetaBattle : [Raid Wing 2 - Salvation Pass](https://metabattle.com/wiki/Guide:Raid_Wing_2_-_Salvation_Pass)
 - API officielle de Guild Wars 2 : noms français des skills, objets et succès, carte de l'arène
+- gw2treasures : nom français du succès [Mentor de raid](https://fr.gw2treasures.com/achievement/9151), absent de l'API officielle
 
 **Images** : Guild Wars 2, © ArenaNet, LLC. Tous droits réservés. Icônes issues de l'[API officielle](https://wiki.guildwars2.com/wiki/API:Main) et du [Guild Wars 2 Wiki](https://wiki.guildwars2.com). Fond des schémas : carte officielle du jeu (service de tuiles de l'API). Captures issues du wiki : [Paressor](https://wiki.guildwars2.com/wiki/File:Giant_Sloth.jpg), [vermisseau](https://wiki.guildwars2.com/wiki/File:Slubling.jpg), [vermisseau doré](https://wiki.guildwars2.com/wiki/File:Golden_Slubling_%28bundle%29.jpg), [champignon enchanté](https://wiki.guildwars2.com/wiki/File:Imbued_Mushroom.jpg) et [champignon toxique](https://wiki.guildwars2.com/wiki/File:Poison_Mushroom.jpg). Sommeil : image d'une vidéo officielle d'ArenaNet, [Guild Chat, épisode 32](https://www.youtube.com/watch?v=1ApYM2f12ys&t=2141s) (35:41), tournée avant la sortie de l'aile. Les schémas sont des dessins ajoutés sur la carte du jeu ; ils ne sont pas officiels.
 

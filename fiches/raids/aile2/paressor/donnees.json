@@ -5,7 +5,8 @@
   "modes": ["normal"],
   "succes": [
     { "id": 2826, "nom": "Le grand sommeil" },
-    { "id": 2835, "nom": "Vermisseau glissant" }
+    { "id": 2835, "nom": "Vermisseau glissant" },
+    { "id": 9151, "nom": "Mentor de raid : Paressor" }
   ],
   "killproof_items": [{ "id": 77706, "nom": "Champignon de Paressor" }],
   "verifie_le": "2026-12-25"

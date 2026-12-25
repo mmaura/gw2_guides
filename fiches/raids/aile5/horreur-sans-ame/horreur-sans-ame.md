@@ -215,7 +215,7 @@ Le Druide, pousseur habituel, n'a pas de build relevé pour cette page : l'Animo
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Privation d'âme** | Vaincre l'Horreur sans âme. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Danseur nécromant** | La vaincre sans être touché par Entaille tourbillonnante. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Bourreau des exilés** | La vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | Ravitaillement de niveau supérieur de Desmina |
-| <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Horreur sans âme**\* | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Horreur sans âme** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 
@@ -228,6 +228,7 @@ Le Druide, pousseur habituel, n'a pas de build relevé pour cette page : l'Animo
 - MetaBattle : guide de l'aile 5 (metabattle.com), pour les runes et le rythme des faux
 - Wiki français : [Horreur sans âme](https://wiki-fr.guildwars2.com/wiki/Horreur_sans_âme) et notes de version de 2017 et 2018, pour les noms
 - API officielle de Guild Wars 2 : noms français des skills, objets et succès
+- gw2treasures : nom français du succès [Mentor de raid](https://fr.gw2treasures.com/achievement/9133), absent de l'API officielle
 
 **Images** : Guild Wars 2, © ArenaNet, LLC. Tous droits réservés. Icônes issues de l'[API officielle](https://wiki.guildwars2.com/wiki/API:Main) et du [Guild Wars 2 Wiki](https://wiki.guildwars2.com). Captures issues du wiki : [Soulless Horror](https://wiki.guildwars2.com/wiki/File:Soulless_Horror.jpg), [Tormented Dead](https://wiki.guildwars2.com/wiki/File:Tormented_Dead.jpg). Fond des schémas : carte officielle du jeu (service de tuiles de l'API). Les schémas sont des dessins ajoutés sur des images du jeu ; ils ne sont pas officiels.
 

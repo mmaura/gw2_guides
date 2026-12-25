@@ -6,7 +6,7 @@ Suivi de la fiche [Amalgame conjuré](amalgame-conjure.md), au 23 décembre 2026
 |---|---|
 | **Fiche** | Rédigée, en relecture |
 | **Images manquantes** | 0 (4 schémas à remplacer par une capture) |
-| **Références manquantes ou à vérifier** | 5 |
+| **Références manquantes ou à vérifier** | 6 |
 | **Points où les sources divergent** | 4 |
 
 ## Images manquantes

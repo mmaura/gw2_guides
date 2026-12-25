@@ -6,7 +6,7 @@ Suivi de la fiche [Horreur sans âme](horreur-sans-ame.md), au 23 décembre 2026
 |---|---|
 | **Fiche** | Rédigée, en relecture |
 | **Images manquantes** | 0 (6 schémas à remplacer par une capture) |
-| **Références manquantes ou à vérifier** | 6 |
+| **Références manquantes ou à vérifier** | 5 |
 | **Points où les sources divergent** | 2 |
 
 ## Images manquantes
@@ -27,7 +27,6 @@ Aucun emplacement vide, mais ces schémas sont dessinés d'après la description
 | Sujet | Ce qui manque | Comment vérifier |
 |---|---|---|
 | Lancer de défi, Nécrose, Mort tourmenté, Faux tournoyante, Guivre de chair élite | Noms donnés par le wiki français seulement, absents de l'API | Lire les infobulles en jeu, client en français |
-| « Mentor de raid : Horreur sans âme » | L'API ne renvoie pas ce succès (9133). Nom formé sur le modèle des autres ailes. Dans `donnees.json`, son `id` vaut donc `null` (25 décembre 2026) | Lire le panneau des succès en jeu |
 | Morts tourmentés dans le DPS minimal | Leur nombre dépend de la durée du combat | Lire un journal dps.report |
 | Date du guide Hardstuck | La page affiche seulement « il y a deux ans » | Revoir la page |
 | Sous-groupes conseillés | Assemblage proposé pour cette fiche, sans guide qui le donne tel quel | Essai en raid |
@@ -44,7 +43,6 @@ Aucun emplacement vide, mais ces schémas sont dessinés d'après la description
 
 | Terme de la fiche | Sens | Nom officiel ou anglais |
 |---|---|---|
-| Mentor de raid : Horreur sans âme | succès d'entraide | « Raid Mentor: Soulless Horror » |
 | Lancer de défi | action spéciale qui attire le boss | « Issue Challenge » (nom du wiki français) |
 | Mur | Âme déferlante : rectangle mortel qui traverse l'arène | « Surging Souls », « walls » ; « Âmes déferlantes » vient des notes de version officielles |
 | Guivre de chair élite, Faux tournoyante | ennemis de l'arène | « Elite Flesh Wurm », « Spinning Scythe » (noms du wiki français) |

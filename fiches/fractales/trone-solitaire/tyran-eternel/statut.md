@@ -6,7 +6,7 @@ Suivi de la fiche [Tyran éternel](tyran-eternel.md), au 25 décembre 2026.
 |---|---|
 | **Fiche** | Rédigée, à relire ; à compléter quand un guide du mode défi existera |
 | **Images manquantes** | 0 (9 schémas à remplacer par une capture) |
-| **Références manquantes ou à vérifier** | 20 |
+| **Références manquantes ou à vérifier** | 21 |
 | **Points où les sources divergent** | 8 |
 
 ## Images manquantes

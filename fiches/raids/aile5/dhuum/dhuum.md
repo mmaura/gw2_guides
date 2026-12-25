@@ -216,7 +216,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **La mort est immortelle** | Vaincre Dhuum. | 10 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | <img src="../../../../icones/divers/mastery-point-path-of-fire.png" alt="Point de maîtrise Path of Fire" width="28"> Path of Fire (PoF) |
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Dévoreur de la mort** | Le vaincre avec la particule de défi active. | 15 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | Ravitaillement de niveau supérieur de Dhuum |
 | <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Boucher de Dhuum** | Le vaincre 250 fois. Une victoire en mode défi en vaut trois. | 25 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> | Titre « Boucher de Dhuum » |
-| <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Dhuum**\* | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
+| <img src="images/succes-salle-des-chaines.png" alt="Succès de l'aile" width="32"> | **Mentor de raid : Dhuum** | Atteindre 1000 points d'assistance en battant le boss avec des joueurs qui ne l'ont jamais vaincu, ou pas encore cette semaine (moins de points). | 5 <img src="../../../../icones/divers/ap.png" alt="Points de succès" width="20"> |  |
 
 ## Sources, crédits des images et date de mise à jour
 
@@ -229,6 +229,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 - MetaBattle : guide de l'aile 5 (metabattle.com), pour le départ du combat
 - Wiki français : notes de version de 2018 et 2024, pour les noms
 - API officielle de Guild Wars 2 : noms français des skills, objets et succès
+- gw2treasures : nom français du succès [Mentor de raid](https://fr.gw2treasures.com/achievement/9167), absent de l'API officielle
 
 **Images** : Guild Wars 2, © ArenaNet, LLC. Tous droits réservés. Icônes issues de l'[API officielle](https://wiki.guildwars2.com/wiki/API:Main) et du [Guild Wars 2 Wiki](https://wiki.guildwars2.com). Capture issue du wiki : [Dhuum](https://wiki.guildwars2.com/wiki/File:Dhuum.jpg). Les schémas sont des dessins ajoutés sur des images du jeu ; ils ne sont pas officiels.
 

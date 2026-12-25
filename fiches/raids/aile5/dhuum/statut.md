@@ -6,7 +6,7 @@ Suivi de la fiche [Dhuum](dhuum.md), au 23 décembre 2026.
 |---|---|
 | **Fiche** | Rédigée, en relecture |
 | **Images manquantes** | 0 (6 schémas à remplacer par une capture) |
-| **Références manquantes ou à vérifier** | 6 |
+| **Références manquantes ou à vérifier** | 5 |
 | **Points où les sources divergent** | 3 |
 
 ## Images manquantes
@@ -27,7 +27,6 @@ Aucun emplacement vide, mais ces schémas sont dessinés d'après la description
 | Sujet | Ce qui manque | Comment vérifier |
 |---|---|---|
 | Marqueurs des Faucheurs | Déduits en croisant le guide GuildJen et le plan horaire du wiki | Comparer avec une escouade en jeu |
-| « Mentor de raid : Dhuum » | L'API ne renvoie pas ce succès (9167). Nom formé sur le modèle des autres ailes. Dans `donnees.json`, son `id` vaut donc `null` (25 décembre 2026) | Lire le panneau des succès en jeu |
 | Sbire | Nom français officiel de « Dhuum's Enforcer » non trouvé | Le cibler en jeu, client en français |
 | DPS minimal | Calcul sur 90 % des PV, sans les Sbires ni les déplacements | Lire un journal dps.report |
 | Sous-groupes conseillés | Assemblage proposé pour cette fiche, sans guide qui le donne tel quel | Essai en raid |
@@ -45,7 +44,6 @@ Aucun emplacement vide, mais ces schémas sont dessinés d'après la description
 
 | Terme de la fiche | Sens | Nom officiel ou anglais |
 |---|---|---|
-| Mentor de raid : Dhuum | succès d'entraide | « Raid Mentor: Dhuum » |
 | Faucheur | esprit allié à protéger | « Reaper » |
 | Sbire | grand squelette | « Dhuum's Enforcer ». « Exécuteur » est évité : en français, le jeu donne ce nom à Dhuum lui-même |
 | Messager | golem de chair que le kiter emmène | « Dhuum's Messenger » ; « messager de Dhuum » vient des notes de version officielles, comme « Écho de l'exécuteur » |

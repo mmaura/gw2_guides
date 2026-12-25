@@ -23,5 +23,6 @@ Code de retour : 0 si tout est bon, 1 s'il y a des erreurs, 2 si une source en l
 
 ## À savoir
 
+- Quatre succès absents de l'API sont acceptés avec le numéro et le nom de gw2treasures : ils sont listés dans `HORS_API`, en tête du script. Si l'API les ajoute un jour, c'est son nom qui compte.
 - Les noms sont comparés sans tenir compte des majuscules ni des espaces insécables.
 - L'outil ne sait pas si un identifiant valable désigne le bon boss, ni si `modes` et `nom_en` sont justes : à vérifier à la rédaction.

@@ -255,6 +255,7 @@ Composition proposée pour cette fiche. Les builds viennent de Snow Crows, avec 
 - GuildJen : [The Key of Ahdashim – Wing 7 Raid Guide](https://guildjen.com/the-key-of-ahdashim-wing-7-raid-guide/) (reformulé, aucune image reprise)
 - Snow Crows : [guide de Cardinal Sabir](https://snowcrows.com/guides/raids/the-key-of-ahdashim/cardinal-sabir) et [builds de raid](https://snowcrows.com/builds/raids)
 - API officielle de Guild Wars 2 : noms français des skills, objets et succès
+- gw2treasures : nom français du succès [Mentor de raid](https://fr.gw2treasures.com/achievement/9165), absent de l'API officielle
 
 **Images** : Guild Wars 2, © ArenaNet, LLC. Tous droits réservés. Icônes issues de l'[API officielle](https://wiki.guildwars2.com/wiki/API:Main) et du [Guild Wars 2 Wiki](https://wiki.guildwars2.com). Captures issues du wiki : [Cardinal Sabir](https://wiki.guildwars2.com/wiki/File:Cardinal_Sabir.jpg), [Nirvana's Ascent](https://wiki.guildwars2.com/wiki/File:Nirvana%27s_Ascent.jpg), [Tornado](https://wiki.guildwars2.com/wiki/File:Tornado_%28The_Key_of_Ahdashim%29.jpg), [Sabir au combat](https://wiki.guildwars2.com/wiki/File:The_Key_of_Ahdashim_screenshot_4.jpg), [Paralyzing Wisp](https://wiki.guildwars2.com/wiki/File:Paralyzing_Wisp.jpg), [Voltaic Wisp](https://wiki.guildwars2.com/wiki/File:Voltaic_Wisp.jpg). Fond des schémas : carte du jeu. Les schémas sont des dessins ajoutés sur des images du jeu ; ils ne sont pas officiels.
 

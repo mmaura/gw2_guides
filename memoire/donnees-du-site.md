@@ -18,6 +18,7 @@ Demande du site, transmise par le responsable du projet le 25 décembre 2026. Ce
 
 - Un succès n'est que dans un seul fichier. **Raid** : dans la fiche du boss, ou dans la page de l'aile s'il concerne l'aile entière. **Fractale** : tous dans la page de la fractale, même ceux cités hors du tableau ; `succes` est vide dans les fiches de boss.
 - Prendre les identifiants dans l'API, jamais de mémoire, et vérifier la catégorie : « Brise-glace » est 4919 au Col des Cimefroides, 4038 à la Salle des chaînes.
+- Succès absent de l'API : prendre son numéro sur le wiki et son nom français officiel sur `https://fr.gw2treasures.com/achievement/<id>`, qui garde la dernière version connue, puis l'ajouter à `HORS_API` dans l'outil 9. Le 25 décembre 2026, quatre « Mentor de raid » sont dans ce cas : Horreur sans âme (9133), Paressor (9151), Sabir (9165) et Dhuum (9167). gw2efficiency compte des joueurs qui les ont : les comptes les renvoient donc sans doute (déduction, non testée avec une clé).
 - Valeur obligatoire introuvable : `null`, avec une note citant `donnees.json` dans `statut.md`.
 - Contrôler avec l'[outil 9](../outils/verificateur-donnees/LISEZMOI.md).
 

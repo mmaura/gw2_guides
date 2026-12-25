@@ -6,7 +6,7 @@ Suivi de la fiche [Cardinal Sabir](cardinal-sabir.md), au 23 décembre 2026.
 |---|---|
 | **Fiche** | Rédigée, en relecture |
 | **Images manquantes** | 0 (6 schémas à remplacer par une capture) |
-| **Références manquantes ou à vérifier** | 6 |
+| **Références manquantes ou à vérifier** | 5 |
 | **Points où les sources divergent** | 3 |
 
 ## Images manquantes
@@ -27,7 +27,6 @@ Aucun emplacement vide, mais ces schémas sont dessinés d'après la description
 | Sujet | Ce qui manque | Comment vérifier |
 |---|---|---|
 | Décharge, Bouclier ionique, Follet paralysant | Noms français officiels non trouvés | Survoler l'action spéciale et l'effet en jeu, client en français |
-| Mentor de raid : Sabir | L'API n'a pas ce succès ; il vient du wiki (n° 9165), et son nom français suit le modèle des autres « Mentor de raid ». Dans `donnees.json`, son `id` vaut donc `null` (25 décembre 2026) | Lire l'onglet des succès en jeu |
 | Barre en mode défi | Valeur marquée « ??? » sur le wiki | Lire un journal dps.report |
 | Coins des abris | Coins opposés ; paire dessinée au hasard | Comparer en jeu |
 | Sous-groupes conseillés | Assemblage proposé pour cette fiche, sans guide qui le donne tel quel | Essai en raid |

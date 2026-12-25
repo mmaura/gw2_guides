@@ -42,7 +42,7 @@ Chaque page a un [`donnees.json`](donnees-du-site.md) à côté d'elle, avec les
 - Aile horizontale (aile 4) : placer la légende sous le plan.
 - Noms français des maîtrises : API `/v2/masteries?ids=all&lang=fr`. Le glossaire ne les trouve pas.
 - Succès : catégorie de l'aile dans l'API (tableau ci-dessus) ; titres dans `/v2/titles`. Comparer la catégorie entière aux succès cités dans les fiches et la page d'aile : le vérificateur ne signale pas un oubli. Normaliser d'abord les espaces insécables, que l'API met avant certains « : ».
-- « Mentor de raid : … » (5 points) est l'oubli le plus fréquent. L'API ne liste pas ceux de l'Horreur sans âme (9133), de Dhuum (9167) et de Sabir (9165) : les prendre sur le wiki. Paressor et le trio n'en ont pas. Ceux de l'aile 8 rapportent 0 point, et non 5 (API).
+- « Mentor de raid : … » (5 points) est l'oubli le plus fréquent. L'API ne liste pas ceux de Paressor (9151), de l'Horreur sans âme (9133), de Dhuum (9167) et de Sabir (9165) : voir [les données du site](donnees-du-site.md). Le trio n'en a pas. Ceux de l'aile 8 rapportent 0 point, et non 5 (API).
 - Le vérificateur (outil 5) ne contrôle pas ces pages : vérifier à part les liens, les images et les ancres.
 
 ## Pages de fractale CM

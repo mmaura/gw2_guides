@@ -28,6 +28,13 @@ BOSS_IDS = "https://dps.report/docs/bossIds.txt"
 ELITE_INSIGHTS = ("https://raw.githubusercontent.com/baaron4/GW2-Elite-Insights-Parser/master/GW2EI.Library/"
                   "GW2EI.Services/GW2EIEvtcParser/ParserHelpers/IDs/SpeciesIDs.cs")
 AGENT = "Mozilla/5.0 (verificateur-donnees)"
+# Succès présents en jeu, mais que l'API ne renvoie pas (25 décembre 2026). Noms : gw2treasures.
+HORS_API = {
+    9133: "Mentor de raid : Horreur sans âme",
+    9151: "Mentor de raid : Paressor",
+    9165: "Mentor de raid : Sabir",
+    9167: "Mentor de raid : Dhuum",
+}
 LOT = 200  # nombre d'identifiants par requête, maximum de l'API
 
 COMMUNS = {"nom_en", "succes", "verifie_le"}
@@ -177,7 +184,7 @@ def controler_en_ligne(tout):
         raids = p.submit(telecharger, API + "raids?ids=all")
         cats = p.submit(telecharger, API + "achievements/categories?ids=all&lang=fr")
         boss = p.submit(telecharger, BOSS_IDS)
-        succes, objets, boss = succes.result(), objets.result(), boss.result()
+        succes, objets, boss = {**HORS_API, **succes.result()}, objets.result(), boss.result()
         raids, cats = json.loads(raids.result()), json.loads(cats.result())
     combats = {e["id"] for r in raids for w in r["wings"] for e in w["events"]}
     connus = {int(n) for n in re.findall(r"^(\d+)\s*-", boss, re.M)}

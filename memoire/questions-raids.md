@@ -58,7 +58,7 @@
 ## Questions ouvertes sur l'aile 5
 
 - Dix-sept schémas `signal-*` à remplacer par des captures : 6 pour l'Horreur, 5 pour les statues, 6 pour Dhuum.
-- Noms à lire en jeu : « Mentor de raid » de l'Horreur et de Dhuum, « Dhuum's Enforcer ».
+- Nom à lire en jeu : « Dhuum's Enforcer ».
 - Nécrose : 40 ou 10 % par charge selon les sources.
 - Introuvables : PV des yeux, barre de défiance du Mangeur d'âmes.
 - « Vite fait, bien fait » : la limite de 16 min 30 s vient du wiki seul.

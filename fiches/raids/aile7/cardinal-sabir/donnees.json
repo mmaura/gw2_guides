@@ -7,7 +7,7 @@
     { "id": 4801, "nom": "Chasseur de tempêtes" },
     { "id": 4808, "nom": "Vents chargés" },
     { "id": 4779, "nom": "Étouffer la tempête" },
-    { "id": null, "nom": "Mentor de raid : Sabir" }
+    { "id": 9165, "nom": "Mentor de raid : Sabir" }
   ],
   "killproof_items": [{ "id": 91270, "nom": "Coupon du cardinal Sabir" }],
   "verifie_le": "2026-12-25"

@@ -7,7 +7,7 @@
     { "id": 4016, "nom": "La mort est immortelle" },
     { "id": 3979, "nom": "Dévoreur de la mort" },
     { "id": 9178, "nom": "Boucher de Dhuum" },
-    { "id": null, "nom": "Mentor de raid : Dhuum" }
+    { "id": 9167, "nom": "Mentor de raid : Dhuum" }
   ],
   "killproof_items": [{ "id": 85633, "nom": "Coupon de Dhuum" }],
   "verifie_le": "2026-12-25"
