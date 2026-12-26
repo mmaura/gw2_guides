@@ -148,6 +148,7 @@ STRIKES = {
     "cachette-des-etherlames": ("Aetherblade Hideout", "end-of-dragons", "aetherblade-hideout-raid-guide", "End of Dragons"),
     "decharge-de-xunlai-jade": ("Xunlai Jade Junkyard", "end-of-dragons", "xunlai-jade-junkyard-raid-guide", "End of Dragons"),
     "belvedere-de-kaineng": ("Kaineng Overlook", "end-of-dragons", "kaineng-overlook-raid-guide", "End of Dragons"),
+    "temple-des-moissons": ("Harvest Temple", "end-of-dragons", "harvest-temple-raid-guide", "End of Dragons"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -174,6 +175,8 @@ BOSS += [
     ("belvedere-de-kaineng", "Minister Li",
      ["Minister Li", "The Enforcer", "The Mindblade", "The Ritualist", "The Mech Rider", "The Sniper"], "Minister Li", None,
      ["Belvédère de Kaineng", "Kaineng Overlook", "Ministre Li"]),
+    ("temple-des-moissons", "The Dragonvoid", ["The Dragonvoid", "Void Amalgamate"], "Walkthrough", None,
+     ["Temple des moissons", "Harvest Temple", "Dragonvoid"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
@@ -670,7 +673,7 @@ def section_combat(texte, alertes, fractale=None):
         if saute and n > saute:
             continue
         saute = None
-        if not fractale and HORS_RAID.search(titre):
+        if not fractale and HORS_RAID.search(titre) and "raid encounter" not in titre.lower():
             alertes.append(f"variante hors raid ignorée : {titre}")
             saute = n
             continue
@@ -821,7 +824,9 @@ def extraire(boss, sections):
         if not guide:
             alertes.append(f"mode normal de « {nom} » introuvable dans « {AILES[aile]} »")
     else:
-        guide = (branche(walk, lambda x: x.lower() == titre_aile.lower(), 3)
+        # « Walkthrough » : la page du strike ne décrit que ce combat, on en garde tout le déroulé.
+        guide = (walk if titre_aile == "Walkthrough"
+                 else branche(walk, lambda x: x.lower() == titre_aile.lower(), 3)
                  or branche(walk, lambda x: titre_aile.lower() in x.lower(), 3))
         if not guide:
             alertes.append(f"section « {titre_aile} » introuvable dans « {AILES[aile]} » : enrage et phases absents")
@@ -867,6 +872,9 @@ def extraire(boss, sections):
             defaut = pages[t]["titre"] + ".jpg"
             if fichiers_existants([defaut]):
                 images.insert(0, (defaut, f"image d'infobox de {t}"))
+    if not stats and aile in STRIKES:  # tableau placé sur la page du strike
+        for _, _, corps in branche(decouper(sans_bruit(page_aile["texte"])), lambda x: "encounter relevant enemies" in x.lower()):
+            stats.append(corps)
     if not stats:
         alertes.append("pas de tableau de PV sur la page du boss")
 
