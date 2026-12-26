@@ -1,0 +1,19 @@
+{
+  "nom_en": "Kaineng Overlook",
+  "boss_ids": [24485, 24266],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 6243, "nom": "Belvédère de Kaineng" },
+    { "id": 6546, "nom": "Esprit embrumé" },
+    { "id": 6431, "nom": "Belvédère de Kaineng légendaire" },
+    { "id": 6542, "nom": "Test de réflexes" },
+    { "id": 6534, "nom": "Voie la plus ardue" }
+  ],
+  "killproof_items": [
+    { "id": 107026, "nom": "Malle du ministre Li" },
+    { "id": 97451, "nom": "Malle du ministre Li" },
+    { "id": 107028, "nom": "Malle magnifiques du ministre Li" },
+    { "id": 96419, "nom": "Malle magnifiques du ministre Li" }
+  ],
+  "verifie_le": "2026-12-26"
+}
