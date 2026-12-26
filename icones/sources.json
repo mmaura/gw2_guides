@@ -285,6 +285,32 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/challenge-of-the-ancients.png": {
+  "type": "fichier",
+  "en": "Challenge of the Ancients",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Challenge_of_the_Ancients.png",
+  "demandes": [
+   "fichier:challenge of the ancients.png"
+  ],
+  "date": "2026-12-26"
+ },
+ "divers/champion-of-the-crown.png": {
+  "type": "fichier",
+  "en": "Champion of the Crown",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Champion_of_the_Crown.png",
+  "demandes": [
+   "fichier:champion of the crown.png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/claim.png": {
   "type": "fichier",
   "en": "Claim",
@@ -542,6 +568,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Explosive_Uppercut.png",
   "demandes": [
    "fichier:explosive uppercut.png"
+  ],
+  "date": "2026-12-26"
+ },
+ "divers/expose-weakness.png": {
+  "type": "fichier",
+  "en": "Expose Weakness",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Expose_Weakness.png",
+  "demandes": [
+   "fichier:expose weakness.png"
   ],
   "date": "2026-12-26"
  },
@@ -1312,6 +1351,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/mastery-point-secrets-of-the-obscure.png": {
+  "type": "fichier",
+  "en": "Mastery point (Secrets of the Obscure)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Mastery_point_(Secrets_of_the_Obscure).png",
+  "demandes": [
+   "fichier:mastery point (secrets of the obscure).png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/mistlock-instability-adrenaline-rush.png": {
   "type": "fichier",
   "en": "Mistlock Instability Adrenaline Rush",
@@ -1727,6 +1779,19 @@
    "fichier:protective shadow.png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/purifying-light-dagda.png": {
+  "type": "fichier",
+  "en": "Purifying Light (Dagda)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Purifying_Light_(Dagda).png",
+  "demandes": [
+   "fichier:purifying light (dagda).png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/radiant-attunement-overhead-icon.png": {
   "type": "fichier",
@@ -2180,6 +2245,19 @@
   "url": "https://wiki.guildwars2.com/wiki/File:Target_Order-1_(overhead_icon).png",
   "demandes": [
    "fichier:target order-1 (overhead icon).png"
+  ],
+  "date": "2026-12-26"
+ },
+ "divers/target-order-2-overhead-icon.png": {
+  "type": "fichier",
+  "en": "Target Order-2 (overhead icon)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Target_Order-2_(overhead_icon).png",
+  "demandes": [
+   "fichier:target order-2 (overhead icon).png"
   ],
   "date": "2026-12-26"
  },
