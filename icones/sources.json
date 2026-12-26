@@ -2300,6 +2300,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/throw-cursed-artifact.png": {
+  "type": "fichier",
+  "en": "Throw Cursed Artifact",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Throw_Cursed_Artifact.png",
+  "demandes": [
+   "fichier:throw cursed artifact.png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/time-bomb-spirit-vale.png": {
   "type": "fichier",
   "en": "Time Bomb (Spirit Vale)",
@@ -4006,6 +4019,19 @@
    "*:nefarious favor"
   ],
   "date": "2026-12-25"
+ },
+ "skills/null-field.png": {
+  "type": "skill",
+  "en": "Null Field",
+  "fr": "Champ neutre",
+  "id": 10203,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/6B4F2106E3E318654F46B1E4F52CC0234D981B0A/103737.png",
+  "demandes": [
+   "skill:null field"
+  ],
+  "date": "2026-12-26"
  },
  "skills/pain-absorption.png": {
   "type": "skill",
