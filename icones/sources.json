@@ -558,19 +558,6 @@
   ],
   "date": "2026-12-24"
  },
- "divers/expel-excess-magic-poison.png": {
-  "type": "fichier",
-  "en": "Expel Excess Magic Poison",
-  "fr": "",
-  "id": null,
-  "nom": "wiki",
-  "source": "wiki",
-  "url": "https://wiki.guildwars2.com/wiki/File:Expel_Excess_Magic_Poison.png",
-  "demandes": [
-   "fichier:expel excess magic poison.png"
-  ],
-  "date": "2026-12-26"
- },
  "divers/explosive-launch.png": {
   "type": "fichier",
   "en": "Explosive Launch",
