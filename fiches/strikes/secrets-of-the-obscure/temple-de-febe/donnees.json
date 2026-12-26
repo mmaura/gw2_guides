@@ -1,0 +1,19 @@
+{
+  "nom_en": "Temple of Febe",
+  "boss_ids": [25989],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 7116, "nom": "Temple de Febe" },
+    { "id": 7790, "nom": "Temple de Febe légendaire" },
+    { "id": 7819, "nom": "Optimisme débridé" },
+    { "id": 7820, "nom": "Apathie" },
+    { "id": 7873, "nom": "Conquérant légendaire de Cérus" }
+  ],
+  "killproof_items": [
+    { "id": 107114, "nom": "Malle de Cérus" },
+    { "id": 100858, "nom": "Malle de Cérus" },
+    { "id": 107065, "nom": "Malle magnifique de Cérus" },
+    { "id": 101542, "nom": "Malle magnifique de Cérus" }
+  ],
+  "verifie_le": "2026-12-27"
+}
