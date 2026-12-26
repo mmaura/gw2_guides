@@ -74,14 +74,14 @@ Bug signalé par le wiki, absent de la fiche : si Dagda franchit un seuil de pha
 | Écrasement de planète | attaque avec barre de défiance | Planet Crash |
 | Pluie de comètes | attaque sur une moitié de l'arène | Rain of Comets |
 | Explosion stellaire | fin de la suite d'attaques de base | Starburst |
-| Lumière purificatrice, Lumières purificatrices | skill d'action spéciale | Purifying Light ; ce nom français existe pour un autre skill |
+| Lumière purificatrice, Lumières purificatrices | skill d'action spéciale | Purifying Light ; ce nom français est aussi celui d'un trait du Gardien |
 | Bassins démoniaques | huit flaques du mode défi | Demonic Pools |
 | Aura démoniaque | effet qui protège Dagda | Demonic Aura |
 | Délai de l'Aura démoniaque | effet de 20 s | Demonic Aura Timer |
 | Poids planétaire | effet qui renforce la barre | Planetary Weight |
 | Soins entravés | effet qui réduit les soins reçus | Infirmity ; « Infirmité » est le nom officiel de Crippled |
 | Exposé, Exposée | effet d'une barre brisée | Exposed |
-| Tourmenté, Tourmentés | démons des changements de phase | The Tormented ; « Le Tourmenté » sur le wiki français |
+| Tourmenté, Tourmentés | démons des changements de phase | The Tormented ; « Le Tourmenté » dans la liste des Kryptis du wiki français |
 | Fantôme tourmenté, Fantômes tourmentés | ennemi du mode défi | Tormented Phantom |
 | Porteur de lumière | joueur qui ramasse les orbes | terme de la fiche |
 | Joueur possédé | joueur à 10 charges d'Anxiété résiduelle | « possédés » dans le succès officiel |
