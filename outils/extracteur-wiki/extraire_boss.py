@@ -151,6 +151,8 @@ STRIKES = {
     "temple-des-moissons": ("Harvest Temple", "end-of-dragons", "harvest-temple-raid-guide", "End of Dragons"),
     "observatoire-cosmique": ("Cosmic Observatory", "secrets-of-the-obscure", "cosmic-observatory-raid-guide",
                               "Secrets of the Obscure"),
+    "temple-de-febe": ("Temple of Febe", "secrets-of-the-obscure", "temple-of-febe-raid-guide",
+                       "Secrets of the Obscure"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -180,6 +182,7 @@ BOSS += [
     ("temple-des-moissons", "The Dragonvoid", ["The Dragonvoid", "Void Amalgamate"], "Walkthrough", None,
      ["Temple des moissons", "Harvest Temple", "Dragonvoid"]),
     ("observatoire-cosmique", "Dagda", ["Dagda"], "Dagda", None, ["Observatoire cosmique", "Cosmic Observatory"]),
+    ("temple-de-febe", "Cerus", ["Cerus"], "Walkthrough", None, ["Temple de Febe", "Temple of Febe", "Cérus"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
