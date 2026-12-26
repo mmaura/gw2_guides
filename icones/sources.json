@@ -38,6 +38,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/artillery-slash-li.png": {
+  "type": "fichier",
+  "en": "Artillery Slash (Li)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Artillery_Slash_(Li).png",
+  "demandes": [
+   "fichier:artillery slash (li).png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/artillery-strike.png": {
   "type": "fichier",
   "en": "Artillery Strike",
@@ -428,6 +441,45 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/dragon-slash-burst.png": {
+  "type": "fichier",
+  "en": "Dragon Slash—Burst",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Dragon_Slash%E2%80%94Burst.png",
+  "demandes": [
+   "fichier:dragon slash—burst.png"
+  ],
+  "date": "2026-12-26"
+ },
+ "divers/dragon-slash-rush.png": {
+  "type": "fichier",
+  "en": "Dragon Slash—Rush",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Dragon_Slash%E2%80%94Rush.png",
+  "demandes": [
+   "fichier:dragon slash—rush.png"
+  ],
+  "date": "2026-12-26"
+ },
+ "divers/dragon-slash-wave.png": {
+  "type": "fichier",
+  "en": "Dragon Slash—Wave",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Dragon_Slash%E2%80%94Wave.png",
+  "demandes": [
+   "fichier:dragon slash—wave.png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/electromagical-pulse-skill.png": {
   "type": "fichier",
   "en": "Electromagical Pulse (skill)",
@@ -479,6 +531,19 @@
    "fichier:explosive launch.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/explosive-uppercut.png": {
+  "type": "fichier",
+  "en": "Explosive Uppercut",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Explosive_Uppercut.png",
+  "demandes": [
+   "fichier:explosive uppercut.png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/exposed-statue-of-darkness.png": {
   "type": "fichier",
@@ -700,6 +765,19 @@
    "fichier:frozen burst.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/gatling-fists.png": {
+  "type": "fichier",
+  "en": "Gatling Fists",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Gatling_Fists.png",
+  "demandes": [
+   "fichier:gatling fists.png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/ghastly-prison.png": {
   "type": "fichier",
@@ -947,6 +1025,19 @@
    "fichier:itzel spirit poison.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/jade-buster-cannon.png": {
+  "type": "fichier",
+  "en": "Jade Buster Cannon",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Jade_Buster_Cannon.png",
+  "demandes": [
+   "fichier:jade buster cannon.png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/knockdown.png": {
   "type": "fichier",
@@ -2014,6 +2105,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/swift-cut-li.png": {
+  "type": "fichier",
+  "en": "Swift Cut (Li)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Swift_Cut_(Li).png",
+  "demandes": [
+   "fichier:swift cut (li).png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/symbol-of-judgment.png": {
   "type": "fichier",
   "en": "Symbol of Judgment",
@@ -2091,6 +2195,19 @@
    "fichier:tear instability.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/temp-icon-pink.png": {
+  "type": "fichier",
+  "en": "Temp icon (pink)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Temp_icon_(pink).png",
+  "demandes": [
+   "fichier:temp icon (pink).png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/temp-icon-red.png": {
   "type": "fichier",

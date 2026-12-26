@@ -147,6 +147,7 @@ STRIKES = {
     "guerre-froide": ("Cold War", "epopee-du-givre", "cold-war-raid-guide", "No Quarter"),
     "cachette-des-etherlames": ("Aetherblade Hideout", "end-of-dragons", "aetherblade-hideout-raid-guide", "End of Dragons"),
     "decharge-de-xunlai-jade": ("Xunlai Jade Junkyard", "end-of-dragons", "xunlai-jade-junkyard-raid-guide", "End of Dragons"),
+    "belvedere-de-kaineng": ("Kaineng Overlook", "end-of-dragons", "kaineng-overlook-raid-guide", "End of Dragons"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -170,6 +171,9 @@ BOSS += [
      "Captain Mai Trin", None, ["Cachette des Étherlames", "Aetherblade Hideout", "Mai Trin", "Écho de Scarlet Briar"]),
     ("decharge-de-xunlai-jade", "Ankka", ["Ankka"], "Ankka", None,
      ["Décharge de Xunlai Jade", "Xunlai Jade Junkyard"]),
+    ("belvedere-de-kaineng", "Minister Li",
+     ["Minister Li", "The Enforcer", "The Mindblade", "The Ritualist", "The Mech Rider", "The Sniper"], "Minister Li", None,
+     ["Belvédère de Kaineng", "Kaineng Overlook", "Ministre Li"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)

@@ -51,6 +51,7 @@ INDICES = {"Bandit Trio": ["prison camp"], "Matthias Gabrel": ["Matthias"],
            "Varinia Stormsounder": ["Cold War", "Minister of Morale"],
            "Captain Mai Trin": ["Aetherblade Hideout", "defeat the Echo", "ferrous bomb"],
            "Ankka": ["Xunlai Jade Junkyard", "defeat Ankka"],
+           "Minister Li": ["Kaineng Overlook", "defeat Minister Li"],
            "Deimos": ["the demon"], "Statues of Grenth": ["Statue of", "statue events"]}
 SUCCES_GENERAUX = re.compile(r"Raid Mentor|Down and Out|Undefeated|raid wing|all other achievements|every encounter")
 # Noms officiels des fractales (catégories de succès de l'API) et résistance à l'agonie qui réduit ses dégâts
