@@ -1,6 +1,6 @@
 {
   "nom_en": "Harvest Temple",
-  "boss_ids": [43488, 1378],
+  "boss_ids": [43488, 24375, 1378],
   "modes": ["normal", "cm"],
   "succes": [
     { "id": 6513, "nom": "Temple des moissons" },
