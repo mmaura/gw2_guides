@@ -186,7 +186,7 @@ Un flash répété accompagne l'Écrasement enragé\*. Un joueur photosensible p
 
 # Mode défi
 
-Le mode défi et le mode légendaire se choisissent à la Particule de défi. Tout ce qui suit vaut pour les deux ; ce que le mode légendaire ajoute est dans sa propre partie.
+Le mode défi et le mode légendaire se choisissent à la Particule de défi. Tout ce qui suit vaut pour les deux ; ce que le mode légendaire change est réuni sous son propre titre.
 
 ## Différences avec le mode normal
 
@@ -218,7 +218,7 @@ Le mode défi et le mode légendaire se choisissent à la Particule de défi. To
 
 Chacune apparaît à sa place habituelle, celle du schéma de l'arène.
 
-## Mode légendaire
+### Mode légendaire
 
 C'est le mode défi avec les écarts suivants. Il donne le titre « Conquérant légendaire de Cérus », mais aucune récompense d'objet en plus selon le wiki.
 
@@ -237,7 +237,7 @@ Le wiki ne donne qu'une valeur pour la vie des ombres (1,58M), sans séparer les
 Aucun guide complet du mode défi n'a pu être lu. Ces conseils se déduisent des règles ci-dessus.
 
 - **Répartir les cercles verts à l'avance** : trois équipes de trois ou quatre joueurs, chacune avec sa place. La superposition du mode normal met à terre.
-- **Former des trios pour les gros orbes** et les faire tourner, à cause d'Insatiable\*.
+- **Former des trios pour les gros orbes** et les relayer : Insatiable\* se cumule.
 - **Choisir une seule grande incarnation** à chaque séparation : deux attaques seront renforcées après la première, quatre après la seconde.
 - **Éloigner les ombres jusqu'au bord** : leur Résistance expire pendant la marche, et on peut alors les ralentir.
 - **Sortir de chaque Cri de rage\***, même simple.
