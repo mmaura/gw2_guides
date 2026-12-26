@@ -1,0 +1,19 @@
+{
+  "nom_en": "Harvest Temple",
+  "boss_ids": [43488, 1378],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 6513, "nom": "Temple des moissons" },
+    { "id": 6545, "nom": "Sauts d'évitement" },
+    { "id": 6115, "nom": "Temple des moissons légendaire" },
+    { "id": 6543, "nom": "Front commun" },
+    { "id": 6532, "nom": "Marcheur du Vide" }
+  ],
+  "killproof_items": [
+    { "id": 106956, "nom": "Malle du Vide" },
+    { "id": 97132, "nom": "Malle du Vide" },
+    { "id": 106910, "nom": "Malle magnifiques du Vide" },
+    { "id": 95986, "nom": "Malle magnifiques du Vide" }
+  ],
+  "verifie_le": "2026-12-26"
+}

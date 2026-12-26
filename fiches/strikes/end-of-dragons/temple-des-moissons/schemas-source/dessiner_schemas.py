@@ -92,7 +92,7 @@ for q in (a, b, d):
     q.fleche((190, -190), (440, -440), c.JAUNE, 11)
 a.tete(*CJO, (0, 0), 110, c.BLEU)
 a.groupe((-260, 420), 3, .9)
-a.texte("La sphère fuit celui qui la frappe", 450, 850, 24, c.JAUNE)
+a.texte("Le Cœur fuit celui qui le frappe", 450, 850, 24, c.JAUNE)
 for q in ((1050, -300), (420, -1080), (1000, -900)):
     a.tete(*FON, q, 62, c.ROUGE)
 a.texte("Fondeurs", 720, 480, 22, c.ROUGE)
@@ -162,7 +162,7 @@ b.texte("Frappe d'aile", 175, 640, 23, c.OR)
 c.bande([a, b], SORTIE / "schema-mordremoth-zhaitan.jpg", "Portée du Cri et place de la Frappe d'aile : approximatives", 1100)
 
 # Soo-Won
-a, b = Plan("1. Coup de griffe : abri au sud-ouest"), Plan("2. Coup de queue : bassins au nord")
+a, b = Plan("1. Coup de griffe : abri au sud-ouest"), Plan("2. Frappe caudale : bassins au nord")
 O = (250, -1230)
 a.cone(O, 1060, 99.6, 145, ROUGES, c.ROUGE)
 for z in (40, 62, 84, 106, 128, 150):
@@ -194,7 +194,7 @@ p.fleche((150, 0), (640, 0), c.JAUNE, 11)
 p.tete(*AMA, (0, 0), 170, c.ROUGE)
 p.groupe((-900, 60), 5, .95, 150)
 p.groupe((900, 60), 5, .95, 150)
-p.texte("L'orbe part vers un groupe : l'autre arrête de frapper", 450, 660, 24, c.JAUNE)
+p.texte("Il part vers un groupe : l'autre arrête de frapper", 450, 660, 24, c.JAUNE)
 p.texte("Jamais jusqu'au bord", 450, 180, 24, c.ROUGE)
 c.bande([p], SORTIE / "schema-amalgame.jpg", "Axe est-ouest : exemple", 700)
 
@@ -341,7 +341,7 @@ p.rect(-420, -100, 420, 100, ROUGES, c.ROUGE, 12)
 for s in (-1, 1):
     p.fleche((0, 120 * s), (0, 270 * s), (120, 210, 255), 24)
 p.texte("onde", 640, 270, 40, (120, 210, 255))
-signal(p, "coup-de-queue")
+signal(p, "frappe-caudale")
 
 p = fond()
 for x in (-280, -95, 95, 280):
