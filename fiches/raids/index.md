@@ -1,11 +1,11 @@
 # Raids, strikes et convergences
 
-Les combats de groupe de Guild Wars 2 contre des boss, rangés en trois familles. Page à jour au 25 décembre 2026.
+Les combats de groupe de Guild Wars 2 contre des boss, rangés en trois familles. Page à jour au 27 décembre 2026.
 
 | Famille | Joueurs | En bref | Fiches |
 |---|---|---|---|
 | [Raids](#raids) | 10 | Huit ailes, où plusieurs rencontres s'enchaînent | Disponibles |
-| [Strikes](#strikes) | 10 | Un seul combat par mission | Douze disponibles |
+| [Strikes](#strikes) | 10 | Un seul combat par mission | Treize disponibles |
 | [Convergences](#convergences) | Jusqu'à 50 | De grandes batailles en instance | À venir |
 
 **Dans le jeu, raids et strikes ne font plus qu'un.** Depuis le 3 février 2026, les strikes (« missions d'attaque » en français) s'appellent des combats de raid et partagent l'interface des raids. Cette page garde les deux familles séparées, car une aile et un combat isolé ne se préparent pas de la même façon.
@@ -29,7 +29,7 @@ Les ailes 1 à 3 forment un même raid, le Taillis abandonné (Forsaken Thicket)
 
 ## Strikes
 
-*Douze fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md), [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md), [Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md), [Décharge de Xunlai Jade](../strikes/end-of-dragons/decharge-de-xunlai-jade/decharge-de-xunlai-jade.md), [Belvédère de Kaineng](../strikes/end-of-dragons/belvedere-de-kaineng/belvedere-de-kaineng.md), [Temple des moissons](../strikes/end-of-dragons/temple-des-moissons/temple-des-moissons.md) et [Observatoire cosmique](../strikes/secrets-of-the-obscure/observatoire-cosmique/observatoire-cosmique.md). Le reste de la liste sert de plan pour la suite.*
+*Treize fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md), [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md), [Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md), [Décharge de Xunlai Jade](../strikes/end-of-dragons/decharge-de-xunlai-jade/decharge-de-xunlai-jade.md), [Belvédère de Kaineng](../strikes/end-of-dragons/belvedere-de-kaineng/belvedere-de-kaineng.md), [Temple des moissons](../strikes/end-of-dragons/temple-des-moissons/temple-des-moissons.md), [Observatoire cosmique](../strikes/secrets-of-the-obscure/observatoire-cosmique/observatoire-cosmique.md) et [Temple de Febe](../strikes/secrets-of-the-obscure/temple-de-febe/temple-de-febe.md). Le reste de la liste sert de plan pour la suite.*
 
 ### Jeu de base
 
@@ -72,7 +72,7 @@ L'extension Secrets of the Obscure est exigée.
 | Combat | Nom anglais | Boss | Mode défi | Sortie |
 |---|---|---|---|---|
 | **[Observatoire cosmique](../strikes/secrets-of-the-obscure/observatoire-cosmique/observatoire-cosmique.md)** | Cosmic Observatory | Dagda | Oui | 22 août 2023 |
-| **Temple de Febe** | Temple of Febe | Cérus | Oui, et légendaire | 22 août 2023 |
+| **[Temple de Febe](../strikes/secrets-of-the-obscure/temple-de-febe/temple-de-febe.md)** | Temple of Febe | Cérus | Oui, et légendaire | 22 août 2023 |
 
 ### Visions of Eternity
 
