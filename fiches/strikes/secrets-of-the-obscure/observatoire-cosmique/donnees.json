@@ -1,0 +1,18 @@
+{
+  "nom_en": "Cosmic Observatory",
+  "boss_ids": [25705],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 7163, "nom": "Combat de raid de l'Observatoire cosmique" },
+    { "id": 7678, "nom": "Combat de raid légendaire de l'Observatoire cosmique" },
+    { "id": 7794, "nom": "Danse avec les étoiles" },
+    { "id": 7833, "nom": "Anxiété précise" }
+  ],
+  "killproof_items": [
+    { "id": 107087, "nom": "Malle de Dagda" },
+    { "id": 100068, "nom": "Malle de Dagda" },
+    { "id": 106940, "nom": "Malle magnifique de Dagda" },
+    { "id": 101172, "nom": "Malle magnifique de Dagda" }
+  ],
+  "verifie_le": "2026-12-26"
+}
