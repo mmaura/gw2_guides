@@ -185,7 +185,7 @@ Le groupe se replace dans son dos après chaque Ruée. Il ne se sépare que pour
 - **Au début** : le ritualiste lance ses éclairs, l'Exécuteur part au centre pour son sablier. Chaque meneur prend sa cible.
 - **Priorité** : le **Lamesprit** d'abord, c'est lui qui blesse le plus. L'amener sur le ritualiste pour frapper les deux.
 - **Le ritualiste ne suit personne.** Il se téléporte entre sa place de départ, le centre et le bord côté tyrolienne.
-- **Esprits** : première vague après la deuxième série de flammes. Regarder leur nombre avant de choisir l'abri.
+- **Esprits** : le premier appel suit la deuxième série de flammes. Regarder leur nombre avant de choisir l'abri.
 - **Lamesprit mort** : le lien n'existe plus. L'Exécuteur peut venir à son tour sur le ritualiste.
 
 ### Phase 3 : Li, de 66 % à 33 %
@@ -224,8 +224,8 @@ Pour les numéros lancés depuis un coin, le groupe se serre dans ce coin et les
 ### Consignes communes
 
 - Survivre avant de frapper : en mode normal, aucun temps limite n'arrête le combat.
-- Annoncer chaque attaque de Li dès qu'il charge. Ses coups partent vite, mais se voient venir.
-- Orange et Vague en même temps : d'abord séparer les cercles, ensuite éviter la Vague. Relever un joueur est plus simple qu'en relever trois.
+- Annoncer chaque attaque de Li dès qu'il charge. La charge dure bien assez pour prévenir tout le monde.
+- Orange et Vague en même temps : d'abord séparer les cercles, ensuite éviter la Vague. Un seul joueur projeté coûte moins cher que deux cercles superposés.
 - Choisir les deux meneurs et le tank du Mech avant d'engager.
 - Sous 33 %, deux façons de passer le tir vert en mode normal :
 
