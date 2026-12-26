@@ -519,6 +519,19 @@
   ],
   "date": "2026-12-25"
  },
+ "divers/empowered-mursaat-overseer.png": {
+  "type": "fichier",
+  "en": "Empowered (Mursaat Overseer)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Empowered_(Mursaat_Overseer).png",
+  "demandes": [
+   "fichier:empowered (mursaat overseer).png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/energy-defense.png": {
   "type": "fichier",
   "en": "Energy Defense",
@@ -544,6 +557,19 @@
    "fichier:envy attunement.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/expel-excess-magic-poison.png": {
+  "type": "fichier",
+  "en": "Expel Excess Magic Poison",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Expel_Excess_Magic_Poison.png",
+  "demandes": [
+   "fichier:expel excess magic poison.png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/explosive-launch.png": {
   "type": "fichier",
@@ -2637,6 +2663,19 @@
    "fichier:void affliction.png"
   ],
   "date": "2026-12-24"
+ },
+ "divers/void-corruption.png": {
+  "type": "fichier",
+  "en": "Void Corruption",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Void_Corruption.png",
+  "demandes": [
+   "fichier:void corruption.png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/void-zone.png": {
   "type": "fichier",
