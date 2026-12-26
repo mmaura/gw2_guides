@@ -6,7 +6,7 @@ Strike contre Minister Li (Minister Li). Fiche en mode normal, à jour au 26 dé
 
 ## Fiche rapide
 
-<img src="images/portrait-minister-li.jpg" alt="Belvédère de Kaineng" width="180"> <img src="images/portrait-the-enforcer.jpg" alt="Belvédère de Kaineng" width="180"> <img src="images/portrait-the-mindblade.jpg" alt="Belvédère de Kaineng" width="180"> <img src="images/portrait-the-ritualist.jpg" alt="Belvédère de Kaineng" width="180"> <img src="images/portrait-the-mech-rider.jpg" alt="Belvédère de Kaineng" width="180">
+<img src="images/portrait-ministre-li.jpg" alt="Belvédère de Kaineng" width="180"> <img src="images/portrait-executeur.jpg" alt="Belvédère de Kaineng" width="180"> <img src="images/portrait-lamesprit.jpg" alt="Belvédère de Kaineng" width="180"> <img src="images/portrait-ritualiste.jpg" alt="Belvédère de Kaineng" width="180"> <img src="images/portrait-monteur-de-mech.jpg" alt="Belvédère de Kaineng" width="180">
 
 | | |
 |---|---|

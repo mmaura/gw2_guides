@@ -792,6 +792,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/giant-growth.png": {
+  "type": "fichier",
+  "en": "Giant Growth",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Giant_Growth.png",
+  "demandes": [
+   "fichier:giant growth.png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/gift-of-true-sight.png": {
   "type": "fichier",
   "en": "Gift of True Sight",
@@ -2131,6 +2144,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/synchronized-vitality.png": {
+  "type": "fichier",
+  "en": "Synchronized Vitality",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Synchronized_Vitality.png",
+  "demandes": [
+   "fichier:synchronized vitality.png"
+  ],
+  "date": "2026-12-26"
+ },
  "divers/tailor-icon-white.png": {
   "type": "fichier",
   "en": "Tailor Icon White",
@@ -2143,6 +2169,19 @@
    "fichier:tailor icon white.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/target-order-1-overhead-icon.png": {
+  "type": "fichier",
+  "en": "Target Order-1 (overhead icon)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Target_Order-1_(overhead_icon).png",
+  "demandes": [
+   "fichier:target order-1 (overhead icon).png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/target.png": {
   "type": "fichier",
@@ -2273,6 +2312,19 @@
    "fichier:time bomb (spirit vale).png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/toxic-gas.png": {
+  "type": "fichier",
+  "en": "Toxic Gas",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Toxic_Gas.png",
+  "demandes": [
+   "fichier:toxic gas.png"
+  ],
+  "date": "2026-12-26"
  },
  "divers/twisted-earth-active-effect.png": {
   "type": "fichier",
