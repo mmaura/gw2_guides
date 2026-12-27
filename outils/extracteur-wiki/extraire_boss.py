@@ -159,6 +159,10 @@ STRIKES = {
                             "The Nexus of Eternity"),
     # Jeu de base, mais ses succès sont rangés avec ceux d'End of Dragons.
     "cour-du-vieux-lion": ("Old Lion's Court", "jeu-de-base", "old-lions-court-raid-guide", "End of Dragons"),
+    # Combat d'Hivernel sans guide de raid sur GuildJen : son article sur les succès du festival.
+    "repaire-secret-des-bonshommes-de-neige": ("Secret Lair of the Snowmen", "jeu-de-base",
+                                               "wintersday-festival-achievements-guide",
+                                               "The Wondrous Workshop of Toymaker Tixx"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -196,6 +200,8 @@ BOSS += [
     ("cour-du-vieux-lion", "Watchknight Triumvirate",
      ["Prototype Vermilion", "Prototype Arsenite", "Prototype Indigo"], "Walkthrough", None,
      ["Cour du vieux Lion", "Old Lion's Court"]),
+    ("repaire-secret-des-bonshommes-de-neige", "Freezie", ["Freezie", "Freezie's Frozen Heart"], "Walkthrough", "Escort",
+     ["Repaire secret des Bonshommes de neige", "Secret Lair of the Snowmen", "Frisquet"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
