@@ -662,6 +662,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/fixated.png": {
+  "type": "fichier",
+  "en": "Fixated",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Fixated.png",
+  "demandes": [
+   "fichier:fixated.png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/flash-discharge.png": {
   "type": "fichier",
   "en": "Flash Discharge",
@@ -895,6 +908,19 @@
    "fichier:golem-powered shielding.png"
   ],
   "date": "2026-12-25"
+ },
+ "divers/goop.png": {
+  "type": "fichier",
+  "en": "Goop",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Goop.png",
+  "demandes": [
+   "fichier:goop.png"
+  ],
+  "date": "2026-12-27"
  },
  "divers/grasp-of-joko-effect.png": {
   "type": "fichier",
@@ -1897,6 +1923,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/relentless-speed.png": {
+  "type": "fichier",
+  "en": "Relentless Speed",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Relentless_Speed.png",
+  "demandes": [
+   "fichier:relentless speed.png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/rifle-shot.png": {
   "type": "fichier",
   "en": "Rifle Shot",
@@ -2300,6 +2339,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/targeted.png": {
+  "type": "fichier",
+  "en": "Targeted",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Targeted.png",
+  "demandes": [
+   "fichier:targeted.png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/team-fire.png": {
   "type": "fichier",
   "en": "Team Fire",
@@ -2403,6 +2455,19 @@
    "fichier:throw cursed artifact.png"
   ],
   "date": "2026-12-26"
+ },
+ "divers/throw-light.png": {
+  "type": "fichier",
+  "en": "Throw Light",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Throw_Light.png",
+  "demandes": [
+   "fichier:throw light.png"
+  ],
+  "date": "2026-12-27"
  },
  "divers/time-bomb-spirit-vale.png": {
   "type": "fichier",
@@ -3259,6 +3324,19 @@
    "effet:resolution"
   ],
   "date": "2026-12-22"
+ },
+ "effets/revealed.png": {
+  "type": "effet",
+  "en": "Revealed",
+  "fr": "Révélé",
+  "id": null,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/62BFF65D1CE99B1B2B0928152BCC596EAC0D372B/102887.png",
+  "demandes": [
+   "*:revealed"
+  ],
+  "date": "2026-12-27"
  },
  "effets/rising-pressure.png": {
   "type": "effet",
@@ -5212,6 +5290,19 @@
    "specialisation:willbender"
   ],
   "date": "2026-12-22"
+ },
+ "traits/arcane-resurrection.png": {
+  "type": "trait",
+  "en": "Arcane Resurrection",
+  "fr": "Résurrection des arcanes",
+  "id": 265,
+  "nom": "api",
+  "source": "api",
+  "url": "https://render.guildwars2.com/file/E9BCF655FA539C1B0A1FDDCB52947542A1C6704B/1012285.png",
+  "demandes": [
+   "*:arcane resurrection"
+  ],
+  "date": "2026-12-27"
  },
  "traits/transfusion-778.png": {
   "type": "trait",
