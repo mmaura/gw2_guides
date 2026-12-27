@@ -324,6 +324,19 @@
   ],
   "date": "2026-12-26"
  },
+ "divers/charging-energies-attack-effect.png": {
+  "type": "fichier",
+  "en": "Charging Energies (attack effect)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Charging_Energies_(attack_effect).png",
+  "demandes": [
+   "fichier:charging energies (attack effect).png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/claim.png": {
   "type": "fichier",
   "en": "Claim",
@@ -571,6 +584,19 @@
   ],
   "date": "2026-12-24"
  },
+ "divers/ergo-shear.png": {
+  "type": "fichier",
+  "en": "Ergo Shear",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ergo_Shear.png",
+  "demandes": [
+   "fichier:ergo shear.png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/explosive-launch.png": {
   "type": "fichier",
   "en": "Explosive Launch",
@@ -662,6 +688,32 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/fixated-blue.png": {
+  "type": "fichier",
+  "en": "Fixated (blue)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Fixated_(blue).png",
+  "demandes": [
+   "fichier:fixated (blue).png"
+  ],
+  "date": "2026-12-27"
+ },
+ "divers/fixated-green.png": {
+  "type": "fichier",
+  "en": "Fixated (green)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Fixated_(green).png",
+  "demandes": [
+   "fichier:fixated (green).png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/fixated-purple.png": {
   "type": "fichier",
   "en": "Fixated (purple)",
@@ -674,6 +726,19 @@
    "fichier:fixated (purple).png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/fixated-red.png": {
+  "type": "fichier",
+  "en": "Fixated (red)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Fixated_(red).png",
+  "demandes": [
+   "fichier:fixated (red).png"
+  ],
+  "date": "2026-12-27"
  },
  "divers/fixated.png": {
   "type": "fichier",
@@ -1194,6 +1259,19 @@
    "fichier:lethal coalescence (cold war).png"
   ],
   "date": "2026-12-25"
+ },
+ "divers/ley-energy-shield.png": {
+  "type": "fichier",
+  "en": "Ley Energy Shield",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ley_Energy_Shield.png",
+  "demandes": [
+   "fichier:ley energy shield.png"
+  ],
+  "date": "2026-12-27"
  },
  "divers/ley-line-gliding.png": {
   "type": "fichier",
@@ -2196,6 +2274,19 @@
   ],
   "date": "2026-12-22"
  },
+ "divers/spirit-energy-tracker.png": {
+  "type": "fichier",
+  "en": "Spirit Energy Tracker",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Spirit_Energy_Tracker.png",
+  "demandes": [
+   "fichier:spirit energy tracker.png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/spirit-nova.png": {
   "type": "fichier",
   "en": "Spirit Nova",
@@ -2495,6 +2586,19 @@
   ],
   "date": "2026-12-27"
  },
+ "divers/tidal-torment.png": {
+  "type": "fichier",
+  "en": "Tidal Torment",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Tidal_Torment.png",
+  "demandes": [
+   "fichier:tidal torment.png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/time-bomb-spirit-vale.png": {
   "type": "fichier",
   "en": "Time Bomb (Spirit Vale)",
@@ -2546,6 +2650,19 @@
    "fichier:unbalanced.png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/unblockable-effect.png": {
+  "type": "fichier",
+  "en": "Unblockable (effect)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Unblockable_(effect).png",
+  "demandes": [
+   "fichier:unblockable (effect).png"
+  ],
+  "date": "2026-12-27"
  },
  "divers/unbound-blizzard.png": {
   "type": "fichier",
