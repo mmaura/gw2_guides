@@ -363,6 +363,19 @@
   ],
   "date": "2026-12-23"
  },
+ "divers/cone-of-cold.png": {
+  "type": "fichier",
+  "en": "Cone of Cold",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Cone_of_Cold.png",
+  "demandes": [
+   "fichier:cone of cold.png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/countdown.png": {
   "type": "fichier",
   "en": "Countdown",
@@ -674,6 +687,19 @@
    "fichier:feeding frenzy (gw1).png"
   ],
   "date": "2026-12-23"
+ },
+ "divers/fire-snowball.png": {
+  "type": "fichier",
+  "en": "Fire Snowball",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Fire_Snowball.png",
+  "demandes": [
+   "fichier:fire snowball.png"
+  ],
+  "date": "2026-12-27"
  },
  "divers/fist.png": {
   "type": "fichier",
@@ -2169,6 +2195,19 @@
    "fichier:shell-shocked.png"
   ],
   "date": "2026-12-22"
+ },
+ "divers/shield-of-ice.png": {
+  "type": "fichier",
+  "en": "Shield of Ice",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Shield_of_Ice.png",
+  "demandes": [
+   "fichier:shield of ice.png"
+  ],
+  "date": "2026-12-27"
  },
  "divers/shifting-chaos.png": {
   "type": "fichier",
