@@ -221,8 +221,12 @@ def controler_categories(groupes):
     principale = {g: max(c, key=lambda n: len(c[n])) for g, c in groupes.items()}
     for g, c in groupes.items():
         for nom, liste in c.items():
-            ailleurs = nom in {p for autre, p in principale.items() if autre != g}
-            if ailleurs or (g[0] != "strikes" and nom != principale[g]):
+            if g[0] == "strikes":
+                # Two strike folders may share a main category: Old Lion's Court is filed under End of Dragons.
+                suspect = nom != principale[g] and nom in principale.values()
+            else:
+                suspect = nom != principale[g] or any(p == nom for autre, p in principale.items() if autre != g)
+            if suspect:
                 for e, dire in liste:
                     dire(f"succes : {e['id']} ({e['nom']}) est dans la catégorie « {nom} » : homonyme ?")
 

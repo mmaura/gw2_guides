@@ -19,7 +19,7 @@ Code de retour : 0 si tout est bon, 1 s'il y a des erreurs, 2 si une source en l
 - **`null`** : `statut.md` doit contenir une note qui cite `donnees.json`.
 - **Succès et page** : chaque nom en gras de la colonne « Succès » est dans le fichier (ou dans celui de la page de la fractale ou de l'aile), et chaque succès du fichier est cité dans la page. Aucun `id` dans deux fichiers.
 - **En ligne** : `id` et nom français des succès et des objets, `raid_id`, `boss_ids` (dps.report, puis Elite Insights s'il en manque un).
-- **Homonymes** : un succès rangé dans la catégorie d'une autre aile ou fractale est signalé.
+- **Homonymes** : un succès rangé dans la catégorie d'une autre aile ou fractale est signalé. Deux dossiers de strikes peuvent toutefois partager leur catégorie principale : les succès de la Cour du vieux Lion (jeu de base) sont dans « End of Dragons ».
 
 ## À savoir
 
