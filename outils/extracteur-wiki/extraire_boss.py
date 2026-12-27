@@ -157,6 +157,8 @@ STRIKES = {
     # Pas de guide de raid sur GuildJen au 27 décembre 2026 : article sur les succès de l'épisode.
     "coeur-de-l-eternite": ("Nexus of Eternity", "visions-of-eternity", "code-of-creation-story-achievements-guide",
                             "The Nexus of Eternity"),
+    # Jeu de base, mais ses succès sont rangés avec ceux d'End of Dragons.
+    "cour-du-vieux-lion": ("Old Lion's Court", "jeu-de-base", "old-lions-court-raid-guide", "End of Dragons"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -191,6 +193,9 @@ BOSS += [
      ["Clairière du Gardien", "Guardian's Glade", "Kela"]),
     ("coeur-de-l-eternite", "Vloxx", ["Director Vloxx"], "Walkthrough", None,
      ["Cœur de l'éternité", "Nexus of Eternity"]),
+    ("cour-du-vieux-lion", "Watchknight Triumvirate",
+     ["Prototype Vermilion", "Prototype Arsenite", "Prototype Indigo"], "Walkthrough", None,
+     ["Cour du vieux Lion", "Old Lion's Court"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
