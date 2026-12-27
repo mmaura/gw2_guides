@@ -1,0 +1,12 @@
+{
+  "nom_en": "Secret Lair of the Snowmen",
+  "boss_ids": [21333, 21328],
+  "modes": ["normal"],
+  "succes": [
+    { "id": 4488, "nom": "Gardien d'Hivernel" },
+    { "id": 4491, "nom": "Droit au cœur" },
+    { "id": 4492, "nom": "Ossements polaires" },
+    { "id": 4489, "nom": "Lanceur de joie" }
+  ],
+  "verifie_le": "2026-12-27"
+}

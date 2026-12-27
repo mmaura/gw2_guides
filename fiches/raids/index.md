@@ -5,7 +5,7 @@ Les combats de groupe de Guild Wars 2 contre des boss, rangés en trois familles
 | Famille | Joueurs | En bref | Fiches |
 |---|---|---|---|
 | [Raids](#raids) | 10 | Huit ailes, où plusieurs rencontres s'enchaînent | Disponibles |
-| [Strikes](#strikes) | 10 | Un seul combat par mission | Seize disponibles |
+| [Strikes](#strikes) | 10 | Un seul combat par mission | Les dix-sept disponibles |
 | [Convergences](#convergences) | Jusqu'à 50 | De grandes batailles en instance | À venir |
 
 **Dans le jeu, raids et strikes ne font plus qu'un.** Depuis le 3 février 2026, les strikes (« missions d'attaque » en français) s'appellent des combats de raid et partagent l'interface des raids. Cette page garde les deux familles séparées, car une aile et un combat isolé ne se préparent pas de la même façon.
@@ -29,7 +29,7 @@ Les ailes 1 à 3 forment un même raid, le Taillis abandonné (Forsaken Thicket)
 
 ## Strikes
 
-*Seize fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md), [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md), [Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md), [Décharge de Xunlai Jade](../strikes/end-of-dragons/decharge-de-xunlai-jade/decharge-de-xunlai-jade.md), [Belvédère de Kaineng](../strikes/end-of-dragons/belvedere-de-kaineng/belvedere-de-kaineng.md), [Temple des moissons](../strikes/end-of-dragons/temple-des-moissons/temple-des-moissons.md), [Observatoire cosmique](../strikes/secrets-of-the-obscure/observatoire-cosmique/observatoire-cosmique.md), [Temple de Febe](../strikes/secrets-of-the-obscure/temple-de-febe/temple-de-febe.md), [Clairière du Gardien](../strikes/visions-of-eternity/clairiere-du-gardien/clairiere-du-gardien.md), [Cœur de l'éternité](../strikes/visions-of-eternity/coeur-de-l-eternite/coeur-de-l-eternite.md) et [Cour du vieux Lion](../strikes/jeu-de-base/cour-du-vieux-lion/cour-du-vieux-lion.md). Il ne manque que le Repaire secret des Bonshommes de neige.*
+*Les dix-sept fiches sont disponibles : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md), [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md), [Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md), [Décharge de Xunlai Jade](../strikes/end-of-dragons/decharge-de-xunlai-jade/decharge-de-xunlai-jade.md), [Belvédère de Kaineng](../strikes/end-of-dragons/belvedere-de-kaineng/belvedere-de-kaineng.md), [Temple des moissons](../strikes/end-of-dragons/temple-des-moissons/temple-des-moissons.md), [Observatoire cosmique](../strikes/secrets-of-the-obscure/observatoire-cosmique/observatoire-cosmique.md), [Temple de Febe](../strikes/secrets-of-the-obscure/temple-de-febe/temple-de-febe.md), [Clairière du Gardien](../strikes/visions-of-eternity/clairiere-du-gardien/clairiere-du-gardien.md), [Cœur de l'éternité](../strikes/visions-of-eternity/coeur-de-l-eternite/coeur-de-l-eternite.md), [Cour du vieux Lion](../strikes/jeu-de-base/cour-du-vieux-lion/cour-du-vieux-lion.md) et [Repaire secret des Bonshommes de neige](../strikes/jeu-de-base/repaire-secret-des-bonshommes-de-neige/repaire-secret-des-bonshommes-de-neige.md).*
 
 ### Jeu de base
 
@@ -37,7 +37,7 @@ Aucune extension n'est exigée.
 
 | Combat | Nom anglais | Boss | Mode défi | Sortie |
 |---|---|---|---|---|
-| **Repaire secret des Bonshommes de neige** | Secret Lair of the Snowmen | Frisquet | Non | 11 décembre 2018, seulement pendant Hivernel |
+| **[Repaire secret des Bonshommes de neige](../strikes/jeu-de-base/repaire-secret-des-bonshommes-de-neige/repaire-secret-des-bonshommes-de-neige.md)** | Secret Lair of the Snowmen | Frisquet | Non | 11 décembre 2018, seulement pendant Hivernel |
 | **[Cour du vieux Lion](../strikes/jeu-de-base/cour-du-vieux-lion/cour-du-vieux-lion.md)** | Old Lion's Court | Prototypes Vermillon, Arsénite et Indigo | Oui | 8 novembre 2022 |
 
 ### L'Épopée du givre (The Icebrood Saga)
