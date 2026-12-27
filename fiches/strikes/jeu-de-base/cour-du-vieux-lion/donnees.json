@@ -1,0 +1,19 @@
+{
+  "nom_en": "Old Lion's Court",
+  "boss_ids": [25413, 25414, 25415, 25416, 25419, 25423],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 6797, "nom": "Cour du vieux Lion" },
+    { "id": 6798, "nom": "Aversion pour l'éther" },
+    { "id": 6804, "nom": "Cour du vieux Lion légendaire" },
+    { "id": 6788, "nom": "Synergie statique-dynamique" },
+    { "id": 6778, "nom": "Même pas preux" }
+  ],
+  "killproof_items": [
+    { "id": 99165, "nom": "Coffre des chevaliers d'assaut" },
+    { "id": 106951, "nom": "Coffre des chevaliers d'assaut" },
+    { "id": 99204, "nom": "Coffre magnifique des chevaliers d'assaut" },
+    { "id": 107132, "nom": "Coffre magnifique des chevaliers d'assaut" }
+  ],
+  "verifie_le": "2026-12-27"
+}
