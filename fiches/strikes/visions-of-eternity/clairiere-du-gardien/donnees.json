@@ -1,0 +1,17 @@
+{
+  "nom_en": "Guardian's Glade",
+  "boss_ids": [27124],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 9218, "nom": "Clairière du Gardien" },
+    { "id": 9227, "nom": "Clairière du Gardien légendaire" },
+    { "id": 9214, "nom": "Tiens-toi tranquille, crocodile !" },
+    { "id": 9202, "nom": "Pieds agiles" }
+  ],
+  "killproof_items": [
+    { "id": 106994, "nom": "Malle de Kela" },
+    { "id": 107608, "nom": "Malle magnifique de Kela" },
+    { "id": 107033, "nom": "Château de sable" }
+  ],
+  "verifie_le": "2026-12-27"
+}

@@ -20,7 +20,7 @@ import commun as c  # noqa: E402
 CAPTURES, SORTIE = c.preparer(__file__, __doc__)
 KELA = (CAPTURES / "kela.jpg", (.555, .29, .2))
 CROCO = (CAPTURES / "crocodile.jpg", (.66, .27, .25))
-CRABE = (CAPTURES / "executeur.jpg", (.5, .4, .3))
+CRABE = (CAPTURES / "bourreau.jpg", (.5, .4, .3))
 ORANGE, EAU, SABLE = (255, 150, 40, 110), (90, 200, 255, 90), (240, 215, 120, 120)
 CENTRE = (260, 228.7)                               # milieu du couloir central, en pixels de carte.png
 VERS_EAU, DROITE = (.731, -.682), (.682, .731)
@@ -199,5 +199,5 @@ c.signal(p, SORTIE / "signal-courroux.jpg")
 # Captures
 c.capture(CAPTURES / "vague.jpg", SORTIE / "capture-vague-bouillante.jpg", 900)
 c.capture(CAPTURES / "kela.jpg", SORTIE / "capture-kela-en-combat.jpg", 900)
-for n in ("crocodile", "executeur", "artefact"):
+for n in ("crocodile", "bourreau", "artefact"):
     c.capture(CAPTURES / f"{n}.jpg", SORTIE / f"portrait-{n}.jpg", 360)
