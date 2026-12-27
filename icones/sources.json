@@ -64,6 +64,19 @@
   ],
   "date": "2026-12-25"
  },
+ "divers/ascension-effect.png": {
+  "type": "fichier",
+  "en": "Ascension (effect)",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Ascension_(effect).png",
+  "demandes": [
+   "fichier:ascension (effect).png"
+  ],
+  "date": "2026-12-27"
+ },
  "divers/awakened-mending.png": {
   "type": "fichier",
   "en": "Awakened Mending",
@@ -700,6 +713,19 @@
    "fichier:flash freeze (effect).png"
   ],
   "date": "2026-12-25"
+ },
+ "divers/float.png": {
+  "type": "fichier",
+  "en": "Float",
+  "fr": "",
+  "id": null,
+  "nom": "wiki",
+  "source": "wiki",
+  "url": "https://wiki.guildwars2.com/wiki/File:Float.png",
+  "demandes": [
+   "fichier:float.png"
+  ],
+  "date": "2026-12-27"
  },
  "divers/floating-mine.png": {
   "type": "fichier",
