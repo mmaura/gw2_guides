@@ -55,6 +55,7 @@ INDICES = {"Bandit Trio": ["prison camp"], "Matthias Gabrel": ["Matthias"],
            "The Dragonvoid": ["Harvest Temple"],
            "Dagda": ["Cosmic Observatory", "Dagda"],
            "Cerus": ["Temple of Febe", "Cerus"],
+           "Kela, Seneschal of Waves": ["Guardian's Glade", "Kela"],
            "Deimos": ["the demon"], "Statues of Grenth": ["Statue of", "statue events"]}
 SUCCES_GENERAUX = re.compile(r"Raid Mentor|Down and Out|Undefeated|raid wing|all other achievements|every encounter")
 # Noms officiels des fractales (catégories de succès de l'API) et résistance à l'agonie qui réduit ses dégâts
