@@ -5,7 +5,7 @@ Les combats de groupe de Guild Wars 2 contre des boss, rangés en trois familles
 | Famille | Joueurs | En bref | Fiches |
 |---|---|---|---|
 | [Raids](#raids) | 10 | Huit ailes, où plusieurs rencontres s'enchaînent | Disponibles |
-| [Strikes](#strikes) | 10 | Un seul combat par mission | Quatorze disponibles |
+| [Strikes](#strikes) | 10 | Un seul combat par mission | Quinze disponibles |
 | [Convergences](#convergences) | Jusqu'à 50 | De grandes batailles en instance | À venir |
 
 **Dans le jeu, raids et strikes ne font plus qu'un.** Depuis le 3 février 2026, les strikes (« missions d'attaque » en français) s'appellent des combats de raid et partagent l'interface des raids. Cette page garde les deux familles séparées, car une aile et un combat isolé ne se préparent pas de la même façon.
@@ -29,7 +29,7 @@ Les ailes 1 à 3 forment un même raid, le Taillis abandonné (Forsaken Thicket)
 
 ## Strikes
 
-*Quatorze fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md), [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md), [Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md), [Décharge de Xunlai Jade](../strikes/end-of-dragons/decharge-de-xunlai-jade/decharge-de-xunlai-jade.md), [Belvédère de Kaineng](../strikes/end-of-dragons/belvedere-de-kaineng/belvedere-de-kaineng.md), [Temple des moissons](../strikes/end-of-dragons/temple-des-moissons/temple-des-moissons.md), [Observatoire cosmique](../strikes/secrets-of-the-obscure/observatoire-cosmique/observatoire-cosmique.md), [Temple de Febe](../strikes/secrets-of-the-obscure/temple-de-febe/temple-de-febe.md) et [Clairière du Gardien](../strikes/visions-of-eternity/clairiere-du-gardien/clairiere-du-gardien.md). Le reste de la liste sert de plan pour la suite.*
+*Quinze fiches pour l'instant : [Col des Cimefroides](../strikes/epopee-du-givre/col-des-cimefroides/col-des-cimefroides.md), [Voix et Griffe des déchus](../strikes/epopee-du-givre/voix-et-griffe-des-dechus/voix-et-griffe-des-dechus.md), [Fraenir de Jormag](../strikes/epopee-du-givre/fraenir-de-jormag/fraenir-de-jormag.md), [Désosseur](../strikes/epopee-du-givre/desosseur/desosseur.md), [Murmure de Jormag](../strikes/epopee-du-givre/murmure-de-jormag/murmure-de-jormag.md), [Forge de l'acier](../strikes/epopee-du-givre/forge-de-l-acier/forge-de-l-acier.md), [Guerre froide](../strikes/epopee-du-givre/guerre-froide/guerre-froide.md), [Cachette des Étherlames](../strikes/end-of-dragons/cachette-des-etherlames/cachette-des-etherlames.md), [Décharge de Xunlai Jade](../strikes/end-of-dragons/decharge-de-xunlai-jade/decharge-de-xunlai-jade.md), [Belvédère de Kaineng](../strikes/end-of-dragons/belvedere-de-kaineng/belvedere-de-kaineng.md), [Temple des moissons](../strikes/end-of-dragons/temple-des-moissons/temple-des-moissons.md), [Observatoire cosmique](../strikes/secrets-of-the-obscure/observatoire-cosmique/observatoire-cosmique.md), [Temple de Febe](../strikes/secrets-of-the-obscure/temple-de-febe/temple-de-febe.md), [Clairière du Gardien](../strikes/visions-of-eternity/clairiere-du-gardien/clairiere-du-gardien.md) et [Cœur de l'éternité](../strikes/visions-of-eternity/coeur-de-l-eternite/coeur-de-l-eternite.md). Le reste de la liste sert de plan pour la suite.*
 
 ### Jeu de base
 
@@ -81,7 +81,7 @@ L'extension Visions of Eternity est exigée. Ces deux combats sont sortis après
 | Combat | Nom anglais | Boss | Mode défi | Sortie |
 |---|---|---|---|---|
 | **[Clairière du Gardien](../strikes/visions-of-eternity/clairiere-du-gardien/clairiere-du-gardien.md)** | Guardian's Glade | Kela | Oui | 3 février 2026 |
-| **Cœur de l'éternité** | Nexus of Eternity | Vloxx | Oui, et légendaire | 15 septembre 2026 |
+| **[Cœur de l'éternité](../strikes/visions-of-eternity/coeur-de-l-eternite/coeur-de-l-eternite.md)** | Nexus of Eternity | Vloxx | Oui, et légendaire | 15 septembre 2026 |
 
 \* Nom repris du wiki français, absent de l'API officielle.
 

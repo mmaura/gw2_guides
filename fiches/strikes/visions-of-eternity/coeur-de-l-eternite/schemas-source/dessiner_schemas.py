@@ -214,9 +214,10 @@ p.tete(*EPEE, (0, 0), 210, c.ROUGE)
 c.signal(p, SORTIE / "signal-lame-remanente.jpg")
 
 p = fond(600)
-for x, t in ((-210, 90), (210, -90)):
+for x, t in ((170, 90), (-170, -90)):
     p.secteur((x, 0), 500, t, t + 180, ORANGE, c.OR)
-p.joueur((0, 0), k=2.8)
+p.joueur((0, 0), k=2.6)
+p.fleche((0, 150), (0, 600), c.BLANC, 24)
 c.signal(p, SORTIE / "signal-excision-extremis.jpg")
 
 p = fond(1200)
