@@ -154,6 +154,9 @@ STRIKES = {
     "temple-de-febe": ("Temple of Febe", "secrets-of-the-obscure", "temple-of-febe-raid-guide",
                        "Secrets of the Obscure"),
     "clairiere-du-gardien": ("Guardian's Glade", "visions-of-eternity", "guardians-glade-raid-guide", "Guardian's Glade"),
+    # Pas de guide de raid sur GuildJen au 27 décembre 2026 : article sur les succès de l'épisode.
+    "coeur-de-l-eternite": ("Nexus of Eternity", "visions-of-eternity", "code-of-creation-story-achievements-guide",
+                            "The Nexus of Eternity"),
 }
 AILES.update({cle: s[0] for cle, s in STRIKES.items()})
 GUIDES.update({cle: s[2] for cle, s in STRIKES.items()})
@@ -186,6 +189,8 @@ BOSS += [
     ("temple-de-febe", "Cerus", ["Cerus"], "Walkthrough", None, ["Temple de Febe", "Temple of Febe", "Cérus"]),
     ("clairiere-du-gardien", "Kela, Seneschal of Waves", ["Kela, Seneschal of Waves"], "Walkthrough", None,
      ["Clairière du Gardien", "Guardian's Glade", "Kela"]),
+    ("coeur-de-l-eternite", "Vloxx", ["Director Vloxx"], "Walkthrough", None,
+     ["Cœur de l'éternité", "Nexus of Eternity"]),
 ]
 # Pages partagées avec d'autres contenus : ces variantes ne sont pas du raid.
 HORS_RAID = re.compile(r"story|fractal|convergence|world boss|open world|meta event", re.I)
