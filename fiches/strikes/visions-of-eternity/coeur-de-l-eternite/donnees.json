@@ -1,0 +1,16 @@
+{
+  "nom_en": "Nexus of Eternity",
+  "boss_ids": [28106],
+  "modes": ["normal", "cm"],
+  "succes": [
+    { "id": 9387, "nom": "Raid : Cœur de l'éternité" },
+    { "id": 9472, "nom": "Cœur de l'éternité légendaire" },
+    { "id": 9398, "nom": "Une vision brisée" },
+    { "id": 9414, "nom": "Véritable visionnaire" }
+  ],
+  "killproof_items": [
+    { "id": 110231, "nom": "Coffre de Vloxx" },
+    { "id": 110245, "nom": "Coffre magnifique de Vloxx" }
+  ],
+  "verifie_le": "2026-12-27"
+}
